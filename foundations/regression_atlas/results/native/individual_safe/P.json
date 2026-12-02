@@ -1,0 +1,59 @@
+{
+  "functions": {
+    "mask": [
+      [
+        "xor",
+        0
+      ]
+    ],
+    "mix": [
+      [
+        "call",
+        "mask"
+      ],
+      [
+        "xor",
+        5
+      ]
+    ],
+    "peek": [
+      [
+        "state",
+        0
+      ],
+      [
+        "call",
+        "mix"
+      ]
+    ],
+    "reset": [
+      [
+        "and",
+        0
+      ],
+      [
+        "store",
+        0
+      ],
+      [
+        "call",
+        "mix"
+      ]
+    ],
+    "step": [
+      [
+        "plus_state",
+        0
+      ],
+      [
+        "store",
+        0
+      ],
+      [
+        "call",
+        "mix"
+      ]
+    ]
+  },
+  "width": 6
+}

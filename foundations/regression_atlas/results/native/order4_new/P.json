@@ -1,0 +1,79 @@
+{
+  "functions": {
+    "mask": [
+      [
+        "and",
+        31
+      ],
+      [
+        "xor",
+        0
+      ]
+    ],
+    "mix": [
+      [
+        "call",
+        "mask"
+      ],
+      [
+        "xor",
+        5
+      ],
+      [
+        "add",
+        0
+      ]
+    ],
+    "peek": [
+      [
+        "state",
+        0
+      ],
+      [
+        "call",
+        "mix"
+      ]
+    ],
+    "reset": [
+      [
+        "and",
+        0
+      ],
+      [
+        "store",
+        0
+      ],
+      [
+        "call",
+        "mix"
+      ]
+    ],
+    "step": [
+      [
+        "plus_state",
+        0
+      ],
+      [
+        "store",
+        0
+      ],
+      [
+        "call",
+        "mask"
+      ],
+      [
+        "xor",
+        5
+      ],
+      [
+        "add",
+        0
+      ],
+      [
+        "xor",
+        0
+      ]
+    ]
+  },
+  "width": 5
+}

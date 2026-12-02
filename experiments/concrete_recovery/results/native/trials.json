@@ -1,0 +1,8314 @@
+[
+  {
+    "case": "C-parity-3",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 21,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 26,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 5,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 38,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 5,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 41,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 0,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 21,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 3,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 26,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 5,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 38,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 5,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 41,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 60,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      4
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 60,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      4
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 60,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      4
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 60,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      5
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 60,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      5
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 60,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      5
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 60,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      6
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 60,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      6
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 60,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      6
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 60,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      7
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 60,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      7
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 60,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      7
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 0,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 21,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 3,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 26,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 5,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 38,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 5,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 41,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 26,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch04"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0,
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 38,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch07"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      1,
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1,
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1,
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 41,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch09",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      4
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch09",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      4
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch09",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      4
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch09",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 7,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      4
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch10",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      5
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch10",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      5
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch10",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      5
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch10",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 7,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      5
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch12",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      6
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch12",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      6
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch12",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      6
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch12",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 7,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      6
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch15",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      7
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch15",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      7
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch15",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      7
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch15",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 7,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      7
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "old"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 85,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 90,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 5,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 102,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 5,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 105,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 7,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 150,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 7,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 153,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch04"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 7,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 165,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch07"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 7,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 170,
+    "variant": "base"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 0,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 85,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 3,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 90,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 5,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 102,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 5,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 105,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 7,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 150,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 7,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 153,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch04"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 7,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 165,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch07"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 7,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 170,
+    "variant": "probe_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      8
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      8
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      8
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch00",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      8
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      9
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      9
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      9
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch03",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      9
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      10
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      10
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      10
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch05",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      10
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      11
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      11
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      11
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch06",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      11
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch09",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      12
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch09",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      12
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch09",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      12
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch09",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 7,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      12
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch10",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      13
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch10",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      13
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch10",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      13
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch10",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 7,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      13
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch12",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      14
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch12",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      14
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch12",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      14
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch12",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 7,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      14
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch15",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      15
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch15",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      15
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch15",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      15
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch15",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 7,
+    "mask": 1020,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      15
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "rule_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 0,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 85,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 3,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 90,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 5,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 102,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 5,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 105,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 7,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 150,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 7,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      1
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 153,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch04"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 7,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 165,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": false,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch07"
+    ],
+    "domain": "C11",
+    "expected": false,
+    "fault": 7,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 10,
+    "source_match": false,
+    "state_match": false,
+    "success": false,
+    "union": 170,
+    "variant": "slot_only"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 90,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch04"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0,
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch04",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      2
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 102,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch07"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      1,
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1,
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1,
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch07",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 6,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1,
+      3
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 105,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch08"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0,
+      4
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch08",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      4
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch08",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      4
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch08",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 7,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      4
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 150,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch11"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      1,
+      5
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch11",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1,
+      5
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch11",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 4,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1,
+      5
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch11",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 7,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1,
+      5
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 153,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch13"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 0,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      1,
+      6
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch13",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 2,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1,
+      6
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch13",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1,
+      6
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch13",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 7,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      1,
+      6
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 165,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch14"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 1,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0,
+      7
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch14",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 3,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      7
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch14",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 5,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      7
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "certified"
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch14",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "expected": true,
+    "fault": 7,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      7
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 170,
+    "variant": "certified"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "event_json",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/audit_csv",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "old"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "audit_csv",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      1
+    ],
+    "prepared": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "old"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "sqlite_snapshot",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/audit_csv",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      2
+    ],
+    "prepared": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "old"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "checkpoint_json",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/audit_csv",
+      "ready/sqlite_snapshot"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      3
+    ],
+    "prepared": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "old"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "event_json",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "base"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "event_json",
+    "continuation": false,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": false,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0,
+      2,
+      3
+    ],
+    "returncode": 10,
+    "source_match": null,
+    "state_match": false,
+    "success": false,
+    "union": 15,
+    "variant": "base"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "sqlite_snapshot",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      2
+    ],
+    "prepared": [
+      0,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "base"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "checkpoint_json",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/sqlite_snapshot"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 3,
+    "mask": 0,
+    "observation": [
+      3
+    ],
+    "prepared": [
+      0,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "base"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "event_json",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/audit_csv",
+      "ready/sqlite_snapshot"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 0,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1,
+      2
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "probe_only"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "audit_csv",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/sqlite_snapshot"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 1,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0,
+      1,
+      2
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "probe_only"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "sqlite_snapshot",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/audit_csv"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 2,
+    "mask": 2,
+    "observation": [
+      2,
+      0
+    ],
+    "prepared": [
+      0,
+      1,
+      2
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "probe_only"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "event_json",
+    "continuation": false,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/audit_csv",
+      "ready/sqlite_snapshot"
+    ],
+    "domain": "SQLite",
+    "expected": false,
+    "fault": 3,
+    "mask": 2,
+    "observation": [
+      3,
+      0
+    ],
+    "prepared": [
+      0,
+      1,
+      2
+    ],
+    "returncode": 10,
+    "source_match": null,
+    "state_match": false,
+    "success": false,
+    "union": 15,
+    "variant": "probe_only"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "shared_checkpoint",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 0,
+    "mask": 4,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2,
+      3,
+      4
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "rule_only"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "shared_checkpoint",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 1,
+    "mask": 4,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2,
+      3,
+      4
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "rule_only"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "sqlite_snapshot",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/checkpoint_json",
+      "ready/shared_checkpoint"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 2,
+    "mask": 4,
+    "observation": [
+      2
+    ],
+    "prepared": [
+      2,
+      3,
+      4
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "rule_only"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "checkpoint_json",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/sqlite_snapshot",
+      "ready/shared_checkpoint"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 3,
+    "mask": 4,
+    "observation": [
+      3
+    ],
+    "prepared": [
+      2,
+      3,
+      4
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "rule_only"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "event_json",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 0,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "slot_only"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "event_json",
+    "continuation": false,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": false,
+    "fault": 1,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0,
+      2,
+      3
+    ],
+    "returncode": 10,
+    "source_match": null,
+    "state_match": false,
+    "success": false,
+    "union": 15,
+    "variant": "slot_only"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "sqlite_snapshot",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 2,
+    "mask": 1,
+    "observation": [
+      2
+    ],
+    "prepared": [
+      0,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "slot_only"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "checkpoint_json",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/sqlite_snapshot"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 3,
+    "mask": 1,
+    "observation": [
+      3
+    ],
+    "prepared": [
+      0,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "slot_only"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "event_json",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/audit_csv",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 0,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "slot_probe"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "audit_csv",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 1,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "slot_probe"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "sqlite_snapshot",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/audit_csv",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 2,
+    "mask": 3,
+    "observation": [
+      2,
+      0
+    ],
+    "prepared": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "slot_probe"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "checkpoint_json",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/event_json",
+      "ready/audit_csv",
+      "ready/sqlite_snapshot"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 3,
+    "mask": 3,
+    "observation": [
+      3,
+      0
+    ],
+    "prepared": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "slot_probe"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "shared_checkpoint",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 0,
+    "mask": 4,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2,
+      3,
+      4
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "certified"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "shared_checkpoint",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 1,
+    "mask": 4,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      2,
+      3,
+      4
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "certified"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "sqlite_snapshot",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/checkpoint_json",
+      "ready/shared_checkpoint"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 2,
+    "mask": 4,
+    "observation": [
+      2
+    ],
+    "prepared": [
+      2,
+      3,
+      4
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "certified"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "checkpoint_json",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/sqlite_snapshot",
+      "ready/shared_checkpoint"
+    ],
+    "domain": "SQLite",
+    "expected": true,
+    "fault": 3,
+    "mask": 4,
+    "observation": [
+      3
+    ],
+    "prepared": [
+      2,
+      3,
+      4
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15,
+    "variant": "certified"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p0",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R3"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "old"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p0",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R2"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "old"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p0",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R1"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "old"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R3"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 0,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "base"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R2"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 1,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "base"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": false,
+    "deleted": [
+      "edge:S:R1"
+    ],
+    "domain": "Routing simulator",
+    "expected": false,
+    "fault": 2,
+    "mask": 0,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": null,
+    "state_match": false,
+    "success": false,
+    "union": 7,
+    "variant": "base"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R3"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 0,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "probe_only"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R2"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 1,
+    "mask": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "probe_only"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": false,
+    "deleted": [
+      "edge:S:R1"
+    ],
+    "domain": "Routing simulator",
+    "expected": false,
+    "fault": 2,
+    "mask": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": null,
+    "state_match": false,
+    "success": false,
+    "union": 7,
+    "variant": "probe_only"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p0",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R3"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 0,
+    "mask": 4,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "rule_only"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p0",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R2"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 1,
+    "mask": 4,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "rule_only"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p0",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R1"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 2,
+    "mask": 4,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "rule_only"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R3"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 0,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "slot_only"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R2"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 1,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "slot_only"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": false,
+    "deleted": [
+      "edge:S:R1"
+    ],
+    "domain": "Routing simulator",
+    "expected": false,
+    "fault": 2,
+    "mask": 1,
+    "observation": [
+      0
+    ],
+    "prepared": [
+      0
+    ],
+    "returncode": 10,
+    "source_match": null,
+    "state_match": false,
+    "success": false,
+    "union": 7,
+    "variant": "slot_only"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R3"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 0,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "certified"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R2"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 1,
+    "mask": 3,
+    "observation": [
+      0,
+      0
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "certified"
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p2",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R1"
+    ],
+    "domain": "Routing simulator",
+    "expected": true,
+    "fault": 2,
+    "mask": 3,
+    "observation": [
+      0,
+      1
+    ],
+    "prepared": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7,
+    "variant": "certified"
+  }
+]

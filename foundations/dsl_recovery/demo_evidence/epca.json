@@ -1,0 +1,149 @@
+{
+  "admission": "epca",
+  "after_options": {
+    "families": 8,
+    "marginal": 3,
+    "maximal_masks": [
+      7
+    ]
+  },
+  "before_options": {
+    "families": 8,
+    "marginal": 3,
+    "maximal_masks": [
+      7
+    ]
+  },
+  "candidate_score": 9,
+  "demand": 1,
+  "events": [
+    {
+      "event": "certificate_issued",
+      "payload": {
+        "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+        "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+        "rule": 0
+      },
+      "rule": 0,
+      "sha256": "b0013d2927d9b33bf5d1dc048da965013f8290670f6d74fa6f750e2054f930a3"
+    },
+    {
+      "event": "certificate_issued",
+      "payload": {
+        "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+        "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+        "rule": 1
+      },
+      "rule": 1,
+      "sha256": "ba4a179b7222f9c3d8d909d885f4460b5697679a6a6a82973c3e75adfcc64d5a"
+    },
+    {
+      "event": "initial",
+      "versions": {
+        "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+        "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+      }
+    },
+    {
+      "G_absent": true,
+      "P_absent": true,
+      "demand": 1,
+      "event": "physical_fault",
+      "revoked": false
+    },
+    {
+      "binding": {
+        "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+      },
+      "component": "G",
+      "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+      "event": "reconstructed"
+    },
+    {
+      "binding": {
+        "binary_sha256": "857b0549c1c00f340c0a8f7857afeaea69ecae400042744bc852c4fe3ec7134e",
+        "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "source_sha256": "4bdde346f91c333131dd9738f7076d485527573d59dd2882f583b305b765c7dd"
+      },
+      "component": "P",
+      "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+      "event": "reconstructed"
+    }
+  ],
+  "functional_after_recovery": [
+    4,
+    7,
+    6,
+    1,
+    0,
+    3,
+    2,
+    13,
+    12,
+    15,
+    14,
+    9,
+    8,
+    11,
+    10,
+    5
+  ],
+  "functional_before_fault": [
+    4,
+    7,
+    6,
+    1,
+    0,
+    3,
+    2,
+    13,
+    12,
+    15,
+    14,
+    9,
+    8,
+    11,
+    10,
+    5
+  ],
+  "native_stats": {
+    "compiles": 18,
+    "domain_checks": 36,
+    "inputs_checked": 576,
+    "processes": 77
+  },
+  "preserves": true,
+  "recovered": true,
+  "selected": 1,
+  "trace": [
+    {
+      "action": "shock",
+      "choice": [
+        1,
+        false
+      ],
+      "from": 3,
+      "to": 11
+    },
+    {
+      "action": "repair_g:1",
+      "choice": null,
+      "from": 11,
+      "to": 27
+    },
+    {
+      "action": "repair_p",
+      "choice": null,
+      "from": 27,
+      "to": 47
+    }
+  ]
+}

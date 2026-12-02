@@ -1,0 +1,87 @@
+{
+  "mode_optimized": true,
+  "positive": 2,
+  "rejections": 14,
+  "tests": [
+    {
+      "message": "boundary is not antichain",
+      "result": "REJECTED",
+      "test": "omit_old_positive"
+    },
+    {
+      "message": "incomplete or overlapping old boundary",
+      "result": "REJECTED",
+      "test": "omit_old_negative"
+    },
+    {
+      "message": "incomplete new obligations",
+      "result": "REJECTED",
+      "test": "omit_new_obligation"
+    },
+    {
+      "message": "bad/duplicate row",
+      "result": "REJECTED",
+      "test": "duplicate_old_row"
+    },
+    {
+      "message": "certificate binding",
+      "result": "REJECTED",
+      "test": "wrong_contract"
+    },
+    {
+      "message": "certificate binding",
+      "result": "REJECTED",
+      "test": "wrong_model"
+    },
+    {
+      "message": "certificate rejected",
+      "result": "REJECTED",
+      "test": "truncated_negative_layer"
+    },
+    {
+      "message": "boundary rejection or unknown",
+      "result": "REJECTED",
+      "test": "native_loss"
+    },
+    {
+      "message": "boundary rejection or unknown",
+      "result": "REJECTED",
+      "test": "native_unknown"
+    },
+    {
+      "message": "comparison not bound to active architecture",
+      "result": "REJECTED",
+      "test": "stale_active_architecture"
+    },
+    {
+      "message": "contract changed",
+      "result": "REJECTED",
+      "test": "changed_catalogue_valid_packet"
+    },
+    {
+      "message": "base, equivalent, compound accepted; losses and unknown rejected",
+      "result": "PASS",
+      "test": "native_boundary_activation"
+    },
+    {
+      "message": "stale/wrong active version",
+      "result": "REJECTED",
+      "test": "ledger_stale_active"
+    },
+    {
+      "message": "stale/wrong active version",
+      "result": "REJECTED",
+      "test": "ledger_changed_catalogue"
+    },
+    {
+      "message": "boundary loss or unknown",
+      "result": "REJECTED",
+      "test": "ledger_unknown"
+    },
+    {
+      "message": "greedy [0, 1]; exact [1, 2]",
+      "result": "PASS",
+      "test": "greedy_feasible_unknown"
+    }
+  ]
+}

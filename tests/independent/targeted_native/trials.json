@@ -1,0 +1,290 @@
+[
+  {
+    "case": "C-parity-3",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "fault": 0,
+    "observation": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "fault": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21
+  },
+  {
+    "case": "C-parity-3",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "fault": 4,
+    "observation": [
+      0,
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 21
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch02",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch01"
+    ],
+    "domain": "C11",
+    "fault": 0,
+    "observation": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json",
+      "ready/ch02"
+    ],
+    "domain": "C11",
+    "fault": 2,
+    "observation": [
+      0,
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "fault": 4,
+    "observation": [
+      0,
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85
+  },
+  {
+    "case": "C-parity-4",
+    "chosen": "ch01",
+    "continuation": true,
+    "deleted": [
+      "live.c",
+      "live.exe",
+      "state.json"
+    ],
+    "domain": "C11",
+    "fault": 6,
+    "observation": [
+      0,
+      0
+    ],
+    "returncode": 0,
+    "source_match": true,
+    "state_match": true,
+    "success": true,
+    "union": 85
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "shared_checkpoint",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "fault": 0,
+    "observation": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "shared_checkpoint",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/sqlite_snapshot",
+      "ready/checkpoint_json"
+    ],
+    "domain": "SQLite",
+    "fault": 1,
+    "observation": [
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "sqlite_snapshot",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/checkpoint_json",
+      "ready/shared_checkpoint"
+    ],
+    "domain": "SQLite",
+    "fault": 2,
+    "observation": [
+      2
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "chosen": "checkpoint_json",
+    "continuation": true,
+    "deleted": [
+      "live.db",
+      "ready/sqlite_snapshot",
+      "ready/shared_checkpoint"
+    ],
+    "domain": "SQLite",
+    "fault": 3,
+    "observation": [
+      3
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 15
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R3"
+    ],
+    "domain": "Routing simulator",
+    "fault": 0,
+    "observation": [
+      0,
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p1",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R2"
+    ],
+    "domain": "Routing simulator",
+    "fault": 1,
+    "observation": [
+      0,
+      0
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7
+  },
+  {
+    "case": "Route-three",
+    "chosen": "p2",
+    "continuation": true,
+    "deleted": [
+      "edge:S:R1"
+    ],
+    "domain": "Routing simulator",
+    "fault": 2,
+    "observation": [
+      0,
+      1
+    ],
+    "returncode": 0,
+    "source_match": null,
+    "state_match": true,
+    "success": true,
+    "union": 7
+  }
+]

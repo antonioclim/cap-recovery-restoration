@@ -1,0 +1,362 @@
+[
+  {
+    "chosen": 0,
+    "deleted_live": true,
+    "elapsed_ns": 384967721,
+    "error": "",
+    "fault": 0,
+    "observation": 0,
+    "post_match": true,
+    "predicted": true,
+    "restored": true,
+    "returncode": 0,
+    "selected": [
+      0
+    ],
+    "state_match": true,
+    "union": 1,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 0,
+    "deleted_live": true,
+    "elapsed_ns": 98453292,
+    "error": "ValueError: backup unavailable",
+    "fault": 1,
+    "observation": 1,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      0
+    ],
+    "state_match": false,
+    "union": 2,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 0,
+    "deleted_live": true,
+    "elapsed_ns": 73918186,
+    "error": "ValueError: backup unavailable",
+    "fault": 2,
+    "observation": 2,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      0
+    ],
+    "state_match": false,
+    "union": 4,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 0,
+    "deleted_live": true,
+    "elapsed_ns": 64542336,
+    "error": "ValueError: backup unavailable",
+    "fault": 3,
+    "observation": 3,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      0
+    ],
+    "state_match": false,
+    "union": 8,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 1,
+    "deleted_live": true,
+    "elapsed_ns": 82545021,
+    "error": "ValueError: backup unavailable",
+    "fault": 0,
+    "observation": 0,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      1
+    ],
+    "state_match": false,
+    "union": 1,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 1,
+    "deleted_live": true,
+    "elapsed_ns": 357791728,
+    "error": "",
+    "fault": 1,
+    "observation": 1,
+    "post_match": true,
+    "predicted": true,
+    "restored": true,
+    "returncode": 0,
+    "selected": [
+      1
+    ],
+    "state_match": true,
+    "union": 2,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 1,
+    "deleted_live": true,
+    "elapsed_ns": 54976270,
+    "error": "ValueError: backup unavailable",
+    "fault": 2,
+    "observation": 2,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      1
+    ],
+    "state_match": false,
+    "union": 4,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 1,
+    "deleted_live": true,
+    "elapsed_ns": 73307753,
+    "error": "ValueError: backup unavailable",
+    "fault": 3,
+    "observation": 3,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      1
+    ],
+    "state_match": false,
+    "union": 8,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 2,
+    "deleted_live": true,
+    "elapsed_ns": 73468910,
+    "error": "ValueError: backup unavailable",
+    "fault": 0,
+    "observation": 0,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      2
+    ],
+    "state_match": false,
+    "union": 1,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 2,
+    "deleted_live": true,
+    "elapsed_ns": 64531624,
+    "error": "ValueError: backup unavailable",
+    "fault": 1,
+    "observation": 1,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      2
+    ],
+    "state_match": false,
+    "union": 2,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 2,
+    "deleted_live": true,
+    "elapsed_ns": 508940330,
+    "error": "",
+    "fault": 2,
+    "observation": 2,
+    "post_match": true,
+    "predicted": true,
+    "restored": true,
+    "returncode": 0,
+    "selected": [
+      2
+    ],
+    "state_match": true,
+    "union": 4,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 2,
+    "deleted_live": true,
+    "elapsed_ns": 172501546,
+    "error": "ValueError: backup unavailable",
+    "fault": 3,
+    "observation": 3,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      2
+    ],
+    "state_match": false,
+    "union": 8,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 3,
+    "deleted_live": true,
+    "elapsed_ns": 103014948,
+    "error": "ValueError: backup unavailable",
+    "fault": 0,
+    "observation": 0,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      3
+    ],
+    "state_match": false,
+    "union": 1,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 3,
+    "deleted_live": true,
+    "elapsed_ns": 179275174,
+    "error": "ValueError: backup unavailable",
+    "fault": 1,
+    "observation": 1,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      3
+    ],
+    "state_match": false,
+    "union": 2,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 3,
+    "deleted_live": true,
+    "elapsed_ns": 191680262,
+    "error": "ValueError: backup unavailable",
+    "fault": 2,
+    "observation": 2,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      3
+    ],
+    "state_match": false,
+    "union": 4,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 3,
+    "deleted_live": true,
+    "elapsed_ns": 824549562,
+    "error": "",
+    "fault": 3,
+    "observation": 3,
+    "post_match": true,
+    "predicted": true,
+    "restored": true,
+    "returncode": 0,
+    "selected": [
+      3
+    ],
+    "state_match": true,
+    "union": 8,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 4,
+    "deleted_live": true,
+    "elapsed_ns": 646495530,
+    "error": "",
+    "fault": 0,
+    "observation": 0,
+    "post_match": true,
+    "predicted": true,
+    "restored": true,
+    "returncode": 0,
+    "selected": [
+      4
+    ],
+    "state_match": true,
+    "union": 1,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 4,
+    "deleted_live": true,
+    "elapsed_ns": 546683872,
+    "error": "",
+    "fault": 1,
+    "observation": 1,
+    "post_match": true,
+    "predicted": true,
+    "restored": true,
+    "returncode": 0,
+    "selected": [
+      4
+    ],
+    "state_match": true,
+    "union": 2,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 4,
+    "deleted_live": true,
+    "elapsed_ns": 110428951,
+    "error": "ValueError: backup unavailable",
+    "fault": 2,
+    "observation": 2,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      4
+    ],
+    "state_match": false,
+    "union": 4,
+    "variant": "all_recipes"
+  },
+  {
+    "chosen": 4,
+    "deleted_live": true,
+    "elapsed_ns": 147874550,
+    "error": "ValueError: backup unavailable",
+    "fault": 3,
+    "observation": 3,
+    "post_match": false,
+    "predicted": false,
+    "restored": false,
+    "returncode": 1,
+    "selected": [
+      4
+    ],
+    "state_match": false,
+    "union": 8,
+    "variant": "all_recipes"
+  }
+]

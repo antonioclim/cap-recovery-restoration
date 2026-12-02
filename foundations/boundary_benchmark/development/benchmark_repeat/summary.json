@@ -1,0 +1,43 @@
+{
+  "categories": {
+    "equal": 20,
+    "gain": 7,
+    "loss": 8,
+    "mixed": 5
+  },
+  "methods": {
+    "boundary_cold": {
+      "LOSS": 39,
+      "PRESERVED": 81
+    },
+    "boundary_incremental": {
+      "LOSS": 39,
+      "PRESERVED": 81
+    },
+    "budget_zero": {
+      "PRESERVED": 12,
+      "UNKNOWN": 108
+    },
+    "dp_cold": {
+      "LOSS": 39,
+      "PRESERVED": 81
+    },
+    "dp_incremental": {
+      "LOSS": 39,
+      "PRESERVED": 81
+    },
+    "greedy": {
+      "PRESERVED": 81,
+      "UNKNOWN": 39
+    },
+    "milp_certified": {
+      "LOSS": 39,
+      "PRESERVED": 81
+    }
+  },
+  "oracle_subset_checks": 12572,
+  "pairs": 40,
+  "python": "3.13.5",
+  "runs": 840,
+  "scipy": "1.17.0"
+}

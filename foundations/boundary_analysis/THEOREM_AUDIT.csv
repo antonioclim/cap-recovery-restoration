@@ -1,0 +1,24 @@
+﻿id,canonical_phase,result,audit,priority_classification,scope_and_limit,destination
+T1,3A,Higher-order separation,valid finite construction,known combinatorial separation,"common preparation before reveal; fixed n,k",A/main
+T2,3A,Exact preservation,valid iff,downset/antichain transfer,same catalogue and contract; complete old frontier,A/main
+T3,3A,Membership complexity,valid reduction,conformant planning/SAT antecedents,explicit deterministic model; unary horizon,supplement
+T4,3A,Minimum lost set,valid reduction,hitting set transfer,separate minimum cardinality from inclusion minimal,supplement
+T5,3A,Local replacement,valid iff,monotone reachability/simulation,nonnegative additive vector costs; no destructive effects or concurrent failure,supplement
+T5b,3A,Repair-preservation complexity,valid reduction,Set Cover transfer,finite monotone rule semantics; declared encoding,supplement
+T6,3A,Coupled projection,valid,quantified strategy projection,fixed common policy over latent states; rectangular product,supplement
+T7,3A,Certificate transport,valid sufficient witness,regression verification transfer,failed replay not infeasibility; total checking cost not guaranteed lower,methods
+T8,3A,EIC semantics,model definition,benchmark not novelty theorem,finite rule edits and budget; no real code execution in 3A,supplement
+T9,3A,Insurance law,valid scoped iff,model-specific candidate,one shock; exact prep/reveal/diagnostic semantics,supplement
+T10,3B,Adversarial recurrence,valid,strong planning transfer,lifted intersection across branches; finite horizon,supplement
+T11,3B,PSPACE completeness,valid scoped reduction,bounded strong planning antecedents,"explicit model; unary horizon; hidden clause state, observed universal moves",supplement
+T12,3B,Uniform refinement,valid sufficient,alternating simulation antecedents,"same horizon, contract; public observation/action mapping; synchronous, no asynchronous iff",supplement
+T13,3B,Correlated evidence projection,valid,relation/policy projection transfer,nonempty fibres only; fixed policy set; cost of obtaining observations separate,supplement
+T14,3B,Dependency invalidation,valid conservative,incremental verification antecedents,complete semantic dependencies including all possible successors and trust contract,methods
+T15,3B,Sequential insurance law,valid scoped iff,model-specific candidate,"fixed hidden envelope; repeated shocks, full reveal, no emergency, exact revocation semantics; union alone insufficient",supplement
+T16,3B,Emergency reconfiguration,valid scoped iff,model-specific candidate,"one shock, full reveal, declared permissions, capacity≥1 for nonempty family",supplement
+T17,4B,Constrained covering,valid scoped iff,set covering reduction; scoped contract candidate,"one preparation and shock, certified in advance, one rule per observed block, no edits/diagnostics/revocations afterward",A/main
+T18,4B,Union quotient,valid scoped iff,quotient transfer; scoped integration candidate,membership depends only on union; repeated-shock counterexample verified,A/main
+T19,4B,Private fault witness,valid tight bound,private-element combinatorial argument,fixed catalogue; minimal lost family; same union implies same membership,A/main
+T20,4B,Exact loss counting,valid,standard zeta/Mobius transform applied,"label dependence, big-int bit complexity, membership cost separate",A/main
+T21,4B,Persistence equivalence,valid induction,finite transition equivalence transfer,complete deterministic state/operation semantics; no OS/concurrency guarantee,methods
+C5A,5A,Attainable-maximal boundary,valid corollary; 46208 small checks,downset/cofinality; scoped integration candidate,complete old frontier required; audit only not integrated into PCEC,A/main

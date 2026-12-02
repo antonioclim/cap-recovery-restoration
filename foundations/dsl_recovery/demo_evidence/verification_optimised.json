@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "models": 14,
+  "audited_model_successors": 21141,
+  "preservation_bundles": 8,
+  "individual_proofs": 9,
+  "inverse_proofs": 48,
+  "inverse_model_successors": 66945,
+  "native_build_records": 398,
+  "runtime_trace_rows": 184,
+  "runtime_path_records": 41,
+  "physical_fault_events_in_path_logs": 58,
+  "reconstruction_events_in_path_logs": 112,
+  "source_pairs": 16,
+  "tampered_proof": "REJECTED"
+}

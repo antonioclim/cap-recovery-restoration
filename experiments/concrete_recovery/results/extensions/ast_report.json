@@ -1,0 +1,21 @@
+{
+  "inputs": 32,
+  "old": "(x & 31 ^ 5) + 0 ^ 0",
+  "rejected_invalid": [
+    "f(x)",
+    "x.__class__",
+    "(x:=1)",
+    "[x][0]",
+    "True",
+    "1.5",
+    "x / 2",
+    "x ** 31",
+    "y",
+    "32",
+    "-1",
+    "lambda: x",
+    "__import__(\"os\")"
+  ],
+  "updated": "x ^ 5",
+  "wrong_mismatches": 32
+}

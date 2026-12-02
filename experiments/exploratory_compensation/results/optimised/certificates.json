@@ -1,0 +1,8882 @@
+[
+  {
+    "certificate": {
+      "binding": "a491842a422766dda36643ca2e51f2d8300aa4dc4b2765aaf3f6c24a576a7298",
+      "boundary": [
+        15
+      ],
+      "calls": 8,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 2,
+          "obligation": 15
+        },
+        {
+          "max_failure": 4,
+          "obligation": 15
+        }
+      ],
+      "mask": 6,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "G3-derived: complementary slot and probe",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 4,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "1b1cbd276a9af7d8c6b6b1c50a5aec3ceccb867099a4ff496eeaf75d004f3e85",
+      "boundary": [
+        15
+      ],
+      "calls": 5,
+      "cost": 1,
+      "cuts": [
+        {
+          "max_failure": 2,
+          "obligation": 15
+        }
+      ],
+      "mask": 1,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "G3-derived: compound cheaper",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 4,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "8f7b2cb135f1d86f8c1a0f2e6756dc272756949217a289dd90bffb6c43538819",
+      "boundary": [
+        15
+      ],
+      "calls": 2,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 1,
+          "obligation": 15
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        }
+      ],
+      "name": "G3-derived: impossible without missing actions",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 4,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "3a83db8667fb57a0d41dff7b48110075f4bb893e6745d593e75578377175ea06",
+      "boundary": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12
+      ],
+      "calls": 30,
+      "cost": 3,
+      "cuts": [
+        {
+          "max_failure": 124,
+          "obligation": 3
+        },
+        {
+          "max_failure": 122,
+          "obligation": 5
+        },
+        {
+          "max_failure": 110,
+          "obligation": 6
+        }
+      ],
+      "mask": 1,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            5,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            6,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            12,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "shared architecture versus local pair repair",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "1f0faf4540ccffc0ed2d2fab31809e678ab317ea0f1e498e1ed01aa25f095881",
+      "boundary": [
+        15
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 4,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "no regression",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 4,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "4f65606937e23f91ad67a071f5f2d9f73663a3301fe759fcd332eb068e9823f1",
+      "boundary": [
+        15
+      ],
+      "calls": 7,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 30,
+          "obligation": 15
+        }
+      ],
+      "mask": 1,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            6,
+            2,
+            2
+          ],
+          [
+            13,
+            1,
+            1
+          ],
+          [
+            15,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            5,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            15,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-00",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            6,
+            2,
+            2
+          ],
+          [
+            13,
+            1,
+            1
+          ],
+          [
+            15,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "a7c612987ff3a4c04aad5c176cbbd5b1207e92b25d716832c7a8972c8710c26a",
+      "boundary": [
+        15
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            14,
+            2,
+            1
+          ],
+          [
+            15,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-01",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            14,
+            2,
+            1
+          ],
+          [
+            15,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "ed2cffbfb38cf32472c6f8c040a57538b593e055b7572614889fc2c044a6c85d",
+      "boundary": [
+        11
+      ],
+      "calls": 7,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 30,
+          "obligation": 11
+        }
+      ],
+      "mask": 1,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            9,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            12,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            5,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-02",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            9,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            8,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "9d69208c16ab1ca07386fa00c43fdaee5de96ed11ed1116d37b37b0337c17e9e",
+      "boundary": [
+        3,
+        9,
+        12
+      ],
+      "calls": 21,
+      "cost": 6,
+      "cuts": [
+        {
+          "max_failure": 15,
+          "obligation": 9
+        },
+        {
+          "max_failure": 29,
+          "obligation": 9
+        },
+        {
+          "max_failure": 30,
+          "obligation": 9
+        }
+      ],
+      "mask": 19,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            3,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-03",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            12,
+            1,
+            2
+          ],
+          [
+            9,
+            2,
+            1
+          ],
+          [
+            12,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "4e7c97feb81f337d10ca0a7311f41a37b1ed9d277f5b5bae33443a93efc47728",
+      "boundary": [
+        15
+      ],
+      "calls": 7,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 30,
+          "obligation": 15
+        }
+      ],
+      "mask": 1,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            11,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-04",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            11,
+            1,
+            2
+          ],
+          [
+            10,
+            1,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "f0b6024ab711c581c32d4c7c1ea3928f24b1e7ea157bb839f3c93b88e6cb8cfe",
+      "boundary": [
+        15
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 15
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            7,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-05",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            7,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            14,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "2ef8c03c34ffeaf3e37f57e2eadd10b3290dad7c7ee71fabb8c70c6c5cc4e1ae",
+      "boundary": [
+        11
+      ],
+      "calls": 7,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 30,
+          "obligation": 11
+        }
+      ],
+      "mask": 1,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            9,
+            1,
+            1
+          ],
+          [
+            11,
+            1,
+            2
+          ],
+          [
+            10,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            15,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-06",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            9,
+            1,
+            1
+          ],
+          [
+            11,
+            1,
+            2
+          ],
+          [
+            10,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "23cb2a3f287a1e7f2e2014ac5a70099140cfe3db635c5a5518e93dc1bee5e655",
+      "boundary": [
+        13
+      ],
+      "calls": 7,
+      "cost": 3,
+      "cuts": [
+        {
+          "max_failure": 30,
+          "obligation": 13
+        }
+      ],
+      "mask": 1,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            5,
+            2,
+            2
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            2
+          ],
+          [
+            13,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-07",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            5,
+            2,
+            2
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            2
+          ],
+          [
+            13,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "51dfa399e170bb6fd45ac61ec4ad632d22af093627388308c2aa23b3dcf5dd30",
+      "boundary": [
+        10,
+        13
+      ],
+      "calls": 24,
+      "cost": 8,
+      "cuts": [
+        {
+          "max_failure": 15,
+          "obligation": 13
+        },
+        {
+          "max_failure": 27,
+          "obligation": 13
+        },
+        {
+          "max_failure": 29,
+          "obligation": 13
+        },
+        {
+          "max_failure": 30,
+          "obligation": 13
+        }
+      ],
+      "mask": 23,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            10,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-08",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            10,
+            1,
+            2
+          ],
+          [
+            13,
+            2,
+            2
+          ],
+          [
+            8,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "b4eac59d0d625d20768eb239ed69088d9265dfd1b7382572eb7cb9f7e1fab5df",
+      "boundary": [
+        2,
+        12
+      ],
+      "calls": 8,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 3,
+          "obligation": 2
+        }
+      ],
+      "mask": 16,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            12,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            11,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            6,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-09",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            12,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "4ae7ae01dd2d9b4a7b8a91a01c3f786361c770aa84b0f9a75665aa664d4ba011",
+      "boundary": [
+        15
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "rules": [
+          [
+            15,
+            2,
+            2
+          ],
+          [
+            3,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            11,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-10",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            15,
+            2,
+            2
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            11,
+            1,
+            2
+          ],
+          [
+            5,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "344903cf9a294978a5249ef1ee776382daf862024fe8953f90210d42e429765c",
+      "boundary": [
+        15
+      ],
+      "calls": 7,
+      "cost": 1,
+      "cuts": [
+        {
+          "max_failure": 25,
+          "obligation": 15
+        }
+      ],
+      "mask": 2,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            7,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            13,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-11",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            7,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "472a28c51a3eae4cd987f5ef80180db3e904f3de692521b85c5d0be278860acb",
+      "boundary": [
+        11,
+        13
+      ],
+      "calls": 12,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 30,
+          "obligation": 11
+        },
+        {
+          "max_failure": 31,
+          "obligation": 13
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            11,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-12",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            11,
+            2,
+            1
+          ],
+          [
+            13,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "27b7e10afff1fbf84b498259cc043a40c825743def155dd35666b6d77c73b903",
+      "boundary": [
+        15
+      ],
+      "calls": 7,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 23,
+          "obligation": 15
+        }
+      ],
+      "mask": 8,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            7,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            12,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-13",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            7,
+            2,
+            2
+          ],
+          [
+            9,
+            1,
+            2
+          ],
+          [
+            13,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "31dd8974aeb9e2da983c252a5503863fb35e57e537d796ade97914ee217ad6b6",
+      "boundary": [
+        15
+      ],
+      "calls": 7,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 23,
+          "obligation": 15
+        }
+      ],
+      "mask": 8,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            10,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            15,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-14",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            10,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            6,
+            2,
+            2
+          ],
+          [
+            12,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "87db2b17e099d879f0f67d04868f711fb1733a94c2a4973210dc82f25950c6e2",
+      "boundary": [
+        14
+      ],
+      "calls": 7,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 30,
+          "obligation": 14
+        }
+      ],
+      "mask": 1,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "rules": [
+          [
+            14,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            12,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            13,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-15",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            14,
+            1,
+            2
+          ],
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            14,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "2e32c1b774b4d3ca91bca51adbf7318e7dcc194245f5982d3bb5b4dbc7038cbd",
+      "boundary": [
+        7,
+        8
+      ],
+      "calls": 13,
+      "cost": 3,
+      "cuts": [
+        {
+          "max_failure": 15,
+          "obligation": 7
+        },
+        {
+          "max_failure": 19,
+          "obligation": 7
+        }
+      ],
+      "mask": 24,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            13,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-16",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            8,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            6,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "fa45288f86344f4cb95090b6ea8a7d4572e0221257d4d5fcfde9181d8eae3801",
+      "boundary": [
+        15
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 15
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rules": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            12,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            11,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            12,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-17",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            6,
+            2,
+            2
+          ],
+          [
+            13,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "6e1379562f0b5f5be082bf21e701344bd59f86a02e6bb142ed47038edb5d8708",
+      "boundary": [
+        15
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 15
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            14,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            12,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-18",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            14,
+            1,
+            2
+          ],
+          [
+            9,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "78bf6437bd5418ce160a2c40cc3f4580b76d28f5393c2265d86c82ff59812961",
+      "boundary": [
+        15
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            7,
+            1,
+            1
+          ],
+          [
+            15,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            11,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-19",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            7,
+            1,
+            1
+          ],
+          [
+            15,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "08ca6ca36a8672bacb4e728dd52213fc276597949ec9197f2af14fc7855dc2cc",
+      "boundary": [
+        6
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "rules": [
+          [
+            6,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            12,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            6,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-20",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            6,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "c0793121db63590cd1ed46407dfa447421e5f7b8d46fc61f7fd78bec2b951933",
+      "boundary": [
+        7,
+        14
+      ],
+      "calls": 9,
+      "cost": 1,
+      "cuts": [
+        {
+          "max_failure": 13,
+          "obligation": 14
+        }
+      ],
+      "mask": 16,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            12,
+            1,
+            2
+          ],
+          [
+            7,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            6,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            15,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-21",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            12,
+            1,
+            2
+          ],
+          [
+            7,
+            1,
+            2
+          ],
+          [
+            8,
+            1,
+            2
+          ],
+          [
+            14,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "f75ea84f1b46cd44e3362b685f8c031c05979053e8b10b457d5b63bcdf20f61b",
+      "boundary": [
+        15
+      ],
+      "calls": 7,
+      "cost": 1,
+      "cuts": [
+        {
+          "max_failure": 7,
+          "obligation": 15
+        }
+      ],
+      "mask": 8,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            13,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            5,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            11,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-22",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            13,
+            2,
+            1
+          ],
+          [
+            8,
+            2,
+            2
+          ],
+          [
+            14,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "f28ed4e775cc645e1dcd4269d7494335c3ba1f161cb2f3bee17195e5f7af6a2c",
+      "boundary": [
+        15
+      ],
+      "calls": 12,
+      "cost": 4,
+      "cuts": [
+        {
+          "max_failure": 13,
+          "obligation": 15
+        },
+        {
+          "max_failure": 30,
+          "obligation": 15
+        }
+      ],
+      "mask": 17,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            10,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            11,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-23",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            10,
+            1,
+            1
+          ],
+          [
+            6,
+            1,
+            1
+          ],
+          [
+            10,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "54f3687c8aebe75e87f61f6d497c5dc49417295aa01c7c5bf4ba425626dd374e",
+      "boundary": [
+        15
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            15,
+            2,
+            2
+          ],
+          [
+            9,
+            2,
+            1
+          ],
+          [
+            14,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-24",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            15,
+            2,
+            2
+          ],
+          [
+            9,
+            2,
+            1
+          ],
+          [
+            14,
+            2,
+            2
+          ],
+          [
+            5,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "ea488b31bea1b18b419f040d48cbbbba6cfdf50dc3f8d2709b0549e02a9dd460",
+      "boundary": [
+        15
+      ],
+      "calls": 7,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 30,
+          "obligation": 15
+        }
+      ],
+      "mask": 1,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            14,
+            1,
+            2
+          ],
+          [
+            8,
+            2,
+            2
+          ],
+          [
+            13,
+            1,
+            1
+          ],
+          [
+            15,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            15,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-25",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            14,
+            1,
+            2
+          ],
+          [
+            8,
+            2,
+            2
+          ],
+          [
+            13,
+            1,
+            1
+          ],
+          [
+            15,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "e357134b2fb2a2e5497886b1a5d8e2357fa1c2109f83f72627fff9f0cbc535db",
+      "boundary": [
+        11
+      ],
+      "calls": 7,
+      "cost": 1,
+      "cuts": [
+        {
+          "max_failure": 3,
+          "obligation": 11
+        }
+      ],
+      "mask": 8,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            3,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            13,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-26",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            11,
+            2,
+            2
+          ],
+          [
+            10,
+            2,
+            2
+          ],
+          [
+            9,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "ffdc280c31c091e7cfad9639738e350f3935b1442cd7cc0730f35ef4b5b49cc0",
+      "boundary": [
+        9,
+        12
+      ],
+      "calls": 8,
+      "cost": 1,
+      "cuts": [
+        {
+          "max_failure": 27,
+          "obligation": 9
+        }
+      ],
+      "mask": 4,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "rules": [
+          [
+            8,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            15,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-27",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            8,
+            2,
+            1
+          ],
+          [
+            9,
+            2,
+            2
+          ],
+          [
+            4,
+            1,
+            2
+          ],
+          [
+            12,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "8e0681ec5044f574c2efb9efd1bf99388359fc7b595a6ea8e3031f9610dc169d",
+      "boundary": [
+        11
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            11,
+            2,
+            2
+          ],
+          [
+            11,
+            2,
+            2
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-28",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            11,
+            2,
+            2
+          ],
+          [
+            11,
+            2,
+            2
+          ],
+          [
+            8,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "6d63e17487e5bb3d4150793cb9052539271755c942acb21a243b058f1b64c598",
+      "boundary": [
+        15
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 15
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            11,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            11,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            5,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-29",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            11,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            11,
+            2,
+            1
+          ],
+          [
+            5,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "a4a1b22e75e502a4aca0783bf1f3d6b85c5590a34f2429f8f7032086b5f760c6",
+      "boundary": [
+        15
+      ],
+      "calls": 21,
+      "cost": 4,
+      "cuts": [
+        {
+          "max_failure": 7,
+          "obligation": 15
+        },
+        {
+          "max_failure": 11,
+          "obligation": 15
+        },
+        {
+          "max_failure": 25,
+          "obligation": 15
+        },
+        {
+          "max_failure": 13,
+          "obligation": 15
+        }
+      ],
+      "mask": 18,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            5,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-30",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            15,
+            2,
+            1
+          ],
+          [
+            9,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "e467fea9c2a42c5f1229572395c1890420ccefcf5845ad0b9839d14720b936de",
+      "boundary": [
+        15
+      ],
+      "calls": 12,
+      "cost": 4,
+      "cuts": [
+        {
+          "max_failure": 23,
+          "obligation": 15
+        },
+        {
+          "max_failure": 30,
+          "obligation": 15
+        }
+      ],
+      "mask": 9,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            9,
+            2,
+            2
+          ],
+          [
+            12,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            15,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-31",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            9,
+            2,
+            2
+          ],
+          [
+            12,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            11,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "3493a65dccbd1168579800dbee8a0caa255552545e70282cfbc4a583b005ef08",
+      "boundary": [
+        13
+      ],
+      "calls": 12,
+      "cost": 4,
+      "cuts": [
+        {
+          "max_failure": 27,
+          "obligation": 13
+        },
+        {
+          "max_failure": 29,
+          "obligation": 13
+        }
+      ],
+      "mask": 6,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            9,
+            1,
+            2
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            11,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-32",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            9,
+            1,
+            2
+          ],
+          [
+            8,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            12,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "175c244a1dbae45d9025927eda0907419c8ce59bfd91703afce6a5d034ac41d4",
+      "boundary": [
+        15
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            15,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-33",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            15,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "36fbbe4f2182e82b13170028c3ebc4f6222293c15a30caa6f5f112d09e98070e",
+      "boundary": [
+        7,
+        11,
+        13
+      ],
+      "calls": 14,
+      "cost": 4,
+      "cuts": [
+        {
+          "max_failure": 29,
+          "obligation": 7
+        },
+        {
+          "max_failure": 30,
+          "obligation": 7
+        }
+      ],
+      "mask": 3,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            13,
+            1,
+            1
+          ],
+          [
+            11,
+            2,
+            2
+          ],
+          [
+            8,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-34",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            13,
+            1,
+            1
+          ],
+          [
+            11,
+            2,
+            2
+          ],
+          [
+            8,
+            2,
+            2
+          ],
+          [
+            7,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "3f0c107a8fced043f3ca4dd2f18ce24ae3fb5dd08bac555a1ebd0c1df1e380e6",
+      "boundary": [
+        15
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 15
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rules": [
+          [
+            2,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-35",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            7,
+            1,
+            1
+          ],
+          [
+            15,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "e3c5de760349d814c2e60ad4617ac3e72af7d94e8c9651e8ecc7c097d70c1dda",
+      "boundary": [
+        1,
+        6,
+        12
+      ],
+      "calls": 14,
+      "cost": 4,
+      "cuts": [
+        {
+          "max_failure": 15,
+          "obligation": 1
+        },
+        {
+          "max_failure": 30,
+          "obligation": 1
+        }
+      ],
+      "mask": 17,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            6,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            12,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            5,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-36",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            6,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            6,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "10966871b6d9d90beb709bc992bc4c8c882003a6f03aacfc56f7e5ed242c6728",
+      "boundary": [
+        15
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 15
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            11,
+            2,
+            1
+          ],
+          [
+            5,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            11,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-37",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            11,
+            2,
+            1
+          ],
+          [
+            5,
+            1,
+            1
+          ],
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            11,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "21634e08c9fdc4b14784ae464084cb603ccd3663afad12c3f9327c24ed77d079",
+      "boundary": [
+        15
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rules": [
+          [
+            15,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            6,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-38",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            15,
+            1,
+            2
+          ],
+          [
+            8,
+            2,
+            1
+          ],
+          [
+            15,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "4700b449ff5788256671b9e07ddde8b0054b9c5cb9f234a5e6515426295ee908",
+      "boundary": [
+        15
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            15,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-39",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            15,
+            1,
+            2
+          ],
+          [
+            5,
+            1,
+            1
+          ],
+          [
+            10,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "a9eccf66099289ee02188ce22e793e0858094ae26276fe091185a7d6f0d27783",
+      "boundary": [
+        14
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 14
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            11,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-40",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            12,
+            1,
+            1
+          ],
+          [
+            4,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "9a09f4798cd4c02ec354c90b0d710a8b60c4751d6e925f98d0914a2222f002f7",
+      "boundary": [
+        15
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 15
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            12,
+            2,
+            2
+          ],
+          [
+            9,
+            2,
+            1
+          ],
+          [
+            7,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            6,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-41",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            12,
+            2,
+            2
+          ],
+          [
+            9,
+            2,
+            1
+          ],
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            13,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "2295aad64dae27e766b8fbc3b3bf8dd72f2182986457238f8c16431e7fced5eb",
+      "boundary": [
+        15
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 15
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            9,
+            1,
+            1
+          ],
+          [
+            13,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            12,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-42",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            9,
+            1,
+            1
+          ],
+          [
+            13,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            3,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "4249a4a8bb080127a720204a68e3fda8628645abf8566682ebfba83e60942dbe",
+      "boundary": [
+        15
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 15
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            11,
+            2,
+            2
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            10,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            5,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            6,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-43",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            11,
+            2,
+            2
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            10,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "40e6cc0bb5f5aaa67e2c09308e1d9f64be0f311deed1f4ccb249035fed350656",
+      "boundary": [
+        6,
+        11
+      ],
+      "calls": 14,
+      "cost": 3,
+      "cuts": [
+        {
+          "max_failure": 27,
+          "obligation": 6
+        },
+        {
+          "max_failure": 29,
+          "obligation": 11
+        }
+      ],
+      "mask": 6,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            9,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-44",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            9,
+            2,
+            2
+          ],
+          [
+            11,
+            1,
+            1
+          ],
+          [
+            9,
+            1,
+            2
+          ],
+          [
+            6,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "36930c0453c17cbe2121c51a44739c671f6a87c05d201085e323d12e3beb3afd",
+      "boundary": [
+        15
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 15
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            13,
+            2,
+            1
+          ],
+          [
+            11,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-45",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            13,
+            2,
+            1
+          ],
+          [
+            11,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "948faf3f9732fb9d7a599c04836f471da85848a43126e1fc516b981d291f42ff",
+      "boundary": [
+        6,
+        13
+      ],
+      "calls": 13,
+      "cost": 5,
+      "cuts": [
+        {
+          "max_failure": 15,
+          "obligation": 6
+        },
+        {
+          "max_failure": 30,
+          "obligation": 6
+        }
+      ],
+      "mask": 17,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            13,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            5,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-46",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            13,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            6,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "832ce74ba070699284429a8630f6e9e41c1bf0742b928be4edc97157d5126590",
+      "boundary": [
+        15
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            14,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            5,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            5,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-47",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            14,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "05d2da1bd41f4fd138f708ebac075105a4483b65ac39e0e15390e81195fe528c",
+      "boundary": [
+        15
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            13,
+            2,
+            2
+          ],
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            7,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-48",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            13,
+            2,
+            2
+          ],
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            7,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "f41cb3dc1a01a317de882371efd429823d10dcc97e959179d922538115913a54",
+      "boundary": [
+        10
+      ],
+      "calls": 12,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 3,
+          "obligation": 10
+        },
+        {
+          "max_failure": 30,
+          "obligation": 10
+        }
+      ],
+      "mask": 17,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            2,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            15,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-49",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            10,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "61db106217572dfb6a8a12e055a50c6d9adef832560ba0eb26177ffe38f6926f",
+      "boundary": [
+        15
+      ],
+      "calls": 16,
+      "cost": 7,
+      "cuts": [
+        {
+          "max_failure": 23,
+          "obligation": 15
+        },
+        {
+          "max_failure": 29,
+          "obligation": 15
+        },
+        {
+          "max_failure": 30,
+          "obligation": 15
+        }
+      ],
+      "mask": 11,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "rules": [
+          [
+            8,
+            1,
+            1
+          ],
+          [
+            14,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            6,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-50",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            8,
+            1,
+            1
+          ],
+          [
+            14,
+            1,
+            2
+          ],
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            7,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "033f52b4279108233c150a05a7d6e88473b9310ffbd598c2218a7a50d6b9506e",
+      "boundary": [
+        7,
+        14
+      ],
+      "calls": 2,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            6,
+            1,
+            1
+          ],
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            14,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            6,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            11,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-51",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            6,
+            1,
+            1
+          ],
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            14,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "54612b6f7ae1570d2b9a4031672e46c5a7da6a4821cf4a127175e52575201694",
+      "boundary": [
+        15
+      ],
+      "calls": 12,
+      "cost": 4,
+      "cuts": [
+        {
+          "max_failure": 15,
+          "obligation": 15
+        },
+        {
+          "max_failure": 30,
+          "obligation": 15
+        }
+      ],
+      "mask": 17,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            14,
+            2,
+            2
+          ],
+          [
+            14,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            15,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-52",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            14,
+            2,
+            2
+          ],
+          [
+            14,
+            1,
+            2
+          ],
+          [
+            11,
+            1,
+            2
+          ],
+          [
+            15,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "2932de2a5703b3331150d24ea2146a02cd1fd6e8988cd073f9e87856c14572f2",
+      "boundary": [
+        15
+      ],
+      "calls": 7,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 30,
+          "obligation": 15
+        }
+      ],
+      "mask": 1,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            15,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            6,
+            2,
+            1
+          ],
+          [
+            13,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            6,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-53",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            15,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            6,
+            2,
+            1
+          ],
+          [
+            13,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "c7a043a03c5bffd3283696c99ed1c531c49130e2d6d5d96c1dbcf3800f2aa4a3",
+      "boundary": [
+        15
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            15,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            9,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-54",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            15,
+            2,
+            1
+          ],
+          [
+            8,
+            2,
+            1
+          ],
+          [
+            12,
+            1,
+            2
+          ],
+          [
+            6,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "616ce49b4bb9e4bca6ee0af6e985a3da579fefd16160841ea889dc144811bdf6",
+      "boundary": [
+        15
+      ],
+      "calls": 7,
+      "cost": 3,
+      "cuts": [
+        {
+          "max_failure": 30,
+          "obligation": 15
+        }
+      ],
+      "mask": 1,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            9,
+            1,
+            2
+          ],
+          [
+            13,
+            1,
+            1
+          ],
+          [
+            14,
+            2,
+            2
+          ],
+          [
+            8,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            12,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-55",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            9,
+            1,
+            2
+          ],
+          [
+            13,
+            1,
+            1
+          ],
+          [
+            14,
+            2,
+            2
+          ],
+          [
+            8,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "221bb63df5667bdfc214482e486ae1308a99b39c4e4e63e383d444bd931e8719",
+      "boundary": [
+        15
+      ],
+      "calls": 12,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 27,
+          "obligation": 15
+        },
+        {
+          "max_failure": 29,
+          "obligation": 15
+        }
+      ],
+      "mask": 6,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            13,
+            1,
+            2
+          ],
+          [
+            11,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            6,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-56",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            13,
+            1,
+            2
+          ],
+          [
+            11,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "7534cfd2bced7c59941ba2a7b04925ced0f06b2b32dd258bc470d7ff7f63b080",
+      "boundary": [
+        15
+      ],
+      "calls": 7,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 29,
+          "obligation": 15
+        }
+      ],
+      "mask": 2,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rules": [
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            9,
+            2,
+            1
+          ],
+          [
+            5,
+            1,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            5,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-57",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            9,
+            2,
+            1
+          ],
+          [
+            5,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "69d722459aca575fd8fbb50a2f352f452d40fa5518f1562c0d014b8741355a2f",
+      "boundary": [
+        15
+      ],
+      "calls": 1,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            15,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-58",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            15,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            9,
+            1,
+            2
+          ],
+          [
+            7,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "9a3f91647344bf40b0c36c36a2ccaf931d4e046503bf5abe02d1ff2af841ca31",
+      "boundary": [
+        15
+      ],
+      "calls": 12,
+      "cost": 3,
+      "cuts": [
+        {
+          "max_failure": 23,
+          "obligation": 15
+        },
+        {
+          "max_failure": 30,
+          "obligation": 15
+        }
+      ],
+      "mask": 9,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 0,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "rules": [
+          [
+            6,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 2,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            15,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            10,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-59",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            6,
+            2,
+            2
+          ],
+          [
+            11,
+            2,
+            1
+          ],
+          [
+            9,
+            1,
+            1
+          ],
+          [
+            12,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "24559d920a8227003a0121de0030577f665b168bf799b7c4946d82c267d3c7ba",
+      "boundary": [
+        7,
+        9,
+        12
+      ],
+      "calls": 3,
+      "cost": 0,
+      "cuts": [],
+      "mask": 0,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            12,
+            1,
+            1
+          ],
+          [
+            9,
+            2,
+            1
+          ],
+          [
+            7,
+            1,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            14,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-60",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            12,
+            1,
+            1
+          ],
+          [
+            9,
+            2,
+            1
+          ],
+          [
+            7,
+            1,
+            1
+          ],
+          [
+            8,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "fc61e902421f584ba8bab24b30f86bac5dc3db229d0f81d2c9c48cfd3c3cf753",
+      "boundary": [
+        15
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 15
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            14,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 3,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            7,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-61",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            12,
+            2,
+            1
+          ],
+          [
+            14,
+            2,
+            1
+          ],
+          [
+            9,
+            1,
+            1
+          ],
+          [
+            15,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "840fd35621c551143d0f5e14d493b8886ff645137bcbe5658e8eb5943585cd7f",
+      "boundary": [
+        15
+      ],
+      "calls": 12,
+      "cost": 2,
+      "cuts": [
+        {
+          "max_failure": 7,
+          "obligation": 15
+        },
+        {
+          "max_failure": 30,
+          "obligation": 15
+        }
+      ],
+      "mask": 9,
+      "status": "OPTIMAL"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "rules": [
+          [
+            7,
+            2,
+            1
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            13,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            12,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-62",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            8,
+            1,
+            2
+          ],
+          [
+            15,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "certificate": {
+      "binding": "c1f05a20f3672361e7fcf54b0037b48421612653934563d42b9f89ddfe4522c2",
+      "boundary": [
+        7,
+        9
+      ],
+      "calls": 6,
+      "cost": null,
+      "cuts": [
+        {
+          "max_failure": 31,
+          "obligation": 7
+        }
+      ],
+      "mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 2,
+        "d": 4,
+        "obs": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "rules": [
+          [
+            6,
+            2,
+            2
+          ]
+        ]
+      },
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 3,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            8,
+            1,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            4,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "exploratory-63",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 1,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            6,
+            2,
+            2
+          ],
+          [
+            9,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            7,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  }
+]

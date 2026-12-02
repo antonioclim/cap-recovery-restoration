@@ -1,0 +1,43 @@
+{
+  "actions": [
+    "a"
+  ],
+  "contract": "same-label",
+  "goal": [
+    false,
+    true,
+    false
+  ],
+  "horizon": 1,
+  "initial": [
+    [
+      0
+    ]
+  ],
+  "labels": [
+    "j"
+  ],
+  "obs": [
+    "start",
+    "ok",
+    "bad"
+  ],
+  "trans": [
+    [
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      [
+        1
+      ]
+    ],
+    [
+      [
+        2
+      ]
+    ]
+  ]
+}

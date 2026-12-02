@@ -1,0 +1,293 @@
+{
+  "counts": {
+    "closed_form_insurance_models": 220,
+    "closed_form_memberships": 1556,
+    "coupled_rectangle_comparisons": 2696,
+    "fallback_obligations": 121,
+    "hitting_set_reductions": 120,
+    "incremental_comparisons": 240,
+    "insurance_memberships": 144,
+    "insurance_models": 9,
+    "insurance_transition_audits": 67088,
+    "local_replacement_certificates": 190,
+    "preservation_bundles": 242,
+    "random_tables": 240,
+    "repair_front_comparisons": 2380,
+    "repair_rule_pairs": 300,
+    "sat_reductions": 150,
+    "seed": 20261130,
+    "set_cover_full_restore_reductions": 120,
+    "set_cover_reductions": 120,
+    "subset_memberships": 2824,
+    "tamper_rejections": 7,
+    "tiny_brute_policy_comparisons": 80,
+    "transported_obligations": 119,
+    "unary_forest_comparisons": 160
+  },
+  "coupling_counterexample": {
+    "pointwise_preservation": true,
+    "robust_preservation": false
+  },
+  "insurance": {
+    "capacity_2": {
+      "family_count_including_empty": 11,
+      "marginal_count": 4,
+      "maxima": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12
+      ],
+      "minimal_incompatible": [
+        7,
+        11,
+        13,
+        14
+      ],
+      "model_sha256": "ccde38dc94c7f41dafff2d7c0bf2adc6fafbff896cc4b07d94b883e37fa0fcec",
+      "spec": {
+        "budget": 6,
+        "capacity": 2,
+        "diagnose": false,
+        "diagnosis_cost": 1,
+        "horizon": 7,
+        "initial_rules": 0,
+        "n": 4,
+        "sensor": "full"
+      },
+      "states": 417,
+      "transition_checks": 6672
+    },
+    "capacity_2_to_flexible_transport": {
+      "fallback": 0,
+      "transported": 6
+    },
+    "diagnosis_slack": {
+      "family_count_including_empty": 16,
+      "marginal_count": 4,
+      "maxima": [
+        15
+      ],
+      "minimal_incompatible": [],
+      "model_sha256": "76db885032a975ae9f2397a3f5d913bb3c994c25102bede4c9162b8fabbc0c94",
+      "spec": {
+        "budget": 7,
+        "capacity": 4,
+        "diagnose": true,
+        "diagnosis_cost": 1,
+        "horizon": 8,
+        "initial_rules": 0,
+        "n": 4,
+        "sensor": "hidden"
+      },
+      "states": 1041,
+      "transition_checks": 16656
+    },
+    "diagnosis_tight": {
+      "family_count_including_empty": 15,
+      "marginal_count": 4,
+      "maxima": [
+        7,
+        11,
+        13,
+        14
+      ],
+      "minimal_incompatible": [
+        15
+      ],
+      "model_sha256": "58ee8ca1f1f619aa9b7e7763a580f1146d4d57e55b3499f44278c8b2bd03ec09",
+      "spec": {
+        "budget": 6,
+        "capacity": 4,
+        "diagnose": true,
+        "diagnosis_cost": 1,
+        "horizon": 8,
+        "initial_rules": 0,
+        "n": 4,
+        "sensor": "hidden"
+      },
+      "states": 817,
+      "transition_checks": 13072
+    },
+    "flexible": {
+      "family_count_including_empty": 16,
+      "marginal_count": 4,
+      "maxima": [
+        15
+      ],
+      "minimal_incompatible": [],
+      "model_sha256": "6ef0f4d20a5d0581f0cc0ed76b9fc9f2fb23d67263b85ec02095f61bd17ccfc8",
+      "spec": {
+        "budget": 6,
+        "capacity": 4,
+        "diagnose": false,
+        "diagnosis_cost": 1,
+        "horizon": 7,
+        "initial_rules": 0,
+        "n": 4,
+        "sensor": "full"
+      },
+      "states": 545,
+      "transition_checks": 8720
+    },
+    "hidden": {
+      "family_count_including_empty": 5,
+      "marginal_count": 4,
+      "maxima": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "minimal_incompatible": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12
+      ],
+      "model_sha256": "2cd2cfe770bac72841f16fd061e0485646e90560b1e99cf06f0f57c86aeaebc2",
+      "spec": {
+        "budget": 6,
+        "capacity": 4,
+        "diagnose": false,
+        "diagnosis_cost": 1,
+        "horizon": 7,
+        "initial_rules": 0,
+        "n": 4,
+        "sensor": "hidden"
+      },
+      "states": 545,
+      "transition_checks": 8720
+    },
+    "insufficient_budget": {
+      "family_count_including_empty": 1,
+      "marginal_count": 0,
+      "maxima": [
+        0
+      ],
+      "minimal_incompatible": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "model_sha256": "3721fbf2d96fd11c3c08977d5dee65deed5c3c729bb21af9c76ef67a88d50f7c",
+      "spec": {
+        "budget": 1,
+        "capacity": 4,
+        "diagnose": false,
+        "diagnosis_cost": 1,
+        "horizon": 7,
+        "initial_rules": 0,
+        "n": 4,
+        "sensor": "full"
+      },
+      "states": 41,
+      "transition_checks": 656
+    },
+    "parity": {
+      "family_count_including_empty": 9,
+      "marginal_count": 4,
+      "maxima": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "minimal_incompatible": [
+        5,
+        10
+      ],
+      "model_sha256": "e733ef3979236bbb2cf86a3eeed72908c7f4d8f6dec5a50144dd0a4b500173c9",
+      "spec": {
+        "budget": 6,
+        "capacity": 4,
+        "diagnose": false,
+        "diagnosis_cost": 1,
+        "horizon": 7,
+        "initial_rules": 0,
+        "n": 4,
+        "sensor": "parity"
+      },
+      "states": 545,
+      "transition_checks": 8720
+    },
+    "preinstalled": {
+      "family_count_including_empty": 16,
+      "marginal_count": 4,
+      "maxima": [
+        15
+      ],
+      "minimal_incompatible": [],
+      "model_sha256": "2ee8f93b740739cefc0dbe04e274eecbba0c0d63b2e0a93a0218ff8b43d51071",
+      "spec": {
+        "budget": 2,
+        "capacity": 4,
+        "diagnose": false,
+        "diagnosis_cost": 1,
+        "horizon": 3,
+        "initial_rules": 15,
+        "n": 4,
+        "sensor": "full"
+      },
+      "states": 121,
+      "transition_checks": 1936
+    },
+    "preinstalled_hidden": {
+      "family_count_including_empty": 5,
+      "marginal_count": 4,
+      "maxima": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "minimal_incompatible": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12
+      ],
+      "model_sha256": "24629fec740f02d092e90af03d43155b7c1e34c3057725b81101e46836b9ee7c",
+      "spec": {
+        "budget": 2,
+        "capacity": 4,
+        "diagnose": false,
+        "diagnosis_cost": 1,
+        "horizon": 3,
+        "initial_rules": 15,
+        "n": 4,
+        "sensor": "hidden"
+      },
+      "states": 121,
+      "transition_checks": 1936
+    }
+  },
+  "minimal_lost_set_mask": 14,
+  "resource_vector_counterexample": {
+    "after": [
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "before": [
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "scope": "Synthetic finite models only; no empirical calibration or native software mutation.",
+  "status": "PASS"
+}

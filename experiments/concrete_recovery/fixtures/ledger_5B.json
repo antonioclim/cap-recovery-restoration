@@ -1,0 +1,22 @@
+{
+  "contract": {"d": 4, "contexts": [1,2,4,8], "budget": [4,4], "width": 4},
+  "events": [["A",10],["B",6],["A",-3],["C",8],["B",-2],["C",-1],["A",5],["B",3]],
+  "probe_events": [["A",-4],["B",7],["C",-2],["A",-999],["D",2]],
+  "recipes": [
+    {"id":"event_json", "source":"events.json", "support":1},
+    {"id":"audit_csv", "source":"audit.csv", "support":2},
+    {"id":"sqlite_snapshot", "source":"snapshot.db", "support":4},
+    {"id":"checkpoint_json", "source":"checkpoint.json", "support":8},
+    {"id":"shared_checkpoint", "source":"shared.json", "support":3}
+  ],
+  "fault_survivors": [["events.json","shared.json"],["audit.csv","shared.json"],["snapshot.db"],["checkpoint.json"]],
+  "variants": [
+    {"id":"base", "service":"aggregate", "cap":4, "obs":[0,1,2,3], "recipes":[0,1,2,3]},
+    {"id":"equivalent", "service":"materialized", "cap":4, "obs":[0,1,2,3], "recipes":[0,1,2,3]},
+    {"id":"capacity3", "service":"materialized", "cap":3, "obs":[0,1,2,3], "recipes":[0,1,2,3]},
+    {"id":"coarsen", "service":"materialized", "cap":4, "obs":[0,0,2,3], "recipes":[0,1,2,3]},
+    {"id":"compound", "service":"materialized", "cap":3, "obs":[0,0,2,3], "recipes":[0,1,2,3,4]},
+    {"id":"zero", "service":"materialized", "cap":0, "obs":[0,1,2,3], "recipes":[0,1,2,3]},
+    {"id":"invalid_service", "service":"invalid", "cap":4, "obs":[0,1,2,3], "recipes":[0,1,2,3]}
+  ]
+}

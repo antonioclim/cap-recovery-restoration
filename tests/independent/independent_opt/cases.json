@@ -1,0 +1,514 @@
+[
+  {
+    "architectures": 32,
+    "attainable": 32,
+    "feasible": 8,
+    "name": "7F-differential-00",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 7,
+    "feasible": 1,
+    "name": "7F-differential-01",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 8,
+    "feasible": 1,
+    "name": "7F-differential-02",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 7,
+    "feasible": 1,
+    "name": "7F-differential-03",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 2,
+    "name": "7F-differential-04",
+    "optimum": 3,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 4,
+    "name": "7F-differential-05",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 32,
+    "feasible": 1,
+    "name": "7F-differential-06",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 1,
+    "name": "7F-differential-07",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 32,
+    "feasible": 16,
+    "name": "7F-differential-08",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 1,
+    "name": "7F-differential-09",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 16,
+    "feasible": 8,
+    "name": "7F-differential-10",
+    "optimum": 4,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 8,
+    "feasible": 2,
+    "name": "7F-differential-11",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 32,
+    "feasible": 9,
+    "name": "7F-differential-12",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 7,
+    "feasible": 2,
+    "name": "7F-differential-13",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 32,
+    "feasible": 4,
+    "name": "7F-differential-14",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 10,
+    "feasible": 2,
+    "name": "7F-differential-15",
+    "optimum": 2,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 16,
+    "feasible": 1,
+    "name": "7F-differential-16",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 1,
+    "name": "7F-differential-17",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 16,
+    "feasible": 1,
+    "name": "7F-differential-18",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 7,
+    "feasible": 2,
+    "name": "7F-differential-19",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 32,
+    "feasible": 1,
+    "name": "7F-differential-20",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 8,
+    "feasible": 1,
+    "name": "7F-differential-21",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 16,
+    "feasible": 8,
+    "name": "7F-differential-22",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 3,
+    "feasible": 1,
+    "name": "7F-differential-23",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 16,
+    "feasible": 8,
+    "name": "7F-differential-24",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 9,
+    "feasible": 1,
+    "name": "7F-differential-25",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 32,
+    "feasible": 1,
+    "name": "7F-differential-26",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 1,
+    "name": "7F-differential-27",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 8,
+    "feasible": 2,
+    "name": "7F-differential-28",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 1,
+    "name": "7F-differential-29",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 4,
+    "name": "7F-differential-30",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 7,
+    "feasible": 1,
+    "name": "7F-differential-31",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 1,
+    "name": "7F-differential-32",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 4,
+    "name": "7F-differential-33",
+    "optimum": 4,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 4,
+    "name": "7F-differential-34",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 8,
+    "feasible": 1,
+    "name": "7F-differential-35",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 8,
+    "feasible": 1,
+    "name": "7F-differential-36",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 8,
+    "feasible": 8,
+    "name": "7F-differential-37",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 16,
+    "feasible": 16,
+    "name": "7F-differential-38",
+    "optimum": 4,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 4,
+    "name": "7F-differential-39",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 8,
+    "feasible": 1,
+    "name": "7F-differential-40",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 6,
+    "feasible": 1,
+    "name": "7F-differential-41",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 8,
+    "feasible": 4,
+    "name": "7F-differential-42",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 1,
+    "name": "7F-differential-43",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 8,
+    "feasible": 1,
+    "name": "7F-differential-44",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 10,
+    "feasible": 3,
+    "name": "7F-differential-45",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 32,
+    "feasible": 1,
+    "name": "7F-differential-46",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 10,
+    "feasible": 1,
+    "name": "7F-differential-47",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 16,
+    "feasible": 16,
+    "name": "7F-differential-48",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 5,
+    "feasible": 1,
+    "name": "7F-differential-49",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 32,
+    "feasible": 1,
+    "name": "7F-differential-50",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 3,
+    "feasible": 1,
+    "name": "7F-differential-51",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 16,
+    "feasible": 8,
+    "name": "7F-differential-52",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 11,
+    "feasible": 5,
+    "name": "7F-differential-53",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 16,
+    "feasible": 1,
+    "name": "7F-differential-54",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 8,
+    "feasible": 2,
+    "name": "7F-differential-55",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 8,
+    "feasible": 1,
+    "name": "7F-differential-56",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 7,
+    "feasible": 1,
+    "name": "7F-differential-57",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 1,
+    "name": "7F-differential-58",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 4,
+    "feasible": 1,
+    "name": "7F-differential-59",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 16,
+    "feasible": 16,
+    "name": "7F-differential-60",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  },
+  {
+    "architectures": 32,
+    "attainable": 10,
+    "feasible": 1,
+    "name": "7F-differential-61",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 16,
+    "feasible": 1,
+    "name": "7F-differential-62",
+    "optimum": 0,
+    "status": "VERIFIED_OPTIMAL"
+  },
+  {
+    "architectures": 32,
+    "attainable": 6,
+    "feasible": 4,
+    "name": "7F-differential-63",
+    "optimum": null,
+    "status": "VERIFIED_IMPOSSIBLE"
+  }
+]

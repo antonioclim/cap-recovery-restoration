@@ -1,0 +1,1 @@
+{"binding":"3352c5ff3e5ee17d98e1ba60910a2ad8cd3768ea69dd9ccc9c34954602290cc3","cost":0,"cover":["cost"],"failures":[],"mask":97,"old":{"cover":["p",31],"negative":[],"nodes":[],"positive":[[31,[0,5],[0,1,2,3,4]]]},"positive":[[31,[0,5]]],"schema":"CAP-7C-cost-cover-1","status":"OPTIMAL"}

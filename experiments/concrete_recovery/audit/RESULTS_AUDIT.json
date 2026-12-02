@@ -1,0 +1,30 @@
+{
+  "active_replay_records": 51,
+  "admission_records": 40,
+  "calibration_records": 315,
+  "cases": [
+    {
+      "case": "C-parity-3",
+      "old_maxima": 4,
+      "optimum": 2
+    },
+    {
+      "case": "C-parity-4",
+      "old_maxima": 8,
+      "optimum": 2
+    },
+    {
+      "case": "SQLite-5B-joint",
+      "old_maxima": 1,
+      "optimum": 2
+    },
+    {
+      "case": "Route-three",
+      "old_maxima": 1,
+      "optimum": 2
+    }
+  ],
+  "cost_ordered_masks_tested": 28,
+  "old_unions": 344,
+  "trajectory_records": 310
+}

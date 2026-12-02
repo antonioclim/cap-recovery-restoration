@@ -1,0 +1,556 @@
+{
+  "base": {
+    "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+    "new": [
+      {
+        "proof": {
+          "kind": "yes",
+          "selected": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "u": 15
+      }
+    ],
+    "new_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+    "old": {
+      "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+      "model_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+      "negative": [],
+      "positive": [
+        {
+          "proof": {
+            "kind": "yes",
+            "selected": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "u": 15
+        }
+      ]
+    },
+    "old_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+    "scheme": "boundary"
+  },
+  "capacity3": {
+    "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+    "new": [
+      {
+        "proof": {
+          "kind": "no",
+          "layers": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                1,
+                1
+              ],
+              [
+                3,
+                2,
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                1,
+                1
+              ],
+              [
+                3,
+                2,
+                2,
+                2
+              ],
+              [
+                4,
+                1,
+                1,
+                1
+              ],
+              [
+                5,
+                2,
+                2,
+                2
+              ],
+              [
+                6,
+                2,
+                2,
+                2
+              ],
+              [
+                7,
+                3,
+                3,
+                3
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                1,
+                1
+              ],
+              [
+                3,
+                2,
+                2,
+                2
+              ],
+              [
+                4,
+                1,
+                1,
+                1
+              ],
+              [
+                5,
+                2,
+                2,
+                2
+              ],
+              [
+                6,
+                2,
+                2,
+                2
+              ],
+              [
+                7,
+                3,
+                3,
+                3
+              ],
+              [
+                8,
+                1,
+                1,
+                1
+              ],
+              [
+                9,
+                2,
+                2,
+                2
+              ],
+              [
+                10,
+                2,
+                2,
+                2
+              ],
+              [
+                11,
+                3,
+                3,
+                3
+              ],
+              [
+                12,
+                2,
+                2,
+                2
+              ],
+              [
+                13,
+                3,
+                3,
+                3
+              ],
+              [
+                14,
+                3,
+                3,
+                3
+              ]
+            ]
+          ]
+        },
+        "u": 15
+      }
+    ],
+    "new_sha": "2a1e2f6d9f42a3f9cb1157052b23829ee68eeecf1a897443438759202b18dad1",
+    "old": {
+      "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+      "model_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+      "negative": [],
+      "positive": [
+        {
+          "proof": {
+            "kind": "yes",
+            "selected": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "u": 15
+        }
+      ]
+    },
+    "old_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+    "scheme": "boundary"
+  },
+  "coarsen": {
+    "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+    "new": [
+      {
+        "proof": {
+          "kind": "no",
+          "layers": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                1,
+                1
+              ],
+              [
+                4,
+                1,
+                1,
+                1
+              ],
+              [
+                6,
+                2,
+                2,
+                2
+              ]
+            ]
+          ]
+        },
+        "u": 15
+      }
+    ],
+    "new_sha": "0739d617b0fa5bef4b55e10e4174f988ef18361523886773c718be90025575c9",
+    "old": {
+      "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+      "model_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+      "negative": [],
+      "positive": [
+        {
+          "proof": {
+            "kind": "yes",
+            "selected": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "u": 15
+        }
+      ]
+    },
+    "old_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+    "scheme": "boundary"
+  },
+  "compound": {
+    "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+    "new": [
+      {
+        "proof": {
+          "kind": "yes",
+          "selected": [
+            2,
+            3,
+            4
+          ]
+        },
+        "u": 15
+      }
+    ],
+    "new_sha": "fddbcea80df43775e61e8d40d5daaac493b04cd5cccf270576cbd1eed0b8be5f",
+    "old": {
+      "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+      "model_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+      "negative": [],
+      "positive": [
+        {
+          "proof": {
+            "kind": "yes",
+            "selected": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "u": 15
+        }
+      ]
+    },
+    "old_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+    "scheme": "boundary"
+  },
+  "equivalent": {
+    "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+    "new": [
+      {
+        "proof": {
+          "kind": "yes",
+          "selected": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "u": 15
+      }
+    ],
+    "new_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+    "old": {
+      "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+      "model_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+      "negative": [],
+      "positive": [
+        {
+          "proof": {
+            "kind": "yes",
+            "selected": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "u": 15
+        }
+      ]
+    },
+    "old_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+    "scheme": "boundary"
+  },
+  "invalid_service": {
+    "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+    "new": [
+      {
+        "proof": {
+          "kind": "yes",
+          "selected": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "u": 15
+      }
+    ],
+    "new_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+    "old": {
+      "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+      "model_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+      "negative": [],
+      "positive": [
+        {
+          "proof": {
+            "kind": "yes",
+            "selected": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "u": 15
+        }
+      ]
+    },
+    "old_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+    "scheme": "boundary"
+  },
+  "zero": {
+    "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+    "new": [
+      {
+        "proof": {
+          "kind": "no",
+          "layers": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ]
+        },
+        "u": 15
+      }
+    ],
+    "new_sha": "1bc2e26e1783d1db68d6d2646118d92b6ffc1f65e6029fbc3afbabaa1cbcbce2",
+    "old": {
+      "contract_sha": "cd7137c1445a51fc894efd54cd5f4b6ba4d9e7cd57056f5916f23412fa0f2ad9",
+      "model_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+      "negative": [],
+      "positive": [
+        {
+          "proof": {
+            "kind": "yes",
+            "selected": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "u": 15
+        }
+      ]
+    },
+    "old_sha": "8f26931e9107ed3206b2bfc7b9cac331a494939a040082c899def88328b46168",
+    "scheme": "boundary"
+  }
+}

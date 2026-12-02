@@ -1,0 +1,98 @@
+{
+  "admission": "greedy",
+  "after_options": {
+    "families": 2,
+    "marginal": 1,
+    "maximal_masks": [
+      1
+    ]
+  },
+  "before_options": {
+    "families": 8,
+    "marginal": 3,
+    "maximal_masks": [
+      7
+    ]
+  },
+  "candidate_score": 7,
+  "demand": 1,
+  "events": [
+    {
+      "event": "certificate_issued",
+      "payload": {
+        "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+        "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+        "rule": 0
+      },
+      "rule": 0,
+      "sha256": "b0013d2927d9b33bf5d1dc048da965013f8290670f6d74fa6f750e2054f930a3"
+    },
+    {
+      "event": "initial",
+      "versions": {
+        "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+        "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "R": "0839f6de98bb57afd1887b1237170e0ba220bcf38d60130e1c783652a7552dec"
+      }
+    },
+    {
+      "G_absent": true,
+      "P_absent": true,
+      "demand": 1,
+      "event": "physical_fault",
+      "revoked": false
+    },
+    {
+      "action": "repair_g:1",
+      "event": "rejected"
+    }
+  ],
+  "functional_after_recovery": null,
+  "functional_before_fault": [
+    4,
+    7,
+    6,
+    1,
+    0,
+    3,
+    2,
+    13,
+    12,
+    15,
+    14,
+    9,
+    8,
+    11,
+    10,
+    5
+  ],
+  "native_stats": {
+    "compiles": 16,
+    "domain_checks": 33,
+    "inputs_checked": 528,
+    "processes": 65
+  },
+  "preserves": false,
+  "recovered": false,
+  "selected": 2,
+  "trace": [
+    {
+      "action": "shock",
+      "choice": [
+        1,
+        false
+      ],
+      "from": 3,
+      "to": 11
+    },
+    {
+      "action": "repair_g:1",
+      "choice": null,
+      "from": 11,
+      "to": 0
+    }
+  ]
+}

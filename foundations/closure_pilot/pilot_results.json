@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "scope": "synthetic finite model only",
+  "seed": 20261130,
+  "hypergraphs": 500,
+  "fault_scenarios": 10576,
+  "set_cover_instances": 200,
+  "single_hidden_defect_exact_cases": 65,
+  "two_component_cycle_minimum_fatal_fault": 2,
+  "three_component_mutual_repair_minimum_fatal_fault": 3,
+  "non_submodularity_marginals": {
+    "empty_plus_B": 1,
+    "A_plus_B": 2
+  },
+  "evolution": {
+    "greedy_final_score": 3,
+    "horizon_2_optimum_score": 10,
+    "reachable_under_remaining_budget_1": {
+      "F": [
+        "F"
+      ],
+      "E": [
+        "E",
+        "G"
+      ]
+    }
+  },
+  "limitations": [
+    "monotone availability rules",
+    "no costs for closure test",
+    "synthetic finite examples",
+    "not validation of native software or a novel theorem"
+  ]
+}

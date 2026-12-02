@@ -1,0 +1,17 @@
+{
+  "corpus_sha256": "85f70b33fb249c83c1b5a3d5e7bcff90caf4ccbe057adb33d63728b552853a8b",
+  "cpu_affinity": 0,
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "reps": 3,
+  "scipy": "1.17.0",
+  "seed_order": 73120261202,
+  "threads": {
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "timeout_s": 45
+}

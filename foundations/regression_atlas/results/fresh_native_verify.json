@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "distinct_models": 288,
+  "decisions": 14176,
+  "regression_certificates": 65,
+  "context_subsets_checked": 42688,
+  "source_hashes": 36,
+  "fresh_native_compilations": 36,
+  "fresh_native_cases": 152064,
+  "tamper_rejections": [
+    "incomplete negative layer",
+    "duplicate rule",
+    "contract mismatch",
+    "missing minimality witnesses"
+  ]
+}

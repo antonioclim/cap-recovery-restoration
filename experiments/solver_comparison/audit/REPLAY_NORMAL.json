@@ -1,0 +1,677 @@
+{
+  "corpus_cases": 60,
+  "direct_results_checked": 120,
+  "historical_7B_exact_replays": 210,
+  "old_frontiers_independent": 60,
+  "reference_cost_cases": 38,
+  "reference_decisions_by_case": [
+    {
+      "exact_patch_queries": 4,
+      "masks_tested": 1,
+      "name": "C-control-00",
+      "old_unions": 32,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 6,
+      "masks_tested": 1,
+      "name": "C-control-01",
+      "old_unions": 64,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 4,
+      "masks_tested": 1,
+      "name": "C-control-02",
+      "old_unions": 128,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 2,
+      "masks_tested": 1,
+      "name": "C-control-03",
+      "old_unions": 32,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 4,
+      "masks_tested": 1,
+      "name": "C-control-04",
+      "old_unions": 64,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 8,
+      "masks_tested": 1,
+      "name": "C-control-05",
+      "old_unions": 128,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 4,
+      "masks_tested": 1,
+      "name": "C-control-06",
+      "old_unions": 32,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 2,
+      "masks_tested": 1,
+      "name": "C-control-07",
+      "old_unions": 64,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 10,
+      "masks_tested": 1,
+      "name": "C-control-08",
+      "old_unions": 128,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 2,
+      "masks_tested": 1,
+      "name": "C-control-09",
+      "old_unions": 32,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 81,
+      "masks_tested": 48,
+      "name": "C-weighted-00",
+      "old_unions": 32,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 6,
+      "masks_tested": 0,
+      "name": "C-weighted-01",
+      "old_unions": 64,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 7,
+      "masks_tested": 0,
+      "name": "C-weighted-02",
+      "old_unions": 128,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 8,
+      "masks_tested": 0,
+      "name": "C-weighted-03",
+      "old_unions": 256,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 28,
+      "masks_tested": 10,
+      "name": "C-weighted-04",
+      "old_unions": 32,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 6,
+      "masks_tested": 0,
+      "name": "C-weighted-05",
+      "old_unions": 64,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 7,
+      "masks_tested": 0,
+      "name": "C-weighted-06",
+      "old_unions": 128,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 8,
+      "masks_tested": 0,
+      "name": "C-weighted-07",
+      "old_unions": 256,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 5,
+      "masks_tested": 0,
+      "name": "C-weighted-08",
+      "old_unions": 32,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 16,
+      "masks_tested": 5,
+      "name": "C-weighted-09",
+      "old_unions": 64,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 256,
+      "masks_tested": 256,
+      "name": "C-impossible-00",
+      "old_unions": 16,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 128,
+      "masks_tested": 128,
+      "name": "C-impossible-01",
+      "old_unions": 32,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 1024,
+      "masks_tested": 1024,
+      "name": "C-impossible-02",
+      "old_unions": 64,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 512,
+      "masks_tested": 512,
+      "name": "C-impossible-03",
+      "old_unions": 128,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 256,
+      "masks_tested": 256,
+      "name": "C-impossible-04",
+      "old_unions": 16,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 128,
+      "masks_tested": 128,
+      "name": "C-impossible-05",
+      "old_unions": 32,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 1024,
+      "masks_tested": 1024,
+      "name": "C-impossible-06",
+      "old_unions": 64,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 512,
+      "masks_tested": 512,
+      "name": "C-impossible-07",
+      "old_unions": 128,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 256,
+      "masks_tested": 256,
+      "name": "C-impossible-08",
+      "old_unions": 16,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 128,
+      "masks_tested": 128,
+      "name": "C-impossible-09",
+      "old_unions": 32,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 79,
+      "masks_tested": 61,
+      "name": "C-complement-00",
+      "old_unions": 64,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 8,
+      "masks_tested": 0,
+      "name": "C-complement-01",
+      "old_unions": 256,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 44,
+      "masks_tested": 25,
+      "name": "C-complement-02",
+      "old_unions": 64,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 8,
+      "masks_tested": 0,
+      "name": "C-complement-03",
+      "old_unions": 256,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 64,
+      "masks_tested": 41,
+      "name": "C-complement-04",
+      "old_unions": 64,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 8,
+      "masks_tested": 0,
+      "name": "C-complement-05",
+      "old_unions": 256,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 138,
+      "masks_tested": 89,
+      "name": "C-complement-06",
+      "old_unions": 64,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 8,
+      "masks_tested": 0,
+      "name": "C-complement-07",
+      "old_unions": 256,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 40,
+      "masks_tested": 21,
+      "name": "C-complement-08",
+      "old_unions": 64,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 8,
+      "masks_tested": 0,
+      "name": "C-complement-09",
+      "old_unions": 256,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 23,
+      "masks_tested": 15,
+      "name": "C-overlap-00",
+      "old_unions": 11,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 63,
+      "masks_tested": 37,
+      "name": "C-overlap-01",
+      "old_unions": 19,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 163,
+      "masks_tested": 105,
+      "name": "C-overlap-02",
+      "old_unions": 33,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 72,
+      "masks_tested": 46,
+      "name": "C-overlap-03",
+      "old_unions": 11,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 53,
+      "masks_tested": 32,
+      "name": "C-overlap-04",
+      "old_unions": 19,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 24,
+      "masks_tested": 12,
+      "name": "C-overlap-05",
+      "old_unions": 33,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 46,
+      "masks_tested": 36,
+      "name": "C-overlap-06",
+      "old_unions": 11,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 84,
+      "masks_tested": 51,
+      "name": "C-overlap-07",
+      "old_unions": 19,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 75,
+      "masks_tested": 53,
+      "name": "C-overlap-08",
+      "old_unions": 33,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 30,
+      "masks_tested": 18,
+      "name": "C-overlap-09",
+      "old_unions": 11,
+      "optimum_exhaustive": true
+    },
+    {
+      "exact_patch_queries": 16,
+      "masks_tested": 0,
+      "name": "C-scale-00",
+      "old_unions": 1024,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 16,
+      "masks_tested": 0,
+      "name": "C-scale-01",
+      "old_unions": 1024,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 16,
+      "masks_tested": 0,
+      "name": "C-scale-02",
+      "old_unions": 1024,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 16,
+      "masks_tested": 0,
+      "name": "C-scale-03",
+      "old_unions": 1024,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 32,
+      "masks_tested": 0,
+      "name": "C-scale-04",
+      "old_unions": 4096,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 8,
+      "masks_tested": 0,
+      "name": "C-scale-05",
+      "old_unions": 256,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 9,
+      "masks_tested": 0,
+      "name": "C-scale-06",
+      "old_unions": 512,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 10,
+      "masks_tested": 0,
+      "name": "C-scale-07",
+      "old_unions": 1024,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 11,
+      "masks_tested": 0,
+      "name": "C-scale-08",
+      "old_unions": 2048,
+      "optimum_exhaustive": false
+    },
+    {
+      "exact_patch_queries": 12,
+      "masks_tested": 0,
+      "name": "C-scale-09",
+      "old_unions": 4096,
+      "optimum_exhaustive": false
+    }
+  ],
+  "reference_masks_tested": 4939,
+  "results_by_case": {
+    "C-complement-00": [
+      "VERIFIED_OPTIMAL",
+      7
+    ],
+    "C-complement-01": [
+      "VERIFIED_OPTIMAL",
+      4
+    ],
+    "C-complement-02": [
+      "VERIFIED_OPTIMAL",
+      4
+    ],
+    "C-complement-03": [
+      "VERIFIED_OPTIMAL",
+      6
+    ],
+    "C-complement-04": [
+      "VERIFIED_OPTIMAL",
+      6
+    ],
+    "C-complement-05": [
+      "VERIFIED_OPTIMAL",
+      5
+    ],
+    "C-complement-06": [
+      "VERIFIED_OPTIMAL",
+      8
+    ],
+    "C-complement-07": [
+      "VERIFIED_OPTIMAL",
+      5
+    ],
+    "C-complement-08": [
+      "VERIFIED_OPTIMAL",
+      3
+    ],
+    "C-complement-09": [
+      "VERIFIED_OPTIMAL",
+      4
+    ],
+    "C-control-00": [
+      "VERIFIED_OPTIMAL",
+      0
+    ],
+    "C-control-01": [
+      "VERIFIED_OPTIMAL",
+      0
+    ],
+    "C-control-02": [
+      "VERIFIED_OPTIMAL",
+      0
+    ],
+    "C-control-03": [
+      "VERIFIED_OPTIMAL",
+      0
+    ],
+    "C-control-04": [
+      "VERIFIED_OPTIMAL",
+      0
+    ],
+    "C-control-05": [
+      "VERIFIED_OPTIMAL",
+      0
+    ],
+    "C-control-06": [
+      "VERIFIED_OPTIMAL",
+      0
+    ],
+    "C-control-07": [
+      "VERIFIED_OPTIMAL",
+      0
+    ],
+    "C-control-08": [
+      "VERIFIED_OPTIMAL",
+      0
+    ],
+    "C-control-09": [
+      "VERIFIED_OPTIMAL",
+      0
+    ],
+    "C-impossible-00": [
+      "VERIFIED_IMPOSSIBLE",
+      null
+    ],
+    "C-impossible-01": [
+      "VERIFIED_IMPOSSIBLE",
+      null
+    ],
+    "C-impossible-02": [
+      "VERIFIED_IMPOSSIBLE",
+      null
+    ],
+    "C-impossible-03": [
+      "VERIFIED_IMPOSSIBLE",
+      null
+    ],
+    "C-impossible-04": [
+      "VERIFIED_IMPOSSIBLE",
+      null
+    ],
+    "C-impossible-05": [
+      "VERIFIED_IMPOSSIBLE",
+      null
+    ],
+    "C-impossible-06": [
+      "VERIFIED_IMPOSSIBLE",
+      null
+    ],
+    "C-impossible-07": [
+      "VERIFIED_IMPOSSIBLE",
+      null
+    ],
+    "C-impossible-08": [
+      "VERIFIED_IMPOSSIBLE",
+      null
+    ],
+    "C-impossible-09": [
+      "VERIFIED_IMPOSSIBLE",
+      null
+    ],
+    "C-overlap-00": [
+      "VERIFIED_OPTIMAL",
+      3
+    ],
+    "C-overlap-01": [
+      "VERIFIED_OPTIMAL",
+      5
+    ],
+    "C-overlap-02": [
+      "VERIFIED_OPTIMAL",
+      7
+    ],
+    "C-overlap-03": [
+      "VERIFIED_OPTIMAL",
+      4
+    ],
+    "C-overlap-04": [
+      "VERIFIED_OPTIMAL",
+      5
+    ],
+    "C-overlap-05": [
+      "VERIFIED_OPTIMAL",
+      3
+    ],
+    "C-overlap-06": [
+      "VERIFIED_OPTIMAL",
+      6
+    ],
+    "C-overlap-07": [
+      "VERIFIED_OPTIMAL",
+      4
+    ],
+    "C-overlap-08": [
+      "VERIFIED_OPTIMAL",
+      6
+    ],
+    "C-overlap-09": [
+      "VERIFIED_OPTIMAL",
+      3
+    ],
+    "C-scale-00": [
+      "VERIFIED_OPTIMAL",
+      4
+    ],
+    "C-scale-01": [
+      "VERIFIED_OPTIMAL",
+      4
+    ],
+    "C-scale-02": [
+      "VERIFIED_OPTIMAL",
+      4
+    ],
+    "C-scale-03": [
+      "VERIFIED_OPTIMAL",
+      4
+    ],
+    "C-scale-04": [
+      "VERIFIED_OPTIMAL",
+      4
+    ],
+    "C-scale-05": [
+      "VERIFIED_OPTIMAL",
+      7
+    ],
+    "C-scale-06": [
+      "VERIFIED_OPTIMAL",
+      13
+    ],
+    "C-scale-07": [
+      "VERIFIED_OPTIMAL",
+      5
+    ],
+    "C-scale-08": [
+      "VERIFIED_OPTIMAL",
+      9
+    ],
+    "C-scale-09": [
+      "VERIFIED_OPTIMAL",
+      5
+    ],
+    "C-weighted-00": [
+      "VERIFIED_OPTIMAL",
+      8
+    ],
+    "C-weighted-01": [
+      "VERIFIED_OPTIMAL",
+      6
+    ],
+    "C-weighted-02": [
+      "VERIFIED_OPTIMAL",
+      11
+    ],
+    "C-weighted-03": [
+      "VERIFIED_OPTIMAL",
+      9
+    ],
+    "C-weighted-04": [
+      "VERIFIED_OPTIMAL",
+      5
+    ],
+    "C-weighted-05": [
+      "VERIFIED_OPTIMAL",
+      5
+    ],
+    "C-weighted-06": [
+      "VERIFIED_OPTIMAL",
+      10
+    ],
+    "C-weighted-07": [
+      "VERIFIED_OPTIMAL",
+      13
+    ],
+    "C-weighted-08": [
+      "VERIFIED_OPTIMAL",
+      9
+    ],
+    "C-weighted-09": [
+      "VERIFIED_OPTIMAL",
+      3
+    ]
+  },
+  "stored_certificates_reverified": 347,
+  "tamper_attempts": 920,
+  "tamper_rejected": 920,
+  "tamper_unknown": 0,
+  "trial_rows": 1224
+}

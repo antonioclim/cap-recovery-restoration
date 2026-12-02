@@ -1,0 +1,1 @@
+{"binding":"f1acee160ecc59539f5e071546865cefd93627c3e1f22a3b9dbc18db6b972c70","cost":0,"cuts":[],"mask":0,"master":{"type":"packing","weights":[]},"old":{"cover":["p",63],"negative":[],"nodes":[],"positive":[[63,[0,1],[0,1,2,3,4,5]]]},"patch_negative":[],"positive":[[63,[0,1]]],"schema":"CAP-7B-proof-1","status":"OPTIMAL"}

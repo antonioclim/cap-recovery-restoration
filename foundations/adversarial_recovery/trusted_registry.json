@@ -1,0 +1,16 @@
+{
+  "after": {
+    "contract": "EIC3B:restore-G-P-after-1-shocks:n=2",
+    "sha256": "f935df0b1392da49669452a774d93ce591b0e4aaccf2e8159713c38851ca5b6a"
+  },
+  "before": {
+    "contract": "EIC3B:restore-G-P-after-1-shocks:n=2",
+    "sha256": "7405859a8ea6abbf3d21f8cfbd75be1cc96c076162ee870276c34d18407b70f6"
+  },
+  "counterexample": {
+    "contract": "same-label",
+    "mask": 1,
+    "sha256": "2263074cecefc6049da99f87baf366a609a1b152c1f64750d13f3ba87c044f39",
+    "truth": false
+  }
+}

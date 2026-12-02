@@ -1,0 +1,242 @@
+[
+  {
+    "case": "C-parity-3",
+    "reason": "active version or architecture changed",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "stale active"
+  },
+  {
+    "case": "C-parity-3",
+    "reason": "stale contract or wrong instance",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "wrong instance"
+  },
+  {
+    "case": "C-parity-3",
+    "reason": "calibration binding",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "wrong calibration"
+  },
+  {
+    "case": "C-parity-3",
+    "reason": "staged artifact mismatch: live.c",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "changed artifact"
+  },
+  {
+    "case": "C-parity-3",
+    "reason": "certificate REJECTED",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "tampered proof with fresh hash"
+  },
+  {
+    "case": "C-parity-3",
+    "reason": "incomplete obligation coverage",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "missing policy with fresh hash"
+  },
+  {
+    "case": "C-parity-3",
+    "reason": "installed mechanisms or observation map changed",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "wrong recipe order with fresh hash"
+  },
+  {
+    "case": "C-parity-3",
+    "reason": "incomplete policy",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "incomplete observation policy with fresh hash"
+  },
+  {
+    "case": "C-parity-3",
+    "reason": "certificate UNKNOWN",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "proof budget exhausted"
+  },
+  {
+    "case": "C-parity-3",
+    "reason": "verified optimal proof and complete concrete plan",
+    "status": "ADMITTED",
+    "test": "valid activation"
+  },
+  {
+    "case": "C-parity-4",
+    "reason": "active version or architecture changed",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "stale active"
+  },
+  {
+    "case": "C-parity-4",
+    "reason": "stale contract or wrong instance",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "wrong instance"
+  },
+  {
+    "case": "C-parity-4",
+    "reason": "calibration binding",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "wrong calibration"
+  },
+  {
+    "case": "C-parity-4",
+    "reason": "staged artifact mismatch: live.c",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "changed artifact"
+  },
+  {
+    "case": "C-parity-4",
+    "reason": "certificate REJECTED",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "tampered proof with fresh hash"
+  },
+  {
+    "case": "C-parity-4",
+    "reason": "incomplete obligation coverage",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "missing policy with fresh hash"
+  },
+  {
+    "case": "C-parity-4",
+    "reason": "installed mechanisms or observation map changed",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "wrong recipe order with fresh hash"
+  },
+  {
+    "case": "C-parity-4",
+    "reason": "incomplete policy",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "incomplete observation policy with fresh hash"
+  },
+  {
+    "case": "C-parity-4",
+    "reason": "certificate UNKNOWN",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "proof budget exhausted"
+  },
+  {
+    "case": "C-parity-4",
+    "reason": "verified optimal proof and complete concrete plan",
+    "status": "ADMITTED",
+    "test": "valid activation"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "reason": "active version or architecture changed",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "stale active"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "reason": "stale contract or wrong instance",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "wrong instance"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "reason": "calibration binding",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "wrong calibration"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "reason": "staged artifact mismatch: ledger_service.py",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "changed artifact"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "reason": "certificate REJECTED",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "tampered proof with fresh hash"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "reason": "incomplete obligation coverage",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "missing policy with fresh hash"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "reason": "installed mechanisms or observation map changed",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "wrong recipe order with fresh hash"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "reason": "incomplete policy",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "incomplete observation policy with fresh hash"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "reason": "certificate UNKNOWN",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "proof budget exhausted"
+  },
+  {
+    "case": "SQLite-5B-joint",
+    "reason": "verified optimal proof and complete concrete plan",
+    "status": "ADMITTED",
+    "test": "valid activation"
+  },
+  {
+    "case": "Route-three",
+    "reason": "active version or architecture changed",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "stale active"
+  },
+  {
+    "case": "Route-three",
+    "reason": "stale contract or wrong instance",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "wrong instance"
+  },
+  {
+    "case": "Route-three",
+    "reason": "calibration binding",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "wrong calibration"
+  },
+  {
+    "case": "Route-three",
+    "reason": "staged artifact mismatch: design.json",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "changed artifact"
+  },
+  {
+    "case": "Route-three",
+    "reason": "certificate REJECTED",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "tampered proof with fresh hash"
+  },
+  {
+    "case": "Route-three",
+    "reason": "incomplete obligation coverage",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "missing policy with fresh hash"
+  },
+  {
+    "case": "Route-three",
+    "reason": "installed mechanisms or observation map changed",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "wrong recipe order with fresh hash"
+  },
+  {
+    "case": "Route-three",
+    "reason": "incomplete policy",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "incomplete observation policy with fresh hash"
+  },
+  {
+    "case": "Route-three",
+    "reason": "certificate UNKNOWN",
+    "status": "REJECTED_OR_UNKNOWN",
+    "test": "proof budget exhausted"
+  },
+  {
+    "case": "Route-three",
+    "reason": "verified optimal proof and complete concrete plan",
+    "status": "ADMITTED",
+    "test": "valid activation"
+  }
+]

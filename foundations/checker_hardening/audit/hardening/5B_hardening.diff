@@ -1,0 +1,30 @@
+--- 5B/checker.py
++++ 6A/checker.py
+@@ -16,7 +16,7 @@
+         req(set(p)=={'kind','selected'});s=p['selected'];req(type(s) is list and len(s)<=c and all(type(i) is int and 0<=i<len(r) for i in s) and len(set(s))==len(s));req(sum(r[i][1] for i in s)<=B and sum(r[i][2] for i in s)<=V)
+         req(all(any(g<=covers[i] for i in s) for g in groups));return True
+     req(set(p)=={'kind','layers'} and u!=0);layers=p['layers'];req(len(layers)==len(r)+1)
+-    req(layers[0]==[[0,0,0,0]])
++    req(type(layers) is list and type(layers[0]) is list and len(layers[0])==1 and type(layers[0][0]) is list and len(layers[0][0])==4 and all(type(z) is int for z in layers[0][0]) and layers[0]==[[0,0,0,0]],'noncanonical initial layer')
+     prev={(0,0,0,0)};goal=2**len(groups)-1
+     for i,t in enumerate(r):
+         m=sum(2**j for j,g in enumerate(groups) if g<=covers[i]);nxt=set(prev)
+--- 5B/ledger_domain.py
++++ 6A/ledger_domain.py
+@@ -84,14 +84,14 @@
+ 
+ def activate_ledger(work,version,variant,contract,old,new,packet,allow_functional=False):
+     """Versioned admission in trusted private workspace. Actual service tests precede activation."""
+-    work=Path(work);d=read_design();need(test_function(d,variant),'functional contract failed')
++    work=Path(work);d=read_design();need(contract==d['contract'] and model.sha(contract)==model.sha(d['contract']),'unauthorised frozen recovery contract');need(test_function(d,variant),'functional contract failed')
+     if (work/'CURRENT').exists():
+         name=(work/'CURRENT').read_text().strip();need(Path(name).name==name,'invalid current');bound=json.loads((work/name/'version.json').read_text());need(bound['model']==old and bound['contract_sha']==model.sha(contract),'stale/wrong active version')
+         need(hashlib.sha256((work/name/'version.json').read_bytes()).hexdigest()==(work/name/'version.sha').read_text().strip(),'active version digest mismatch')
+     else:need(old==new,'bad bootstrap')
+     need(arch(variant,d)==new,'new architecture mismatch')
+     if not allow_functional:need(bc.check(old,new,contract,packet)=='PRESERVED','boundary loss or unknown')
+-    dest=work/version;dest.mkdir();write_json(dest/'version.json',{'variant':variant,'model':new,'contract_sha':model.sha(contract)});(dest/'version.sha').write_text(hashlib.sha256((dest/'version.json').read_bytes()).hexdigest()+'\n');(work/'CURRENT.tmp').write_text(version+'\n');os.replace(work/'CURRENT.tmp',work/'CURRENT')
++    need(type(version) is str and version not in ('','.','..') and Path(version).name==version,'invalid version name');dest=work/version;dest.mkdir();write_json(dest/'version.json',{'variant':variant,'model':new,'contract_sha':model.sha(contract)});(dest/'version.sha').write_text(hashlib.sha256((dest/'version.json').read_bytes()).hexdigest()+'\n');(work/'CURRENT.tmp').write_text(version+'\n');os.replace(work/'CURRENT.tmp',work/'CURRENT')
+ 
+ def active_trial(work,d,u,selected,fault):
+     work=Path(work);name=(work/'CURRENT').read_text().strip();need(Path(name).name==name,'invalid active path');p=work/name/'version.json';need(hashlib.sha256(p.read_bytes()).hexdigest()==(work/name/'version.sha').read_text().strip(),'active binding mismatch');bound=json.loads(p.read_text());need(bound['model']==arch(bound['variant'],d) and bound['contract_sha']==model.sha(d['contract']),'active model mismatch');return trial(d,bound['variant'],u,selected,fault)

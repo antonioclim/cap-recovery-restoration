@@ -1,0 +1,1 @@
+{"budgets":[2],"cap":2,"case":"Route-three","ids":["p1","p2","p3"],"obs":[[0,0],[0,0],[0,1]],"policies":[{"guaranteed":true,"policy":[[[0,0],0],[[0,1],1]],"prepared":[0,1],"union":7}],"variant":"certified"}

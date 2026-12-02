@@ -1,0 +1,36 @@
+{
+  "scope": "synthetic finite assertions only; no empirical calibration",
+  "seed": 20261130,
+  "repair": {
+    "random_hypergraphs": 400,
+    "subset_cases": 15766,
+    "unary_scc_instances": 400
+  },
+  "evidence": {
+    "catalogue_size": 4,
+    "nested_triples_per_state": 256,
+    "ordered_state_pairs": 65536
+  },
+  "joint_options": {
+    "marginal_options_A": 2,
+    "marginal_options_B": 2,
+    "joint_families_A_including_empty": 4,
+    "joint_families_B_including_empty": 3,
+    "lost_joint_option": [
+      "a",
+      "b"
+    ]
+  },
+  "coupled_worlds": {
+    "separate_upper_possible_loss": [
+      "a",
+      "b"
+    ],
+    "coupled_upper_possible_loss": []
+  },
+  "family_representation": {
+    "catalogue_size": 3,
+    "downward_closed_nonempty_families": 19
+  },
+  "status": "PASS"
+}

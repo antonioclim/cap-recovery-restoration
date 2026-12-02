@@ -1,0 +1,10 @@
+case,n,capacity,initial_rules_mask,budget,horizon,sensor,diagnose,diagnosis_cost,states,marginal_count,family_count_including_empty,maxima_masks,minimal_incompatible_masks
+capacity_2,4,2,0,6,7,full,False,1,417,4,11,3;5;6;9;10;12,7;11;13;14
+diagnosis_slack,4,4,0,7,8,hidden,True,1,1041,4,16,15,
+diagnosis_tight,4,4,0,6,8,hidden,True,1,817,4,15,7;11;13;14,15
+flexible,4,4,0,6,7,full,False,1,545,4,16,15,
+hidden,4,4,0,6,7,hidden,False,1,545,4,5,1;2;4;8,3;5;6;9;10;12
+insufficient_budget,4,4,0,1,7,full,False,1,41,0,1,0,1;2;4;8
+parity,4,4,0,6,7,parity,False,1,545,4,9,3;6;9;12,5;10
+preinstalled,4,4,15,2,3,full,False,1,121,4,16,15,
+preinstalled_hidden,4,4,15,2,3,hidden,False,1,121,4,5,1;2;4;8,3;5;6;9;10;12

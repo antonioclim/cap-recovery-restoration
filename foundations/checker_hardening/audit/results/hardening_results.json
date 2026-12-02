@@ -1,0 +1,36 @@
+{
+  "hardened": {
+    "bool_layer": "rejected",
+    "canonical": "accepted",
+    "float_layer": "rejected",
+    "integer_layer": "accepted_negative",
+    "path_component": "rejected",
+    "wrong_contract": "rejected"
+  },
+  "hardened_O": {
+    "bool_layer": "rejected",
+    "canonical": "accepted",
+    "float_layer": "rejected",
+    "integer_layer": "accepted_negative",
+    "path_component": "rejected",
+    "wrong_contract": "rejected"
+  },
+  "hardened_canonical": "PASS",
+  "hardened_canonical_O": "PASS",
+  "original": {
+    "bool_layer": "accepted_negative",
+    "canonical": "accepted",
+    "float_layer": "accepted_negative",
+    "integer_layer": "accepted_negative",
+    "path_component": "accepted",
+    "wrong_contract": "accepted"
+  },
+  "original_O": {
+    "bool_layer": "accepted_negative",
+    "canonical": "accepted",
+    "float_layer": "accepted_negative",
+    "integer_layer": "accepted_negative",
+    "path_component": "accepted",
+    "wrong_contract": "accepted"
+  }
+}

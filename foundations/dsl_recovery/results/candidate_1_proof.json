@@ -1,0 +1,153 @@
+{
+  "after_sha256": "ac7d90e08a7baf1eef1545ac9877a9bef95cc5a6d98c8d557e4eee240d00f344",
+  "before_sha256": "ac7d90e08a7baf1eef1545ac9877a9bef95cc5a6d98c8d557e4eee240d00f344",
+  "contract": "EIC3B:restore-G-P-after-1-shocks:n=2",
+  "exclusions": [],
+  "preserves": true,
+  "upper": [
+    7
+  ],
+  "witnesses": [
+    {
+      "contract": "EIC3B:restore-G-P-after-1-shocks:n=2",
+      "mask": 7,
+      "model_sha256": "ac7d90e08a7baf1eef1545ac9877a9bef95cc5a6d98c8d557e4eee240d00f344",
+      "nodes": {
+        "0": {
+          "action": 1,
+          "belief": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "branches": {
+            "0|1|3|3|0|2|0|0|0|0|0": "1",
+            "0|1|3|3|0|2|0|0|0|0|1": "4"
+          },
+          "h": 3,
+          "kind": "act",
+          "yes": true
+        },
+        "1": {
+          "action": 10,
+          "belief": [
+            [
+              0,
+              4
+            ],
+            [
+              2,
+              10
+            ]
+          ],
+          "branches": {
+            "0|1|3|3|1|1|0|0|0|0|0": "2"
+          },
+          "h": 2,
+          "kind": "act",
+          "yes": true
+        },
+        "2": {
+          "action": 3,
+          "belief": [
+            [
+              0,
+              14
+            ],
+            [
+              2,
+              26
+            ]
+          ],
+          "branches": {
+            "1|0|3|3|3|0|0|0|0|0|?": "3"
+          },
+          "h": 1,
+          "kind": "act",
+          "yes": true
+        },
+        "3": {
+          "belief": [
+            [
+              0,
+              35
+            ],
+            [
+              2,
+              47
+            ]
+          ],
+          "h": 0,
+          "kind": "leaf",
+          "yes": true
+        },
+        "4": {
+          "action": 11,
+          "belief": [
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              11
+            ]
+          ],
+          "branches": {
+            "0|1|3|3|1|1|0|0|0|0|1": "5"
+          },
+          "h": 2,
+          "kind": "act",
+          "yes": true
+        },
+        "5": {
+          "action": 3,
+          "belief": [
+            [
+              1,
+              20
+            ],
+            [
+              2,
+              27
+            ]
+          ],
+          "branches": {
+            "1|0|3|3|3|0|0|0|0|0|?": "6"
+          },
+          "h": 1,
+          "kind": "act",
+          "yes": true
+        },
+        "6": {
+          "belief": [
+            [
+              1,
+              41
+            ],
+            [
+              2,
+              47
+            ]
+          ],
+          "h": 0,
+          "kind": "leaf",
+          "yes": true
+        }
+      },
+      "root": {
+        "0|0|3|3|3|2|0|0|0|0|?": "0"
+      },
+      "yes": true
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "contract": "same-label",
+  "mask": 1,
+  "model_sha256": "2263074cecefc6049da99f87baf366a609a1b152c1f64750d13f3ba87c044f39",
+  "nodes": {
+    "0": {
+      "actions": {
+        "0": {
+          "obs": "bad",
+          "proof": "1"
+        }
+      },
+      "belief": [
+        [
+          0,
+          0
+        ]
+      ],
+      "h": 1,
+      "kind": "act",
+      "yes": false
+    },
+    "1": {
+      "bad": [
+        0,
+        2
+      ],
+      "belief": [
+        [
+          0,
+          2
+        ]
+      ],
+      "h": 0,
+      "kind": "leaf",
+      "yes": false
+    }
+  },
+  "root": {
+    "obs": "start",
+    "proof": "0"
+  },
+  "yes": false
+}

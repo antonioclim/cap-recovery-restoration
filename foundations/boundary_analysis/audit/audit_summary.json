@@ -1,0 +1,20 @@
+{
+  "boundary_obligations_total": 456,
+  "boundary_old_attainable_total": 6120,
+  "dedup_changes_loss_count": 6,
+  "loss_by_stratum_order": {
+    "('broad', 1)": 7,
+    "('broad', 2)": 4,
+    "('stress', 2)": 29,
+    "('stress', 3)": 17,
+    "('stress', 4)": 8
+  },
+  "losses": 65,
+  "milp_checks": 286,
+  "milp_mismatches": 0,
+  "milp_unknown": 0,
+  "python": "3.13.5",
+  "records": 204,
+  "scipy": "1.17.0",
+  "status": "PASS"
+}

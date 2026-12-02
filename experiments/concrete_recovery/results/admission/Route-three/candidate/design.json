@@ -1,0 +1,1066 @@
+[
+  {
+    "base_ids": [
+      "ch01",
+      "ch02",
+      "ch04",
+      "ch07"
+    ],
+    "controls": {
+      "probe_only": 2,
+      "rule_only": 60,
+      "slot_only": 1
+    },
+    "domain": "C11",
+    "extra": {},
+    "implementation": [
+      null,
+      null,
+      "ch00",
+      "ch03",
+      "ch05",
+      "ch06"
+    ],
+    "instance": {
+      "base": {
+        "budgets": [
+          2
+        ],
+        "cap": 1,
+        "d": 6,
+        "obs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            22,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            37,
+            1
+          ],
+          [
+            42,
+            1
+          ]
+        ]
+      },
+      "catalogue": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            21,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            26,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            38,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            41,
+            1
+          ]
+        }
+      ],
+      "name": "C-parity-3",
+      "old": {
+        "budgets": [
+          2
+        ],
+        "cap": 1,
+        "d": 6,
+        "obs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            21,
+            1
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            38,
+            1
+          ],
+          [
+            41,
+            1
+          ]
+        ]
+      },
+      "schema": "CAP-7B-instance-1"
+    },
+    "name": "C-parity-3",
+    "old_ids": [
+      "ch00",
+      "ch03",
+      "ch05",
+      "ch06"
+    ],
+    "recipes": {
+      "ch00": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          2,
+          4
+        ]
+      },
+      "ch01": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          2,
+          4
+        ]
+      },
+      "ch02": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          3,
+          4
+        ]
+      },
+      "ch03": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          3,
+          4
+        ]
+      },
+      "ch04": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          2,
+          5
+        ]
+      },
+      "ch05": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          2,
+          5
+        ]
+      },
+      "ch06": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          3,
+          5
+        ]
+      },
+      "ch07": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          3,
+          5
+        ]
+      }
+    }
+  },
+  {
+    "base_ids": [
+      "ch01",
+      "ch02",
+      "ch04",
+      "ch07",
+      "ch08",
+      "ch11",
+      "ch13",
+      "ch14"
+    ],
+    "controls": {
+      "probe_only": 2,
+      "rule_only": 1020,
+      "slot_only": 1
+    },
+    "domain": "C11",
+    "extra": {},
+    "implementation": [
+      null,
+      null,
+      "ch00",
+      "ch03",
+      "ch05",
+      "ch06",
+      "ch09",
+      "ch10",
+      "ch12",
+      "ch15"
+    ],
+    "instance": {
+      "base": {
+        "budgets": [
+          2
+        ],
+        "cap": 1,
+        "d": 8,
+        "obs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            86,
+            1
+          ],
+          [
+            89,
+            1
+          ],
+          [
+            101,
+            1
+          ],
+          [
+            106,
+            1
+          ],
+          [
+            149,
+            1
+          ],
+          [
+            154,
+            1
+          ],
+          [
+            166,
+            1
+          ],
+          [
+            169,
+            1
+          ]
+        ]
+      },
+      "catalogue": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            85,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            90,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            102,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            105,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            150,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            153,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            165,
+            1
+          ]
+        },
+        {
+          "cost": 1,
+          "type": "rule",
+          "value": [
+            170,
+            1
+          ]
+        }
+      ],
+      "name": "C-parity-4",
+      "old": {
+        "budgets": [
+          2
+        ],
+        "cap": 1,
+        "d": 8,
+        "obs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            85,
+            1
+          ],
+          [
+            90,
+            1
+          ],
+          [
+            102,
+            1
+          ],
+          [
+            105,
+            1
+          ],
+          [
+            150,
+            1
+          ],
+          [
+            153,
+            1
+          ],
+          [
+            165,
+            1
+          ],
+          [
+            170,
+            1
+          ]
+        ]
+      },
+      "schema": "CAP-7B-instance-1"
+    },
+    "name": "C-parity-4",
+    "old_ids": [
+      "ch00",
+      "ch03",
+      "ch05",
+      "ch06",
+      "ch09",
+      "ch10",
+      "ch12",
+      "ch15"
+    ],
+    "recipes": {
+      "ch00": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          2,
+          4,
+          6
+        ]
+      },
+      "ch01": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          2,
+          4,
+          6
+        ]
+      },
+      "ch02": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          3,
+          4,
+          6
+        ]
+      },
+      "ch03": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          3,
+          4,
+          6
+        ]
+      },
+      "ch04": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          2,
+          5,
+          6
+        ]
+      },
+      "ch05": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          2,
+          5,
+          6
+        ]
+      },
+      "ch06": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          3,
+          5,
+          6
+        ]
+      },
+      "ch07": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          3,
+          5,
+          6
+        ]
+      },
+      "ch08": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          2,
+          4,
+          7
+        ]
+      },
+      "ch09": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          2,
+          4,
+          7
+        ]
+      },
+      "ch10": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          3,
+          4,
+          7
+        ]
+      },
+      "ch11": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          3,
+          4,
+          7
+        ]
+      },
+      "ch12": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          2,
+          5,
+          7
+        ]
+      },
+      "ch13": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          2,
+          5,
+          7
+        ]
+      },
+      "ch14": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          3,
+          5,
+          7
+        ]
+      },
+      "ch15": {
+        "kind": "source_checkpoint",
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          3,
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "base_ids": [
+      "event_json",
+      "audit_csv",
+      "sqlite_snapshot",
+      "checkpoint_json"
+    ],
+    "controls": {
+      "probe_only": 2,
+      "rule_only": 4,
+      "slot_only": 1,
+      "slot_probe": 3
+    },
+    "domain": "SQLite",
+    "extra": {},
+    "implementation": [
+      null,
+      null,
+      "shared_checkpoint"
+    ],
+    "instance": {
+      "base": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 3,
+        "d": 4,
+        "obs": [
+          0,
+          0,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      },
+      "catalogue": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 2,
+          "type": "probe",
+          "value": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "cost": 2,
+          "type": "rule",
+          "value": [
+            3,
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "SQLite-5B-joint",
+      "old": {
+        "budgets": [
+          4,
+          4
+        ],
+        "cap": 4,
+        "d": 4,
+        "obs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            1
+          ]
+        ]
+      },
+      "schema": "CAP-7B-instance-1"
+    },
+    "name": "SQLite-5B-joint",
+    "old_ids": [
+      "event_json",
+      "audit_csv",
+      "sqlite_snapshot",
+      "checkpoint_json"
+    ],
+    "recipes": {
+      "audit_csv": {
+        "kind": "audit_csv",
+        "resources": [
+          1,
+          1
+        ],
+        "source": "audit.csv",
+        "survives": [
+          1
+        ]
+      },
+      "checkpoint_json": {
+        "kind": "checkpoint_json",
+        "resources": [
+          1,
+          1
+        ],
+        "source": "checkpoint.json",
+        "survives": [
+          3
+        ]
+      },
+      "event_json": {
+        "kind": "event_json",
+        "resources": [
+          1,
+          1
+        ],
+        "source": "events.json",
+        "survives": [
+          0
+        ]
+      },
+      "shared_checkpoint": {
+        "kind": "shared_checkpoint",
+        "resources": [
+          1,
+          1
+        ],
+        "source": "shared.json",
+        "survives": [
+          0,
+          1
+        ]
+      },
+      "sqlite_snapshot": {
+        "kind": "sqlite_snapshot",
+        "resources": [
+          1,
+          1
+        ],
+        "source": "snapshot.db",
+        "survives": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "base_ids": [
+      "p1",
+      "p2",
+      "p3"
+    ],
+    "controls": {
+      "probe_only": 2,
+      "rule_only": 4,
+      "slot_only": 1
+    },
+    "domain": "Routing simulator",
+    "extra": {
+      "removed_edges": [
+        [
+          [
+            "S",
+            "R3"
+          ]
+        ],
+        [
+          [
+            "S",
+            "R2"
+          ]
+        ],
+        [
+          [
+            "S",
+            "R1"
+          ]
+        ]
+      ]
+    },
+    "implementation": [
+      null,
+      null,
+      "p0"
+    ],
+    "instance": {
+      "base": {
+        "budgets": [
+          2
+        ],
+        "cap": 1,
+        "d": 3,
+        "obs": [
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "catalogue": [
+        1,
+        2,
+        4
+      ],
+      "edits": [
+        {
+          "cost": 1,
+          "type": "slot",
+          "value": 1
+        },
+        {
+          "cost": 1,
+          "type": "probe",
+          "value": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "cost": 3,
+          "type": "rule",
+          "value": [
+            7,
+            1
+          ]
+        }
+      ],
+      "name": "Route-three",
+      "old": {
+        "budgets": [
+          2
+        ],
+        "cap": 1,
+        "d": 3,
+        "obs": [
+          0,
+          0,
+          0
+        ],
+        "rules": [
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "schema": "CAP-7B-instance-1"
+    },
+    "name": "Route-three",
+    "old_ids": [
+      "p0"
+    ],
+    "recipes": {
+      "p0": {
+        "kind": "route",
+        "path": [
+          "S",
+          "R0",
+          "T"
+        ],
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          1,
+          2
+        ]
+      },
+      "p1": {
+        "kind": "route",
+        "path": [
+          "S",
+          "R1",
+          "T"
+        ],
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          1
+        ]
+      },
+      "p2": {
+        "kind": "route",
+        "path": [
+          "S",
+          "R2",
+          "T"
+        ],
+        "resources": [
+          1
+        ],
+        "survives": [
+          0,
+          2
+        ]
+      },
+      "p3": {
+        "kind": "route",
+        "path": [
+          "S",
+          "R3",
+          "T"
+        ],
+        "resources": [
+          1
+        ],
+        "survives": [
+          1,
+          2
+        ]
+      }
+    }
+  }
+]

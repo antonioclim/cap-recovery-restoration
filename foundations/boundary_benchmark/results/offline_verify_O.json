@@ -1,0 +1,13 @@
+{
+  "adversarial_modes": 2,
+  "benchmark_packets": 840,
+  "benchmark_status": {
+    "LOSS": 195,
+    "PRESERVED": 498,
+    "UNKNOWN": 147
+  },
+  "domain_family_checks": 112,
+  "domain_packets": 7,
+  "physical_records": 54,
+  "support_records": 20
+}

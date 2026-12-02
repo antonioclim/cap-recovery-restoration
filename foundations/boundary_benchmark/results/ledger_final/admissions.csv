@@ -1,0 +1,8 @@
+variant,functional,preservation,accepted,error,families,individuals
+base,True,PRESERVED,True,,16,4
+equivalent,True,PRESERVED,True,,16,4
+capacity3,True,LOSS,False,boundary loss or unknown,15,4
+coarsen,True,LOSS,False,boundary loss or unknown,12,4
+compound,True,PRESERVED,True,,16,4
+zero,True,LOSS,False,boundary loss or unknown,1,0
+invalid_service,False,PRESERVED,False,functional contract failed,16,4

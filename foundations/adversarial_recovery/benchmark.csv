@@ -1,0 +1,13 @@
+name,states,family_count,singletons,maximal_masks,full_guarantee,n,envelopes,rounds,capacity,energy,audit,emergency,revocations,horizon,sensor,diagnose,diag_energy,diag_audit,initial_rules,initial_certs
+two_shocks_valid_certificates,671,8,3,[7],True,2,"(1, 2, 3)",2,2,6,2,0,0,10,full,False,1,1,3,3
+two_shocks_revocation_no_audit,503,1,0,[0],False,2,"(1, 2, 3)",2,2,6,0,0,1,10,full,False,1,1,3,3
+two_shocks_revocation_one_audit,1068,8,3,[7],True,2,"(1, 2, 3)",2,2,6,1,0,1,10,full,False,1,1,3,3
+two_shocks_no_initial_certs,494,4,2,[3],False,2,"(1, 2, 3)",2,2,6,1,0,0,10,full,False,1,1,3,0
+two_shocks_hidden_no_diag,671,3,2,"[1, 2]",False,2,"(1, 2, 3)",2,2,6,2,0,0,10,hidden,False,1,1,3,3
+two_shocks_hidden_diagnose,2211,8,3,[7],True,2,"(1, 2, 3)",2,2,8,2,0,0,12,hidden,True,1,1,3,3
+one_shock_capacity_one_no_emergency,132,3,2,"[1, 2]",False,2,"(1, 2, 3)",1,1,4,1,0,0,6,full,False,1,1,1,1
+one_shock_capacity_one_emergency,256,8,3,[7],True,2,"(1, 2, 3)",1,1,4,1,2,0,6,full,False,1,1,1,1
+one_shock_emergency_energy_short,135,2,1,[1],False,2,"(1, 2, 3)",1,1,3,1,2,0,6,full,False,1,1,1,1
+one_shock_emergency_audit_short,112,2,1,[1],False,2,"(1, 2, 3)",1,1,4,0,2,0,6,full,False,1,1,1,1
+one_shock_hidden_diagnosis_unaffordable,37,1,0,[0],False,2,"(3,)",1,2,2,1,0,0,4,hidden,True,1,1,3,3
+one_shock_hidden_diagnosis_affordable,76,2,1,[1],True,2,"(3,)",1,2,3,1,0,0,4,hidden,True,1,1,3,3

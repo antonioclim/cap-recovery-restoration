@@ -1,0 +1,54 @@
+[
+  {
+    "name": "F1_parity",
+    "objects": 34,
+    "text_objects": 19,
+    "png_px": [
+      6693,
+      2284
+    ],
+    "mm": [
+      170,
+      58
+    ]
+  },
+  {
+    "name": "F2_cost",
+    "objects": 52,
+    "text_objects": 17,
+    "png_px": [
+      3268,
+      2402
+    ],
+    "mm": [
+      83,
+      61
+    ]
+  },
+  {
+    "name": "F3_paired",
+    "objects": 89,
+    "text_objects": 15,
+    "png_px": [
+      3268,
+      3111
+    ],
+    "mm": [
+      83,
+      79
+    ]
+  },
+  {
+    "name": "F4_native",
+    "objects": 39,
+    "text_objects": 15,
+    "png_px": [
+      6693,
+      1930
+    ],
+    "mm": [
+      170,
+      49
+    ]
+  }
+]

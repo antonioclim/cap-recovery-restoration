@@ -1,0 +1,9 @@
+{
+  "cases": 69,
+  "decisions": 35232,
+  "positive": 23297,
+  "negative": 11935,
+  "solver": "CAP_Phase5B/model.py",
+  "checker": "CAP_Phase6A/audit/hardening/checker.py",
+  "scope": "offline finite semantics; no native activation; cap clamped to rule count (semantically neutral)"
+}

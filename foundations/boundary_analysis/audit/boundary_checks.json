@@ -1,0 +1,81 @@
+{
+  "catalogues": 128,
+  "downsets_containing_empty": 19,
+  "duplicates": [
+    {
+      "copies_of_a": 1,
+      "deduplicated_lost": 1,
+      "labelled_lost": 1,
+      "minimum_order": 2
+    },
+    {
+      "copies_of_a": 2,
+      "deduplicated_lost": 1,
+      "labelled_lost": 3,
+      "minimum_order": 2
+    },
+    {
+      "copies_of_a": 3,
+      "deduplicated_lost": 1,
+      "labelled_lost": 7,
+      "minimum_order": 2
+    },
+    {
+      "copies_of_a": 4,
+      "deduplicated_lost": 1,
+      "labelled_lost": 15,
+      "minimum_order": 2
+    },
+    {
+      "copies_of_a": 5,
+      "deduplicated_lost": 1,
+      "labelled_lost": 31,
+      "minimum_order": 2
+    },
+    {
+      "copies_of_a": 6,
+      "deduplicated_lost": 1,
+      "labelled_lost": 63,
+      "minimum_order": 2
+    },
+    {
+      "copies_of_a": 7,
+      "deduplicated_lost": 1,
+      "labelled_lost": 127,
+      "minimum_order": 2
+    },
+    {
+      "copies_of_a": 8,
+      "deduplicated_lost": 1,
+      "labelled_lost": 255,
+      "minimum_order": 2
+    }
+  ],
+  "preservation_checks": 46208,
+  "same_union_repeated_shocks": {
+    "audit_budget": 1,
+    "catalogue_masks": [
+      1,
+      2,
+      3
+    ],
+    "energy": 4,
+    "family_masks": [
+      3,
+      4
+    ],
+    "horizon": 8,
+    "initial_certificates": 0,
+    "revocations": 0,
+    "rounds": 2,
+    "union_masks": [
+      3,
+      3
+    ],
+    "winning": [
+      true,
+      false
+    ]
+  },
+  "unattainable_maximum_counterexample": "old {a,b}; catalogue [{a}]; new only a; preservation holds"
+}

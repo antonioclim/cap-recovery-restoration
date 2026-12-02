@@ -1,0 +1,154 @@
+{
+  "cases": 69,
+  "optimal": 54,
+  "impossible": 15,
+  "crosschecks": 35232,
+  "monotonicity_edges": 55169,
+  "tamper_rejections": 207,
+  "sensor": {
+    "random_probe_subset_checks": 800,
+    "triple_minimal_obstruction": [
+      0,
+      1,
+      2
+    ],
+    "pairwise_conflicts": 0,
+    "binary_probe_labels": [
+      0,
+      0,
+      1
+    ],
+    "distinct_observations": 2,
+    "full_diagnosis": false
+  },
+  "named": [
+    {
+      "name": "G3-derived: complementary slot and probe",
+      "status": "OPTIMAL",
+      "cost": 2,
+      "selected": [
+        1,
+        2
+      ],
+      "singleton_only_cost": 0,
+      "boundary_size": 1,
+      "cuts": 2,
+      "producer_query_calls": 8,
+      "exhaustive_boundary_calls": 4,
+      "semantic_crosschecks": 128,
+      "monotonicity_edges": 170
+    },
+    {
+      "name": "G3-derived: compound cheaper",
+      "status": "OPTIMAL",
+      "cost": 1,
+      "selected": [
+        0
+      ],
+      "singleton_only_cost": 0,
+      "boundary_size": 1,
+      "cuts": 1,
+      "producer_query_calls": 5,
+      "exhaustive_boundary_calls": 2,
+      "semantic_crosschecks": 128,
+      "monotonicity_edges": 170
+    },
+    {
+      "name": "G3-derived: impossible without missing actions",
+      "status": "IMPOSSIBLE",
+      "cost": null,
+      "selected": [],
+      "singleton_only_cost": 0,
+      "boundary_size": 1,
+      "cuts": 1,
+      "producer_query_calls": 2,
+      "exhaustive_boundary_calls": 2,
+      "semantic_crosschecks": 32,
+      "monotonicity_edges": 12
+    },
+    {
+      "name": "shared architecture versus local pair repair",
+      "status": "OPTIMAL",
+      "cost": 3,
+      "selected": [
+        0
+      ],
+      "singleton_only_cost": 0,
+      "boundary_size": 6,
+      "cuts": 3,
+      "producer_query_calls": 30,
+      "exhaustive_boundary_calls": 35,
+      "semantic_crosschecks": 2048,
+      "monotonicity_edges": 4772
+    },
+    {
+      "name": "no regression",
+      "status": "OPTIMAL",
+      "cost": 0,
+      "selected": [],
+      "singleton_only_cost": 0,
+      "boundary_size": 1,
+      "cuts": 0,
+      "producer_query_calls": 1,
+      "exhaustive_boundary_calls": 1,
+      "semantic_crosschecks": 128,
+      "monotonicity_edges": 192
+    }
+  ],
+  "trade": [
+    {
+      "order": 2,
+      "faults": 4,
+      "rules_each": 2,
+      "lower_order_subset_checks": 5,
+      "lost": 2,
+      "gained": 2,
+      "common_capacity": 1
+    },
+    {
+      "order": 3,
+      "faults": 6,
+      "rules_each": 4,
+      "lower_order_subset_checks": 22,
+      "lost": 4,
+      "gained": 4,
+      "common_capacity": 1
+    },
+    {
+      "order": 4,
+      "faults": 8,
+      "rules_each": 8,
+      "lower_order_subset_checks": 93,
+      "lost": 8,
+      "gained": 8,
+      "common_capacity": 1
+    },
+    {
+      "order": 5,
+      "faults": 10,
+      "rules_each": 16,
+      "lower_order_subset_checks": 386,
+      "lost": 16,
+      "gained": 16,
+      "common_capacity": 1
+    },
+    {
+      "order": 6,
+      "faults": 12,
+      "rules_each": 32,
+      "lower_order_subset_checks": 1586,
+      "lost": 32,
+      "gained": 32,
+      "common_capacity": 1
+    },
+    {
+      "order": 7,
+      "faults": 14,
+      "rules_each": 64,
+      "lower_order_subset_checks": 6476,
+      "lost": 64,
+      "gained": 64,
+      "common_capacity": 1
+    }
+  ]
+}

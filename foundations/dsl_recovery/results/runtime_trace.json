@@ -1,0 +1,1796 @@
+[
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 2,
+    "observation": "0|1|1|1|0|2|0|0|0|0|1",
+    "tag": "greedy_failure",
+    "to": 7
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 7,
+    "observation": "FAIL",
+    "tag": "greedy_failure",
+    "to": 0
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 1,
+    "label": 0,
+    "observation": "0|1|3|3|0|2|0|0|0|0|0",
+    "tag": "safe_recovery",
+    "to": 4
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 4,
+    "label": 0,
+    "observation": "0|1|3|3|1|1|0|0|0|0|0",
+    "tag": "safe_recovery",
+    "to": 14
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 14,
+    "label": 0,
+    "observation": "1|0|3|3|3|0|0|0|0|0|?",
+    "tag": "safe_recovery",
+    "to": 35
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 2,
+    "label": 1,
+    "observation": "0|1|3|3|0|2|0|0|0|0|1",
+    "tag": "safe_recovery",
+    "to": 7
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 7,
+    "label": 1,
+    "observation": "0|1|3|3|1|1|0|0|0|0|1",
+    "tag": "safe_recovery",
+    "to": 20
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 20,
+    "label": 1,
+    "observation": "1|0|3|3|3|0|0|0|0|0|?",
+    "tag": "safe_recovery",
+    "to": 41
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 3,
+    "label": 2,
+    "observation": "0|1|3|3|0|2|0|0|0|0|0",
+    "tag": "safe_recovery",
+    "to": 10
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 3,
+    "label": 2,
+    "observation": "0|1|3|3|0|2|0|0|0|0|1",
+    "tag": "safe_recovery",
+    "to": 11
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 10,
+    "label": 2,
+    "observation": "0|1|3|3|1|1|0|0|0|0|0",
+    "tag": "safe_recovery",
+    "to": 26
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 26,
+    "label": 2,
+    "observation": "1|0|3|3|3|0|0|0|0|0|?",
+    "tag": "safe_recovery",
+    "to": 47
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 11,
+    "label": 2,
+    "observation": "0|1|3|3|1|1|0|0|0|0|1",
+    "tag": "safe_recovery",
+    "to": 27
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 27,
+    "label": 2,
+    "observation": "1|0|3|3|3|0|0|0|0|0|?",
+    "tag": "safe_recovery",
+    "to": 47
+  },
+  {
+    "action": "add:0",
+    "choice": null,
+    "from": 1,
+    "label": 0,
+    "observation": "0|0|1|0|3|3|1|0|0|0|?",
+    "tag": "joint_before",
+    "to": 4
+  },
+  {
+    "action": "add:1",
+    "choice": null,
+    "from": 4,
+    "label": 0,
+    "observation": "0|0|3|0|3|2|1|0|0|0|?",
+    "tag": "joint_before",
+    "to": 10
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 10,
+    "label": 0,
+    "observation": "0|1|3|0|0|2|1|0|0|0|0",
+    "tag": "joint_before",
+    "to": 22
+  },
+  {
+    "action": "certify:0",
+    "choice": null,
+    "from": 22,
+    "label": 0,
+    "observation": "0|1|3|1|0|2|0|0|0|0|0",
+    "tag": "joint_before",
+    "to": 40
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 40,
+    "label": 0,
+    "observation": "0|1|3|1|1|1|0|0|0|0|0",
+    "tag": "joint_before",
+    "to": 64
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 64,
+    "label": 0,
+    "observation": "1|0|3|1|3|0|0|0|0|0|?",
+    "tag": "joint_before",
+    "to": 89
+  },
+  {
+    "action": "add:0",
+    "choice": null,
+    "from": 2,
+    "label": 1,
+    "observation": "0|0|1|0|3|3|1|0|0|0|?",
+    "tag": "joint_before",
+    "to": 7
+  },
+  {
+    "action": "add:1",
+    "choice": null,
+    "from": 7,
+    "label": 1,
+    "observation": "0|0|3|0|3|2|1|0|0|0|?",
+    "tag": "joint_before",
+    "to": 16
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 16,
+    "label": 1,
+    "observation": "0|1|3|0|0|2|1|0|0|0|1",
+    "tag": "joint_before",
+    "to": 31
+  },
+  {
+    "action": "certify:1",
+    "choice": null,
+    "from": 31,
+    "label": 1,
+    "observation": "0|1|3|2|0|2|0|0|0|0|1",
+    "tag": "joint_before",
+    "to": 52
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 52,
+    "label": 1,
+    "observation": "0|1|3|2|1|1|0|0|0|0|1",
+    "tag": "joint_before",
+    "to": 76
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 76,
+    "label": 1,
+    "observation": "1|0|3|2|3|0|0|0|0|0|?",
+    "tag": "joint_before",
+    "to": 98
+  },
+  {
+    "action": "idle",
+    "choice": null,
+    "from": 1,
+    "label": 0,
+    "observation": "0|0|0|0|3|4|1|0|0|0|?",
+    "tag": "joint_after_1",
+    "to": 1
+  },
+  {
+    "action": "add:0",
+    "choice": null,
+    "from": 1,
+    "label": 0,
+    "observation": "0|0|1|0|3|3|1|0|0|0|?",
+    "tag": "joint_after_1",
+    "to": 4
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 4,
+    "label": 0,
+    "observation": "0|1|1|0|0|3|1|0|0|0|0",
+    "tag": "joint_after_1",
+    "to": 9
+  },
+  {
+    "action": "certify:0",
+    "choice": null,
+    "from": 9,
+    "label": 0,
+    "observation": "0|1|1|1|0|3|0|0|0|0|0",
+    "tag": "joint_after_1",
+    "to": 19
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 19,
+    "label": 0,
+    "observation": "0|1|1|1|1|2|0|0|0|0|0",
+    "tag": "joint_after_1",
+    "to": 31
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 31,
+    "label": 0,
+    "observation": "1|0|1|1|3|1|0|0|0|0|?",
+    "tag": "joint_after_1",
+    "to": 49
+  },
+  {
+    "action": "idle",
+    "choice": null,
+    "from": 2,
+    "label": 1,
+    "observation": "0|0|0|0|3|4|1|0|0|0|?",
+    "tag": "joint_after_2",
+    "to": 2
+  },
+  {
+    "action": "add:1",
+    "choice": null,
+    "from": 2,
+    "label": 1,
+    "observation": "0|0|2|0|3|3|1|0|0|0|?",
+    "tag": "joint_after_2",
+    "to": 8
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 8,
+    "label": 1,
+    "observation": "0|1|2|0|0|3|1|0|0|0|1",
+    "tag": "joint_after_2",
+    "to": 17
+  },
+  {
+    "action": "certify:1",
+    "choice": null,
+    "from": 17,
+    "label": 1,
+    "observation": "0|1|2|2|0|3|0|0|0|0|1",
+    "tag": "joint_after_2",
+    "to": 30
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 30,
+    "label": 1,
+    "observation": "0|1|2|2|1|2|0|0|0|0|1",
+    "tag": "joint_after_2",
+    "to": 48
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 48,
+    "label": 1,
+    "observation": "1|0|2|2|3|1|0|0|0|0|?",
+    "tag": "joint_after_2",
+    "to": 63
+  },
+  {
+    "action": "add:0",
+    "choice": null,
+    "from": 1,
+    "observation": "0|0|1|0|3|3|1|0|0|0|?",
+    "tag": "joint_capacity_rejection",
+    "to": 4
+  },
+  {
+    "action": "add:1",
+    "choice": null,
+    "from": 4,
+    "observation": "FAIL",
+    "tag": "joint_capacity_rejection",
+    "to": 0
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 1,
+    "label": 0,
+    "observation": "0|1|3|3|0|2|0|0|0|0|0",
+    "tag": "ship_final",
+    "to": 4
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 4,
+    "label": 0,
+    "observation": "0|1|3|3|1|1|0|0|0|0|0",
+    "tag": "ship_final",
+    "to": 14
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 14,
+    "label": 0,
+    "observation": "1|0|3|3|3|0|0|0|0|0|?",
+    "tag": "ship_final",
+    "to": 35
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 2,
+    "label": 1,
+    "observation": "0|1|3|3|0|2|0|0|0|0|1",
+    "tag": "ship_final",
+    "to": 7
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 7,
+    "label": 1,
+    "observation": "0|1|3|3|1|1|0|0|0|0|1",
+    "tag": "ship_final",
+    "to": 20
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 20,
+    "label": 1,
+    "observation": "1|0|3|3|3|0|0|0|0|0|?",
+    "tag": "ship_final",
+    "to": 41
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 3,
+    "label": 2,
+    "observation": "0|1|3|3|0|2|0|0|0|0|0",
+    "tag": "ship_final",
+    "to": 10
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 3,
+    "label": 2,
+    "observation": "0|1|3|3|0|2|0|0|0|0|1",
+    "tag": "ship_final",
+    "to": 11
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 10,
+    "label": 2,
+    "observation": "0|1|3|3|1|1|0|0|0|0|0",
+    "tag": "ship_final",
+    "to": 26
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 26,
+    "label": 2,
+    "observation": "1|0|3|3|3|0|0|0|0|0|?",
+    "tag": "ship_final",
+    "to": 47
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 11,
+    "label": 2,
+    "observation": "0|1|3|3|1|1|0|0|0|0|1",
+    "tag": "ship_final",
+    "to": 27
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 27,
+    "label": 2,
+    "observation": "1|0|3|3|3|0|0|0|0|0|?",
+    "tag": "ship_final",
+    "to": 47
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      true
+    ],
+    "from": 1,
+    "observation": "0|1|3|2|0|4|0|0|0|0|0",
+    "tag": "evidence_extinction",
+    "to": 4
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 4,
+    "observation": "FAIL",
+    "tag": "evidence_extinction",
+    "to": 0
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 1,
+    "label": 0,
+    "observation": "0|1|3|3|0|4|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 5
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      true
+    ],
+    "from": 1,
+    "label": 0,
+    "observation": "0|1|3|2|0|4|1|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 4
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 5,
+    "label": 0,
+    "observation": "0|1|3|3|1|3|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 19
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 19,
+    "label": 0,
+    "observation": "1|0|3|3|3|2|1|0|1|0|?",
+    "tag": "evidence_restored",
+    "to": 52
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 52,
+    "label": 0,
+    "observation": "1|1|3|3|0|2|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 113
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      true
+    ],
+    "from": 52,
+    "label": 0,
+    "observation": "1|1|3|2|0|2|1|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 112
+  },
+  {
+    "action": "idle",
+    "choice": null,
+    "from": 113,
+    "label": 0,
+    "observation": "1|1|3|3|0|2|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 113
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 113,
+    "label": 0,
+    "observation": "1|1|3|3|1|1|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 214
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 214,
+    "label": 0,
+    "observation": "2|0|3|3|3|0|1|0|1|0|?",
+    "tag": "evidence_restored",
+    "to": 353
+  },
+  {
+    "action": "certify:0",
+    "choice": null,
+    "from": 112,
+    "label": 0,
+    "observation": "1|1|3|3|0|2|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 208
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 208,
+    "label": 0,
+    "observation": "1|1|3|3|1|1|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 343
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 343,
+    "label": 0,
+    "observation": "2|0|3|3|3|0|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 465
+  },
+  {
+    "action": "certify:0",
+    "choice": null,
+    "from": 4,
+    "label": 0,
+    "observation": "0|1|3|3|0|4|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 18
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 18,
+    "label": 0,
+    "observation": "0|1|3|3|1|3|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 51
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 51,
+    "label": 0,
+    "observation": "1|0|3|3|3|2|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 109
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 109,
+    "label": 0,
+    "observation": "1|1|3|3|0|2|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 208
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 208,
+    "label": 0,
+    "observation": "1|1|3|3|1|1|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 343
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 343,
+    "label": 0,
+    "observation": "2|0|3|3|3|0|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 465
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 2,
+    "label": 1,
+    "observation": "0|1|3|3|0|4|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 9
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      true
+    ],
+    "from": 2,
+    "label": 1,
+    "observation": "0|1|3|1|0|4|1|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 8
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 9,
+    "label": 1,
+    "observation": "0|1|3|3|1|3|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 28
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 28,
+    "label": 1,
+    "observation": "1|0|3|3|3|2|1|0|1|0|?",
+    "tag": "evidence_restored",
+    "to": 68
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 68,
+    "label": 1,
+    "observation": "1|1|3|3|0|2|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 140
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      true
+    ],
+    "from": 68,
+    "label": 1,
+    "observation": "1|1|3|1|0|2|1|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 139
+  },
+  {
+    "action": "idle",
+    "choice": null,
+    "from": 140,
+    "label": 1,
+    "observation": "1|1|3|3|0|2|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 140
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 140,
+    "label": 1,
+    "observation": "1|1|3|3|1|1|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 250
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 250,
+    "label": 1,
+    "observation": "2|0|3|3|3|0|1|0|1|0|?",
+    "tag": "evidence_restored",
+    "to": 385
+  },
+  {
+    "action": "certify:1",
+    "choice": null,
+    "from": 139,
+    "label": 1,
+    "observation": "1|1|3|3|0|2|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 244
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 244,
+    "label": 1,
+    "observation": "1|1|3|3|1|1|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 375
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 375,
+    "label": 1,
+    "observation": "2|0|3|3|3|0|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 473
+  },
+  {
+    "action": "certify:1",
+    "choice": null,
+    "from": 8,
+    "label": 1,
+    "observation": "0|1|3|3|0|4|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 27
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 27,
+    "label": 1,
+    "observation": "0|1|3|3|1|3|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 67
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 67,
+    "label": 1,
+    "observation": "1|0|3|3|3|2|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 136
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 136,
+    "label": 1,
+    "observation": "1|1|3|3|0|2|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 244
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 244,
+    "label": 1,
+    "observation": "1|1|3|3|1|1|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 375
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 375,
+    "label": 1,
+    "observation": "2|0|3|3|3|0|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 473
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 3,
+    "label": 2,
+    "observation": "0|1|3|3|0|4|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 13
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      true
+    ],
+    "from": 3,
+    "label": 2,
+    "observation": "0|1|3|2|0|4|1|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 12
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 3,
+    "label": 2,
+    "observation": "0|1|3|3|0|4|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 15
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      true
+    ],
+    "from": 3,
+    "label": 2,
+    "observation": "0|1|3|1|0|4|1|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 14
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 13,
+    "label": 2,
+    "observation": "0|1|3|3|1|3|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 37
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 37,
+    "label": 2,
+    "observation": "1|0|3|3|3|2|1|0|1|0|?",
+    "tag": "evidence_restored",
+    "to": 84
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 84,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 167
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      true
+    ],
+    "from": 84,
+    "label": 2,
+    "observation": "1|1|3|2|0|2|1|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 166
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 84,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 169
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      true
+    ],
+    "from": 84,
+    "label": 2,
+    "observation": "1|1|3|1|0|2|1|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 168
+  },
+  {
+    "action": "idle",
+    "choice": null,
+    "from": 167,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 167
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 167,
+    "label": 2,
+    "observation": "1|1|3|3|1|1|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 287
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 287,
+    "label": 2,
+    "observation": "2|0|3|3|3|0|1|0|1|0|?",
+    "tag": "evidence_restored",
+    "to": 420
+  },
+  {
+    "action": "certify:0",
+    "choice": null,
+    "from": 166,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 280
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 280,
+    "label": 2,
+    "observation": "1|1|3|3|1|1|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 407
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 407,
+    "label": 2,
+    "observation": "2|0|3|3|3|0|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 481
+  },
+  {
+    "action": "idle",
+    "choice": null,
+    "from": 169,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 169
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 169,
+    "label": 2,
+    "observation": "1|1|3|3|1|1|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 288
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 288,
+    "label": 2,
+    "observation": "2|0|3|3|3|0|1|0|1|0|?",
+    "tag": "evidence_restored",
+    "to": 420
+  },
+  {
+    "action": "certify:1",
+    "choice": null,
+    "from": 168,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 281
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 281,
+    "label": 2,
+    "observation": "1|1|3|3|1|1|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 408
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 408,
+    "label": 2,
+    "observation": "2|0|3|3|3|0|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 481
+  },
+  {
+    "action": "certify:0",
+    "choice": null,
+    "from": 12,
+    "label": 2,
+    "observation": "0|1|3|3|0|4|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 36
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 36,
+    "label": 2,
+    "observation": "0|1|3|3|1|3|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 83
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 83,
+    "label": 2,
+    "observation": "1|0|3|3|3|2|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 163
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 163,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 280
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 163,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 281
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 280,
+    "label": 2,
+    "observation": "1|1|3|3|1|1|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 407
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 407,
+    "label": 2,
+    "observation": "2|0|3|3|3|0|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 481
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 281,
+    "label": 2,
+    "observation": "1|1|3|3|1|1|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 408
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 408,
+    "label": 2,
+    "observation": "2|0|3|3|3|0|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 481
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 15,
+    "label": 2,
+    "observation": "0|1|3|3|1|3|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 39
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 39,
+    "label": 2,
+    "observation": "1|0|3|3|3|2|1|0|1|0|?",
+    "tag": "evidence_restored",
+    "to": 84
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 84,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 167
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      true
+    ],
+    "from": 84,
+    "label": 2,
+    "observation": "1|1|3|2|0|2|1|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 166
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 84,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 169
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      true
+    ],
+    "from": 84,
+    "label": 2,
+    "observation": "1|1|3|1|0|2|1|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 168
+  },
+  {
+    "action": "idle",
+    "choice": null,
+    "from": 167,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 167
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 167,
+    "label": 2,
+    "observation": "1|1|3|3|1|1|1|0|1|0|0",
+    "tag": "evidence_restored",
+    "to": 287
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 287,
+    "label": 2,
+    "observation": "2|0|3|3|3|0|1|0|1|0|?",
+    "tag": "evidence_restored",
+    "to": 420
+  },
+  {
+    "action": "certify:0",
+    "choice": null,
+    "from": 166,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 280
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 280,
+    "label": 2,
+    "observation": "1|1|3|3|1|1|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 407
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 407,
+    "label": 2,
+    "observation": "2|0|3|3|3|0|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 481
+  },
+  {
+    "action": "idle",
+    "choice": null,
+    "from": 169,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 169
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 169,
+    "label": 2,
+    "observation": "1|1|3|3|1|1|1|0|1|0|1",
+    "tag": "evidence_restored",
+    "to": 288
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 288,
+    "label": 2,
+    "observation": "2|0|3|3|3|0|1|0|1|0|?",
+    "tag": "evidence_restored",
+    "to": 420
+  },
+  {
+    "action": "certify:1",
+    "choice": null,
+    "from": 168,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 281
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 281,
+    "label": 2,
+    "observation": "1|1|3|3|1|1|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 408
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 408,
+    "label": 2,
+    "observation": "2|0|3|3|3|0|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 481
+  },
+  {
+    "action": "certify:1",
+    "choice": null,
+    "from": 14,
+    "label": 2,
+    "observation": "0|1|3|3|0|4|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 38
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 38,
+    "label": 2,
+    "observation": "0|1|3|3|1|3|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 87
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 87,
+    "label": 2,
+    "observation": "1|0|3|3|3|2|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 163
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 163,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 280
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 163,
+    "label": 2,
+    "observation": "1|1|3|3|0|2|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 281
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 280,
+    "label": 2,
+    "observation": "1|1|3|3|1|1|0|0|0|0|0",
+    "tag": "evidence_restored",
+    "to": 407
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 407,
+    "label": 2,
+    "observation": "2|0|3|3|3|0|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 481
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 281,
+    "label": 2,
+    "observation": "1|1|3|3|1|1|0|0|0|0|1",
+    "tag": "evidence_restored",
+    "to": 408
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 408,
+    "label": 2,
+    "observation": "2|0|3|3|3|0|0|0|0|0|?",
+    "tag": "evidence_restored",
+    "to": 481
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 1,
+    "label": 0,
+    "observation": "0|1|0|0|0|3|1|1|0|0|0",
+    "tag": "minimum_insurance",
+    "to": 4
+  },
+  {
+    "action": "add:0",
+    "choice": null,
+    "from": 4,
+    "label": 0,
+    "observation": "0|1|1|0|0|2|1|0|0|0|0",
+    "tag": "minimum_insurance",
+    "to": 14
+  },
+  {
+    "action": "certify:0",
+    "choice": null,
+    "from": 14,
+    "label": 0,
+    "observation": "0|1|1|1|0|2|0|0|0|0|0",
+    "tag": "minimum_insurance",
+    "to": 39
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 39,
+    "label": 0,
+    "observation": "0|1|1|1|1|1|0|0|0|0|0",
+    "tag": "minimum_insurance",
+    "to": 72
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 72,
+    "label": 0,
+    "observation": "1|0|1|1|3|0|0|0|0|0|?",
+    "tag": "minimum_insurance",
+    "to": 116
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 2,
+    "label": 1,
+    "observation": "0|1|0|0|0|3|1|1|0|0|1",
+    "tag": "minimum_insurance",
+    "to": 7
+  },
+  {
+    "action": "add:1",
+    "choice": null,
+    "from": 7,
+    "label": 1,
+    "observation": "0|1|2|0|0|2|1|0|0|0|1",
+    "tag": "minimum_insurance",
+    "to": 22
+  },
+  {
+    "action": "certify:1",
+    "choice": null,
+    "from": 22,
+    "label": 1,
+    "observation": "0|1|2|2|0|2|0|0|0|0|1",
+    "tag": "minimum_insurance",
+    "to": 49
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 49,
+    "label": 1,
+    "observation": "0|1|2|2|1|1|0|0|0|0|1",
+    "tag": "minimum_insurance",
+    "to": 84
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 84,
+    "label": 1,
+    "observation": "1|0|2|2|3|0|0|0|0|0|?",
+    "tag": "minimum_insurance",
+    "to": 128
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 3,
+    "label": 2,
+    "observation": "0|1|0|0|0|3|1|1|0|0|0",
+    "tag": "minimum_insurance",
+    "to": 10
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 3,
+    "label": 2,
+    "observation": "0|1|0|0|0|3|1|1|0|0|1",
+    "tag": "minimum_insurance",
+    "to": 11
+  },
+  {
+    "action": "add:0",
+    "choice": null,
+    "from": 10,
+    "label": 2,
+    "observation": "0|1|1|0|0|2|1|0|0|0|0",
+    "tag": "minimum_insurance",
+    "to": 28
+  },
+  {
+    "action": "certify:0",
+    "choice": null,
+    "from": 28,
+    "label": 2,
+    "observation": "0|1|1|1|0|2|0|0|0|0|0",
+    "tag": "minimum_insurance",
+    "to": 57
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 57,
+    "label": 2,
+    "observation": "0|1|1|1|1|1|0|0|0|0|0",
+    "tag": "minimum_insurance",
+    "to": 96
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 96,
+    "label": 2,
+    "observation": "1|0|1|1|3|0|0|0|0|0|?",
+    "tag": "minimum_insurance",
+    "to": 140
+  },
+  {
+    "action": "add:1",
+    "choice": null,
+    "from": 11,
+    "label": 2,
+    "observation": "0|1|2|0|0|2|1|0|0|0|1",
+    "tag": "minimum_insurance",
+    "to": 31
+  },
+  {
+    "action": "certify:1",
+    "choice": null,
+    "from": 31,
+    "label": 2,
+    "observation": "0|1|2|2|0|2|0|0|0|0|1",
+    "tag": "minimum_insurance",
+    "to": 60
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 60,
+    "label": 2,
+    "observation": "0|1|2|2|1|1|0|0|0|0|1",
+    "tag": "minimum_insurance",
+    "to": 97
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 97,
+    "label": 2,
+    "observation": "1|0|2|2|3|0|0|0|0|0|?",
+    "tag": "minimum_insurance",
+    "to": 142
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 1,
+    "label": 0,
+    "observation": "0|1|3|3|0|3|1|0|0|0|?",
+    "tag": "hidden_diagnosis",
+    "to": 4
+  },
+  {
+    "action": "diagnose",
+    "choice": null,
+    "from": 4,
+    "label": 0,
+    "observation": "0|1|3|3|0|2|0|0|0|1|0",
+    "tag": "hidden_diagnosis",
+    "to": 14
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 14,
+    "label": 0,
+    "observation": "0|1|3|3|1|1|0|0|0|1|0",
+    "tag": "hidden_diagnosis",
+    "to": 39
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 39,
+    "label": 0,
+    "observation": "1|0|3|3|3|0|0|0|0|0|?",
+    "tag": "hidden_diagnosis",
+    "to": 89
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 2,
+    "label": 1,
+    "observation": "0|1|3|3|0|3|1|0|0|0|?",
+    "tag": "hidden_diagnosis",
+    "to": 7
+  },
+  {
+    "action": "diagnose",
+    "choice": null,
+    "from": 7,
+    "label": 1,
+    "observation": "0|1|3|3|0|2|0|0|0|1|1",
+    "tag": "hidden_diagnosis",
+    "to": 21
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 21,
+    "label": 1,
+    "observation": "0|1|3|3|1|1|0|0|0|1|1",
+    "tag": "hidden_diagnosis",
+    "to": 53
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 53,
+    "label": 1,
+    "observation": "1|0|3|3|3|0|0|0|0|0|?",
+    "tag": "hidden_diagnosis",
+    "to": 107
+  },
+  {
+    "action": "shock",
+    "choice": [
+      0,
+      false
+    ],
+    "from": 3,
+    "label": 2,
+    "observation": "0|1|3|3|0|3|1|0|0|0|?",
+    "tag": "hidden_diagnosis",
+    "to": 10
+  },
+  {
+    "action": "shock",
+    "choice": [
+      1,
+      false
+    ],
+    "from": 3,
+    "label": 2,
+    "observation": "0|1|3|3|0|3|1|0|0|0|?",
+    "tag": "hidden_diagnosis",
+    "to": 11
+  },
+  {
+    "action": "diagnose",
+    "choice": null,
+    "from": 10,
+    "label": 2,
+    "observation": "0|1|3|3|0|2|0|0|0|1|0",
+    "tag": "hidden_diagnosis",
+    "to": 28
+  },
+  {
+    "action": "repair_g:0",
+    "choice": null,
+    "from": 28,
+    "label": 2,
+    "observation": "0|1|3|3|1|1|0|0|0|1|0",
+    "tag": "hidden_diagnosis",
+    "to": 67
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 67,
+    "label": 2,
+    "observation": "1|0|3|3|3|0|0|0|0|0|?",
+    "tag": "hidden_diagnosis",
+    "to": 125
+  },
+  {
+    "action": "diagnose",
+    "choice": null,
+    "from": 11,
+    "label": 2,
+    "observation": "0|1|3|3|0|2|0|0|0|1|1",
+    "tag": "hidden_diagnosis",
+    "to": 30
+  },
+  {
+    "action": "repair_g:1",
+    "choice": null,
+    "from": 30,
+    "label": 2,
+    "observation": "0|1|3|3|1|1|0|0|0|1|1",
+    "tag": "hidden_diagnosis",
+    "to": 71
+  },
+  {
+    "action": "repair_p",
+    "choice": null,
+    "from": 71,
+    "label": 2,
+    "observation": "1|0|3|3|3|0|0|0|0|0|?",
+    "tag": "hidden_diagnosis",
+    "to": 125
+  }
+]

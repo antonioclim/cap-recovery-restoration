@@ -1,0 +1,1 @@
+{"binding":"518ff959542cb65fff8ce1e907e97a5a9e0c8927c95beedaf8160c2d4d8ca572","cost":null,"cuts":[{"anchor":15,"b":1,"y":255}],"mask":null,"master":{"type":"empty_cut"},"old":{"cover":["p",15],"negative":[],"nodes":[],"positive":[[15,[0],[0,1,2,3]]]},"patch_negative":[[255,[[[1],[2,2]]]]],"positive":[],"schema":"CAP-7B-proof-1","status":"IMPOSSIBLE"}

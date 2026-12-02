@@ -1,0 +1,425 @@
+{
+  "benchmark": [
+    {
+      "audit": 2,
+      "capacity": 2,
+      "diag_audit": 1,
+      "diag_energy": 1,
+      "diagnose": false,
+      "emergency": 0,
+      "energy": 6,
+      "envelopes": [
+        1,
+        2,
+        3
+      ],
+      "family_count": 8,
+      "full_guarantee": true,
+      "horizon": 10,
+      "initial_certs": 3,
+      "initial_rules": 3,
+      "maximal_masks": [
+        7
+      ],
+      "n": 2,
+      "name": "two_shocks_valid_certificates",
+      "revocations": 0,
+      "rounds": 2,
+      "sensor": "full",
+      "singletons": 3,
+      "states": 671
+    },
+    {
+      "audit": 0,
+      "capacity": 2,
+      "diag_audit": 1,
+      "diag_energy": 1,
+      "diagnose": false,
+      "emergency": 0,
+      "energy": 6,
+      "envelopes": [
+        1,
+        2,
+        3
+      ],
+      "family_count": 1,
+      "full_guarantee": false,
+      "horizon": 10,
+      "initial_certs": 3,
+      "initial_rules": 3,
+      "maximal_masks": [
+        0
+      ],
+      "n": 2,
+      "name": "two_shocks_revocation_no_audit",
+      "revocations": 1,
+      "rounds": 2,
+      "sensor": "full",
+      "singletons": 0,
+      "states": 503
+    },
+    {
+      "audit": 1,
+      "capacity": 2,
+      "diag_audit": 1,
+      "diag_energy": 1,
+      "diagnose": false,
+      "emergency": 0,
+      "energy": 6,
+      "envelopes": [
+        1,
+        2,
+        3
+      ],
+      "family_count": 8,
+      "full_guarantee": true,
+      "horizon": 10,
+      "initial_certs": 3,
+      "initial_rules": 3,
+      "maximal_masks": [
+        7
+      ],
+      "n": 2,
+      "name": "two_shocks_revocation_one_audit",
+      "revocations": 1,
+      "rounds": 2,
+      "sensor": "full",
+      "singletons": 3,
+      "states": 1068
+    },
+    {
+      "audit": 1,
+      "capacity": 2,
+      "diag_audit": 1,
+      "diag_energy": 1,
+      "diagnose": false,
+      "emergency": 0,
+      "energy": 6,
+      "envelopes": [
+        1,
+        2,
+        3
+      ],
+      "family_count": 4,
+      "full_guarantee": false,
+      "horizon": 10,
+      "initial_certs": 0,
+      "initial_rules": 3,
+      "maximal_masks": [
+        3
+      ],
+      "n": 2,
+      "name": "two_shocks_no_initial_certs",
+      "revocations": 0,
+      "rounds": 2,
+      "sensor": "full",
+      "singletons": 2,
+      "states": 494
+    },
+    {
+      "audit": 2,
+      "capacity": 2,
+      "diag_audit": 1,
+      "diag_energy": 1,
+      "diagnose": false,
+      "emergency": 0,
+      "energy": 6,
+      "envelopes": [
+        1,
+        2,
+        3
+      ],
+      "family_count": 3,
+      "full_guarantee": false,
+      "horizon": 10,
+      "initial_certs": 3,
+      "initial_rules": 3,
+      "maximal_masks": [
+        1,
+        2
+      ],
+      "n": 2,
+      "name": "two_shocks_hidden_no_diag",
+      "revocations": 0,
+      "rounds": 2,
+      "sensor": "hidden",
+      "singletons": 2,
+      "states": 671
+    },
+    {
+      "audit": 2,
+      "capacity": 2,
+      "diag_audit": 1,
+      "diag_energy": 1,
+      "diagnose": true,
+      "emergency": 0,
+      "energy": 8,
+      "envelopes": [
+        1,
+        2,
+        3
+      ],
+      "family_count": 8,
+      "full_guarantee": true,
+      "horizon": 12,
+      "initial_certs": 3,
+      "initial_rules": 3,
+      "maximal_masks": [
+        7
+      ],
+      "n": 2,
+      "name": "two_shocks_hidden_diagnose",
+      "revocations": 0,
+      "rounds": 2,
+      "sensor": "hidden",
+      "singletons": 3,
+      "states": 2211
+    },
+    {
+      "audit": 1,
+      "capacity": 1,
+      "diag_audit": 1,
+      "diag_energy": 1,
+      "diagnose": false,
+      "emergency": 0,
+      "energy": 4,
+      "envelopes": [
+        1,
+        2,
+        3
+      ],
+      "family_count": 3,
+      "full_guarantee": false,
+      "horizon": 6,
+      "initial_certs": 1,
+      "initial_rules": 1,
+      "maximal_masks": [
+        1,
+        2
+      ],
+      "n": 2,
+      "name": "one_shock_capacity_one_no_emergency",
+      "revocations": 0,
+      "rounds": 1,
+      "sensor": "full",
+      "singletons": 2,
+      "states": 132
+    },
+    {
+      "audit": 1,
+      "capacity": 1,
+      "diag_audit": 1,
+      "diag_energy": 1,
+      "diagnose": false,
+      "emergency": 2,
+      "energy": 4,
+      "envelopes": [
+        1,
+        2,
+        3
+      ],
+      "family_count": 8,
+      "full_guarantee": true,
+      "horizon": 6,
+      "initial_certs": 1,
+      "initial_rules": 1,
+      "maximal_masks": [
+        7
+      ],
+      "n": 2,
+      "name": "one_shock_capacity_one_emergency",
+      "revocations": 0,
+      "rounds": 1,
+      "sensor": "full",
+      "singletons": 3,
+      "states": 256
+    },
+    {
+      "audit": 1,
+      "capacity": 1,
+      "diag_audit": 1,
+      "diag_energy": 1,
+      "diagnose": false,
+      "emergency": 2,
+      "energy": 3,
+      "envelopes": [
+        1,
+        2,
+        3
+      ],
+      "family_count": 2,
+      "full_guarantee": false,
+      "horizon": 6,
+      "initial_certs": 1,
+      "initial_rules": 1,
+      "maximal_masks": [
+        1
+      ],
+      "n": 2,
+      "name": "one_shock_emergency_energy_short",
+      "revocations": 0,
+      "rounds": 1,
+      "sensor": "full",
+      "singletons": 1,
+      "states": 135
+    },
+    {
+      "audit": 0,
+      "capacity": 1,
+      "diag_audit": 1,
+      "diag_energy": 1,
+      "diagnose": false,
+      "emergency": 2,
+      "energy": 4,
+      "envelopes": [
+        1,
+        2,
+        3
+      ],
+      "family_count": 2,
+      "full_guarantee": false,
+      "horizon": 6,
+      "initial_certs": 1,
+      "initial_rules": 1,
+      "maximal_masks": [
+        1
+      ],
+      "n": 2,
+      "name": "one_shock_emergency_audit_short",
+      "revocations": 0,
+      "rounds": 1,
+      "sensor": "full",
+      "singletons": 1,
+      "states": 112
+    },
+    {
+      "audit": 1,
+      "capacity": 2,
+      "diag_audit": 1,
+      "diag_energy": 1,
+      "diagnose": true,
+      "emergency": 0,
+      "energy": 2,
+      "envelopes": [
+        3
+      ],
+      "family_count": 1,
+      "full_guarantee": false,
+      "horizon": 4,
+      "initial_certs": 3,
+      "initial_rules": 3,
+      "maximal_masks": [
+        0
+      ],
+      "n": 2,
+      "name": "one_shock_hidden_diagnosis_unaffordable",
+      "revocations": 0,
+      "rounds": 1,
+      "sensor": "hidden",
+      "singletons": 0,
+      "states": 37
+    },
+    {
+      "audit": 1,
+      "capacity": 2,
+      "diag_audit": 1,
+      "diag_energy": 1,
+      "diagnose": true,
+      "emergency": 0,
+      "energy": 3,
+      "envelopes": [
+        3
+      ],
+      "family_count": 2,
+      "full_guarantee": true,
+      "horizon": 4,
+      "initial_certs": 3,
+      "initial_rules": 3,
+      "maximal_masks": [
+        1
+      ],
+      "n": 2,
+      "name": "one_shock_hidden_diagnosis_affordable",
+      "revocations": 0,
+      "rounds": 1,
+      "sensor": "hidden",
+      "singletons": 1,
+      "states": 76
+    }
+  ],
+  "counterexamples": {
+    "added_adversarial_edge": {
+      "changed_facts": 1,
+      "expanded": 2,
+      "hits": 0,
+      "invalidated": 1,
+      "outcome": false
+    },
+    "cache_overhead": {
+      "fresh_expansions": 2,
+      "incremental_expansions": 0,
+      "incremental_full_table_fact_comparisons": 3000,
+      "note": "different work units; scan and cache overhead not a timing claim",
+      "states": 1000
+    },
+    "interrupted_macro": {
+      "adversarial_macro": false,
+      "nominal_old": true
+    },
+    "nonabsorbing_goal": {
+      "h1": true,
+      "h2": false
+    },
+    "removed_adversarial_edge": {
+      "changed_facts": 1,
+      "expanded": 1,
+      "hits": 1,
+      "invalidated": 1,
+      "outcome": true
+    },
+    "same_label_in_two_branches": {
+      "correct_support": 0,
+      "naive_union_support": 1
+    }
+  },
+  "counts": {
+    "benchmark_transition_successors_audited": 77282,
+    "bounded_search_tests": 3,
+    "certificates_checked": 4892,
+    "correlated_projection_comparisons": 6000,
+    "deterministic_3a_lifts": 80,
+    "emergency_law_memberships": 602,
+    "emergency_law_models": 100,
+    "incremental_decision_comparisons": 1600,
+    "named_law_checks": 72,
+    "preservation_bundles": 2,
+    "qbf_reductions": 160,
+    "random_games": 180,
+    "random_membership_crosschecks": 1440,
+    "sequential_law_memberships": 566,
+    "sequential_law_models": 100,
+    "tamper_rejections": 9
+  },
+  "incremental": {
+    "cold_expanded": 9425,
+    "full_table_fact_comparisons": 4000,
+    "hits": 3889,
+    "incremental_expanded": 5997,
+    "incremental_worse_expansions": 0,
+    "invalidated": 3799
+  },
+  "negative_tests": [
+    "reverse fixed simulation although families equal",
+    "missing negative action",
+    "missing positive branch",
+    "wrong contract",
+    "wrong claimed truth",
+    "wrong model digest",
+    "extraneous node",
+    "rank changed",
+    "substituted model not matching trusted registry"
+  ],
+  "scope": "finite synthetic declarative games only; no empirical calibration or native self-rewriting",
+  "seed": 20261130,
+  "status": "PASS"
+}

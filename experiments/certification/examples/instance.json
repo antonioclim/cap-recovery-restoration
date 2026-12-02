@@ -1,0 +1,64 @@
+{
+  "base": {
+    "budgets": [],
+    "cap": 1,
+    "d": 3,
+    "obs": [
+      0,
+      0,
+      0
+    ],
+    "rules": []
+  },
+  "catalogue": [
+    1,
+    2,
+    4
+  ],
+  "edits": [
+    {
+      "cost": 1,
+      "type": "rule",
+      "value": [
+        3
+      ]
+    },
+    {
+      "cost": 1,
+      "type": "rule",
+      "value": [
+        5
+      ]
+    },
+    {
+      "cost": 1,
+      "type": "rule",
+      "value": [
+        6
+      ]
+    }
+  ],
+  "name": "triangle integer packing gap",
+  "old": {
+    "budgets": [],
+    "cap": 1,
+    "d": 3,
+    "obs": [
+      0,
+      0,
+      0
+    ],
+    "rules": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        4
+      ]
+    ]
+  },
+  "schema": "CAP-7B-instance-1"
+}

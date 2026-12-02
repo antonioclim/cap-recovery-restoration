@@ -1,0 +1,30 @@
+[
+  {
+    "pass": true,
+    "variant": "base"
+  },
+  {
+    "pass": true,
+    "variant": "equivalent"
+  },
+  {
+    "pass": true,
+    "variant": "capacity3"
+  },
+  {
+    "pass": true,
+    "variant": "coarsen"
+  },
+  {
+    "pass": true,
+    "variant": "compound"
+  },
+  {
+    "pass": true,
+    "variant": "zero"
+  },
+  {
+    "pass": false,
+    "variant": "invalid_service"
+  }
+]

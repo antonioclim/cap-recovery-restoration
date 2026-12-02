@@ -1,0 +1,1 @@
+6dc986abc9aa7e95ab57b3e1eae66e0b2362736d8c111c8a0f3c213d396b000b  domain_design.json

@@ -1,0 +1,249 @@
+{
+  "certified_rows": 1041,
+  "methods": {
+    "D": {
+      "cases": 60,
+      "median_ms": 5.9888664999903085,
+      "median_rss_mib": 122.396484375,
+      "statuses": {
+        "NUMERIC_INFEASIBLE": 10,
+        "NUMERIC_OPTIMAL_WITNESS_VALIDATED": 50
+      }
+    },
+    "E": {
+      "cases": 48,
+      "cert_bytes": 89909,
+      "cuts": 504,
+      "median_ms": 3.1359805000192864,
+      "median_rss_mib": 96.0234375,
+      "oracle_calls": 6828,
+      "patch_negative_nodes": 596,
+      "statuses": {
+        "VERIFIED_IMPOSSIBLE": 10,
+        "VERIFIED_OPTIMAL": 38
+      }
+    },
+    "H": {
+      "cases": 60,
+      "cert_bytes": 289007,
+      "cuts": 1864,
+      "median_ms": 6.919141999986778,
+      "median_rss_mib": 122.521484375,
+      "oracle_calls": 4221,
+      "patch_negative_nodes": 1986,
+      "statuses": {
+        "VERIFIED_IMPOSSIBLE": 10,
+        "VERIFIED_OPTIMAL": 50
+      }
+    },
+    "N": {
+      "cases": 60,
+      "cert_bytes": 615501,
+      "cuts": 8211,
+      "median_ms": 11.369098999921334,
+      "median_rss_mib": 96.28125,
+      "obstruction_implications": 8211,
+      "oracle_calls": 11062,
+      "patch_negative_nodes": 9790,
+      "statuses": {
+        "UNKNOWN": 1,
+        "VERIFIED_IMPOSSIBLE": 10,
+        "VERIFIED_OPTIMAL": 49
+      }
+    },
+    "S": {
+      "cases": 60,
+      "cert_bytes": 116406,
+      "cuts": 191,
+      "median_ms": 2.3546580000015638,
+      "median_rss_mib": 95.90625,
+      "obstruction_implications": 207,
+      "oracle_calls": 3348,
+      "patch_negative_nodes": 241,
+      "statuses": {
+        "VERIFIED_IMPOSSIBLE": 10,
+        "VERIFIED_OPTIMAL": 50
+      }
+    },
+    "T": {
+      "cases": 60,
+      "cert_bytes": 116478,
+      "cuts": 191,
+      "median_ms": 2.336605500090627,
+      "median_rss_mib": 95.908203125,
+      "obstruction_implications": 207,
+      "oracle_calls": 2972,
+      "patch_negative_nodes": 245,
+      "statuses": {
+        "VERIFIED_IMPOSSIBLE": 10,
+        "VERIFIED_OPTIMAL": 50
+      }
+    },
+    "U": {
+      "cases": 60,
+      "cert_bytes": 116601,
+      "cuts": 191,
+      "median_ms": 2.202209500040908,
+      "median_rss_mib": 95.91015625,
+      "obstruction_implications": 191,
+      "oracle_calls": 2823,
+      "patch_negative_nodes": 253,
+      "statuses": {
+        "VERIFIED_IMPOSSIBLE": 10,
+        "VERIFIED_OPTIMAL": 50
+      }
+    }
+  },
+  "native": {
+    "admission_replay": 51,
+    "calibration_success": 154,
+    "calibrations": 315,
+    "certified": 51,
+    "success": 268,
+    "trajectories": 310
+  },
+  "paired": {
+    "E": {
+      "U_faster": 39,
+      "cert_bytes": {
+        "U": 54771,
+        "other": 89909,
+        "other_less": 20
+      },
+      "cuts": {
+        "U": 132,
+        "other": 504,
+        "other_less": 2
+      },
+      "n": 48,
+      "oracle_calls": {
+        "U": 1535,
+        "other": 6828,
+        "other_less": 9
+      },
+      "patch_negative_nodes": {
+        "U": 185,
+        "other": 596,
+        "other_less": 2
+      },
+      "ratio": 1.6038475863026984
+    },
+    "H": {
+      "U_faster": 60,
+      "cert_bytes": {
+        "U": 116601,
+        "other": 289007,
+        "other_less": 20
+      },
+      "cuts": {
+        "U": 191,
+        "other": 1864,
+        "other_less": 2
+      },
+      "n": 60,
+      "oracle_calls": {
+        "U": 2823,
+        "other": 4221,
+        "other_less": 38
+      },
+      "patch_negative_nodes": {
+        "U": 253,
+        "other": 1986,
+        "other_less": 2
+      },
+      "ratio": 3.077233970272227
+    },
+    "N": {
+      "U_faster": 52,
+      "cert_bytes": {
+        "U": 114034,
+        "other": 615501,
+        "other_less": 0
+      },
+      "cuts": {
+        "U": 184,
+        "other": 8211,
+        "other_less": 0
+      },
+      "n": 59,
+      "obstruction_implications": {
+        "U": 184,
+        "other": 8211,
+        "other_less": 0
+      },
+      "oracle_calls": {
+        "U": 2690,
+        "other": 11062,
+        "other_less": 9
+      },
+      "patch_negative_nodes": {
+        "U": 246,
+        "other": 9790,
+        "other_less": 0
+      },
+      "ratio": 3.9832888571434095
+    },
+    "S": {
+      "U_faster": 38,
+      "cert_bytes": {
+        "U": 116601,
+        "other": 116406,
+        "other_less": 12
+      },
+      "cuts": {
+        "U": 191,
+        "other": 191,
+        "other_less": 0
+      },
+      "n": 60,
+      "obstruction_implications": {
+        "U": 191,
+        "other": 207,
+        "other_less": 0
+      },
+      "oracle_calls": {
+        "U": 2823,
+        "other": 3348,
+        "other_less": 0
+      },
+      "patch_negative_nodes": {
+        "U": 253,
+        "other": 241,
+        "other_less": 10
+      },
+      "ratio": 1.0562600195393157
+    },
+    "T": {
+      "U_faster": 39,
+      "cert_bytes": {
+        "U": 116601,
+        "other": 116478,
+        "other_less": 7
+      },
+      "cuts": {
+        "U": 191,
+        "other": 191,
+        "other_less": 0
+      },
+      "n": 60,
+      "obstruction_implications": {
+        "U": 191,
+        "other": 207,
+        "other_less": 0
+      },
+      "oracle_calls": {
+        "U": 2823,
+        "other": 2972,
+        "other_less": 0
+      },
+      "patch_negative_nodes": {
+        "U": 253,
+        "other": 245,
+        "other_less": 6
+      },
+      "ratio": 1.0308646733742879
+    }
+  },
+  "pairs": 408,
+  "trial_rows": 1224
+}

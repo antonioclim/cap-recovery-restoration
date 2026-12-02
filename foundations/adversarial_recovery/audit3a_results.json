@@ -1,0 +1,18 @@
+{
+  "normal_clean_certificates_pass": true,
+  "normal_suite_pass": true,
+  "normal_suite_stdout": [
+    "{\"closed_form_insurance_models\": 220, \"closed_form_memberships\": 1556, \"coupled_rectangle_comparisons\": 2696, \"fallback_obligations\": 121, \"hitting_set_reductions\": 120, \"incremental_comparisons\": 240, \"insurance_memberships\": 144, \"insurance_models\": 9, \"insurance_transition_audits\": 67088, \"local_replacement_certificates\": 190, \"preservation_bundles\": 242, \"random_tables\": 240, \"repair_front_comparisons\": 2380, \"repair_rule_pairs\": 300, \"sat_reductions\": 150, \"seed\": 20261130, \"set_cover_full_restore_reductions\": 120, \"set_cover_reductions\": 120, \"subset_memberships\": 2824, \"tamper_rejections\": 7, \"tiny_brute_policy_comparisons\": 80, \"transported_obligations\": 119, \"unary_forest_comparisons\": 160}",
+    "PASS"
+  ],
+  "normal_tampered_exit": 1,
+  "optimized_false_pass": [
+    "loss_certificate.json PASS",
+    "preservation_certificate.json PASS",
+    "transported_preservation_certificate.json PASS",
+    "local_replacement_example.json PASS"
+  ],
+  "optimized_tampered_exit": 0,
+  "upstream_manifest_files": 24,
+  "upstream_sha256": "b2a64527700a9e376e86fe821fd59869cbd2ca37b5213685c85817e33e254a68"
+}

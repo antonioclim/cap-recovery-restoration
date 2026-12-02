@@ -1,0 +1,931 @@
+[
+  {
+    "feasible": true,
+    "u": 0,
+    "variant": "base",
+    "witness": []
+  },
+  {
+    "feasible": true,
+    "u": 1,
+    "variant": "base",
+    "witness": [
+      0
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 2,
+    "variant": "base",
+    "witness": [
+      1
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 3,
+    "variant": "base",
+    "witness": [
+      0,
+      1
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 4,
+    "variant": "base",
+    "witness": [
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 5,
+    "variant": "base",
+    "witness": [
+      0,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 6,
+    "variant": "base",
+    "witness": [
+      1,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 7,
+    "variant": "base",
+    "witness": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 8,
+    "variant": "base",
+    "witness": [
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 9,
+    "variant": "base",
+    "witness": [
+      0,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 10,
+    "variant": "base",
+    "witness": [
+      1,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 11,
+    "variant": "base",
+    "witness": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 12,
+    "variant": "base",
+    "witness": [
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 13,
+    "variant": "base",
+    "witness": [
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 14,
+    "variant": "base",
+    "witness": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 15,
+    "variant": "base",
+    "witness": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 0,
+    "variant": "equivalent",
+    "witness": []
+  },
+  {
+    "feasible": true,
+    "u": 1,
+    "variant": "equivalent",
+    "witness": [
+      0
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 2,
+    "variant": "equivalent",
+    "witness": [
+      1
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 3,
+    "variant": "equivalent",
+    "witness": [
+      0,
+      1
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 4,
+    "variant": "equivalent",
+    "witness": [
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 5,
+    "variant": "equivalent",
+    "witness": [
+      0,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 6,
+    "variant": "equivalent",
+    "witness": [
+      1,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 7,
+    "variant": "equivalent",
+    "witness": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 8,
+    "variant": "equivalent",
+    "witness": [
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 9,
+    "variant": "equivalent",
+    "witness": [
+      0,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 10,
+    "variant": "equivalent",
+    "witness": [
+      1,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 11,
+    "variant": "equivalent",
+    "witness": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 12,
+    "variant": "equivalent",
+    "witness": [
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 13,
+    "variant": "equivalent",
+    "witness": [
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 14,
+    "variant": "equivalent",
+    "witness": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 15,
+    "variant": "equivalent",
+    "witness": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 0,
+    "variant": "capacity3",
+    "witness": []
+  },
+  {
+    "feasible": true,
+    "u": 1,
+    "variant": "capacity3",
+    "witness": [
+      0
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 2,
+    "variant": "capacity3",
+    "witness": [
+      1
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 3,
+    "variant": "capacity3",
+    "witness": [
+      0,
+      1
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 4,
+    "variant": "capacity3",
+    "witness": [
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 5,
+    "variant": "capacity3",
+    "witness": [
+      0,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 6,
+    "variant": "capacity3",
+    "witness": [
+      1,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 7,
+    "variant": "capacity3",
+    "witness": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 8,
+    "variant": "capacity3",
+    "witness": [
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 9,
+    "variant": "capacity3",
+    "witness": [
+      0,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 10,
+    "variant": "capacity3",
+    "witness": [
+      1,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 11,
+    "variant": "capacity3",
+    "witness": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 12,
+    "variant": "capacity3",
+    "witness": [
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 13,
+    "variant": "capacity3",
+    "witness": [
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 14,
+    "variant": "capacity3",
+    "witness": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": false,
+    "u": 15,
+    "variant": "capacity3",
+    "witness": null
+  },
+  {
+    "feasible": true,
+    "u": 0,
+    "variant": "coarsen",
+    "witness": []
+  },
+  {
+    "feasible": true,
+    "u": 1,
+    "variant": "coarsen",
+    "witness": [
+      0
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 2,
+    "variant": "coarsen",
+    "witness": [
+      1
+    ]
+  },
+  {
+    "feasible": false,
+    "u": 3,
+    "variant": "coarsen",
+    "witness": null
+  },
+  {
+    "feasible": true,
+    "u": 4,
+    "variant": "coarsen",
+    "witness": [
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 5,
+    "variant": "coarsen",
+    "witness": [
+      0,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 6,
+    "variant": "coarsen",
+    "witness": [
+      1,
+      2
+    ]
+  },
+  {
+    "feasible": false,
+    "u": 7,
+    "variant": "coarsen",
+    "witness": null
+  },
+  {
+    "feasible": true,
+    "u": 8,
+    "variant": "coarsen",
+    "witness": [
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 9,
+    "variant": "coarsen",
+    "witness": [
+      0,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 10,
+    "variant": "coarsen",
+    "witness": [
+      1,
+      3
+    ]
+  },
+  {
+    "feasible": false,
+    "u": 11,
+    "variant": "coarsen",
+    "witness": null
+  },
+  {
+    "feasible": true,
+    "u": 12,
+    "variant": "coarsen",
+    "witness": [
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 13,
+    "variant": "coarsen",
+    "witness": [
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 14,
+    "variant": "coarsen",
+    "witness": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": false,
+    "u": 15,
+    "variant": "coarsen",
+    "witness": null
+  },
+  {
+    "feasible": true,
+    "u": 0,
+    "variant": "compound",
+    "witness": []
+  },
+  {
+    "feasible": true,
+    "u": 1,
+    "variant": "compound",
+    "witness": [
+      0
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 2,
+    "variant": "compound",
+    "witness": [
+      1
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 3,
+    "variant": "compound",
+    "witness": [
+      4
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 4,
+    "variant": "compound",
+    "witness": [
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 5,
+    "variant": "compound",
+    "witness": [
+      0,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 6,
+    "variant": "compound",
+    "witness": [
+      1,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 7,
+    "variant": "compound",
+    "witness": [
+      2,
+      4
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 8,
+    "variant": "compound",
+    "witness": [
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 9,
+    "variant": "compound",
+    "witness": [
+      0,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 10,
+    "variant": "compound",
+    "witness": [
+      1,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 11,
+    "variant": "compound",
+    "witness": [
+      3,
+      4
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 12,
+    "variant": "compound",
+    "witness": [
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 13,
+    "variant": "compound",
+    "witness": [
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 14,
+    "variant": "compound",
+    "witness": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 15,
+    "variant": "compound",
+    "witness": [
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 0,
+    "variant": "zero",
+    "witness": []
+  },
+  {
+    "feasible": false,
+    "u": 1,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 2,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 3,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 4,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 5,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 6,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 7,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 8,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 9,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 10,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 11,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 12,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 13,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 14,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": false,
+    "u": 15,
+    "variant": "zero",
+    "witness": null
+  },
+  {
+    "feasible": true,
+    "u": 0,
+    "variant": "invalid_service",
+    "witness": []
+  },
+  {
+    "feasible": true,
+    "u": 1,
+    "variant": "invalid_service",
+    "witness": [
+      0
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 2,
+    "variant": "invalid_service",
+    "witness": [
+      1
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 3,
+    "variant": "invalid_service",
+    "witness": [
+      0,
+      1
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 4,
+    "variant": "invalid_service",
+    "witness": [
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 5,
+    "variant": "invalid_service",
+    "witness": [
+      0,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 6,
+    "variant": "invalid_service",
+    "witness": [
+      1,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 7,
+    "variant": "invalid_service",
+    "witness": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 8,
+    "variant": "invalid_service",
+    "witness": [
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 9,
+    "variant": "invalid_service",
+    "witness": [
+      0,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 10,
+    "variant": "invalid_service",
+    "witness": [
+      1,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 11,
+    "variant": "invalid_service",
+    "witness": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 12,
+    "variant": "invalid_service",
+    "witness": [
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 13,
+    "variant": "invalid_service",
+    "witness": [
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 14,
+    "variant": "invalid_service",
+    "witness": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "feasible": true,
+    "u": 15,
+    "variant": "invalid_service",
+    "witness": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+]

@@ -1,0 +1,346 @@
+{
+  "base": {
+    "families": 8,
+    "marginal": 3,
+    "maximal_masks": [
+      7
+    ]
+  },
+  "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+  "conformance": {
+    "executed_successor_choices": 702,
+    "rejecting_successor_choices": 538,
+    "scope": "one canonical file-backed representative per abstract state; all declared actions and environment choices",
+    "state_action_rows": 696,
+    "states": 58
+  },
+  "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+  "evidence_extinction": {
+    "0": {
+      "families": 1,
+      "marginal": 0,
+      "maximal_masks": [
+        0
+      ]
+    },
+    "1": {
+      "families": 8,
+      "marginal": 3,
+      "maximal_masks": [
+        7
+      ],
+      "replay": {
+        "nodes": 97,
+        "paths": 18,
+        "transitions": 94
+      }
+    }
+  },
+  "fuzz_programs": 40,
+  "hidden_diagnosis": {
+    "nodes": 19,
+    "paths": 4,
+    "transitions": 16
+  },
+  "higher_order_loss": {
+    "after": {
+      "families": 3,
+      "marginal": 2,
+      "maximal_masks": [
+        1,
+        2
+      ]
+    },
+    "before": {
+      "families": 4,
+      "marginal": 2,
+      "maximal_masks": [
+        3
+      ]
+    },
+    "change": {
+      "changes": [
+        "R"
+      ],
+      "command": 7,
+      "native_opcode": 8
+    },
+    "minimal_loss_mask": 3,
+    "replay_after_singletons": [
+      {
+        "nodes": 7,
+        "paths": 1,
+        "transitions": 6
+      },
+      {
+        "nodes": 7,
+        "paths": 1,
+        "transitions": 6
+      }
+    ],
+    "replay_before": {
+      "nodes": 14,
+      "paths": 2,
+      "transitions": 12
+    }
+  },
+  "minimum_insurance": {
+    "best": {
+      "audit": 1,
+      "capacity": 1,
+      "cost": 6,
+      "emergency": 1,
+      "feasible": true,
+      "initial_rules": 0
+    },
+    "designs": 48,
+    "feasible": 16,
+    "replay": {
+      "nodes": 23,
+      "paths": 4,
+      "transitions": 20
+    },
+    "weights": {
+      "audit": 2,
+      "capacity": 3,
+      "emergency": 1,
+      "initial_rule": 1
+    }
+  },
+  "native_stats": {
+    "compiles": 398,
+    "domain_checks": 492,
+    "inputs_checked": 7872,
+    "processes": 3188
+  },
+  "negative_tests": [
+    "unknown_instruction",
+    "invalid_type",
+    "out_of_domain_literal",
+    "functional_regression",
+    "native_binary_integrity",
+    "recipe_integrity",
+    "invalid_certificate_blocks_repair",
+    "self_consistent_unregistered_binary"
+  ],
+  "platform": "Linux x86_64",
+  "python": "3.13.5",
+  "regression": {
+    "candidates": [
+      {
+        "binary_bytes": 64296,
+        "c_source_bytes": 1980,
+        "changes": [
+          "P"
+        ],
+        "command": 0,
+        "dsl_bytes": 379,
+        "families": 8,
+        "functional_pass": true,
+        "marginal": 3,
+        "maximal_masks": [
+          7
+        ],
+        "native_opcode": 1,
+        "preserves": true,
+        "proxy": 10
+      },
+      {
+        "binary_bytes": 64320,
+        "c_source_bytes": 2050,
+        "changes": [
+          "P"
+        ],
+        "command": 1,
+        "dsl_bytes": 407,
+        "families": 8,
+        "functional_pass": true,
+        "marginal": 3,
+        "maximal_masks": [
+          7
+        ],
+        "native_opcode": 2,
+        "preserves": true,
+        "proxy": 9
+      },
+      {
+        "binary_bytes": 64320,
+        "c_source_bytes": 2039,
+        "changes": [
+          "P",
+          "R"
+        ],
+        "command": 2,
+        "dsl_bytes": 397,
+        "families": 2,
+        "functional_pass": true,
+        "marginal": 1,
+        "maximal_masks": [
+          1
+        ],
+        "minimal_loss_mask": 4,
+        "native_opcode": 3,
+        "preserves": false,
+        "proxy": 7
+      }
+    ],
+    "epca": {
+      "binary_bytes": 64320,
+      "c_source_bytes": 2050,
+      "changes": [
+        "P"
+      ],
+      "command": 1,
+      "dsl_bytes": 407,
+      "families": 8,
+      "functional_pass": true,
+      "marginal": 3,
+      "maximal_masks": [
+        7
+      ],
+      "native_opcode": 2,
+      "preserves": true,
+      "proxy": 9
+    },
+    "functional_only_accepts": 3,
+    "greedy": {
+      "binary_bytes": 64320,
+      "c_source_bytes": 2039,
+      "changes": [
+        "P",
+        "R"
+      ],
+      "command": 2,
+      "dsl_bytes": 397,
+      "families": 2,
+      "functional_pass": true,
+      "marginal": 1,
+      "maximal_masks": [
+        1
+      ],
+      "minimal_loss_mask": 4,
+      "native_opcode": 3,
+      "preserves": false,
+      "proxy": 7
+    }
+  },
+  "replay": {
+    "manual_negative_paths": 3,
+    "nodes": 197,
+    "paths": 41,
+    "positive_paths": 38,
+    "transitions": 184
+  },
+  "seed": 20261130,
+  "ship": {
+    "components_replaced": 4,
+    "final_model": {
+      "families": 8,
+      "marginal": 3,
+      "maximal_masks": [
+        7
+      ]
+    },
+    "recovery": {
+      "nodes": 15,
+      "paths": 4,
+      "transitions": 12
+    },
+    "versions": [
+      {
+        "after": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        },
+        "before": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        },
+        "changes": [
+          "P"
+        ],
+        "command": 1,
+        "native_contracts": true,
+        "native_opcode": 2,
+        "preserves": true,
+        "rule_certs_reissued": 2
+      },
+      {
+        "after": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        },
+        "before": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        },
+        "changes": [
+          "G"
+        ],
+        "command": 3,
+        "native_contracts": true,
+        "native_opcode": 4,
+        "preserves": true,
+        "rule_certs_reissued": 2
+      },
+      {
+        "after": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "M": "0f4d9dc0a99a1577d0cd015b5ab621be314e3a25ca11b54173d89aea237baabb",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        },
+        "before": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        },
+        "changes": [
+          "M"
+        ],
+        "command": 4,
+        "native_contracts": true,
+        "native_opcode": 5,
+        "preserves": true,
+        "rule_certs_reissued": 2
+      },
+      {
+        "after": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "M": "0f4d9dc0a99a1577d0cd015b5ab621be314e3a25ca11b54173d89aea237baabb",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "eee1d9db5813e14e3942ee5606cf9e7f016f67b67815513614e0868590b96d64"
+        },
+        "before": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "M": "0f4d9dc0a99a1577d0cd015b5ab621be314e3a25ca11b54173d89aea237baabb",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        },
+        "changes": [
+          "R"
+        ],
+        "command": 5,
+        "native_contracts": true,
+        "native_opcode": 6,
+        "preserves": true,
+        "rule_certs_reissued": 2
+      }
+    ]
+  },
+  "upstream_manifest_entries": 31,
+  "who_repairs_repairer": {
+    "nodes": 15,
+    "paths": 4,
+    "transitions": 12
+  }
+}

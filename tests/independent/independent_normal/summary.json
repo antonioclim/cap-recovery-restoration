@@ -1,0 +1,64 @@
+{
+  "architectures": 2048,
+  "cases": 64,
+  "impossible": 16,
+  "optimal": 48,
+  "parity": [
+    {
+      "joint_cost": 2,
+      "k": 2,
+      "loss": 2,
+      "low_order_checks": 5,
+      "old_feasible": 7,
+      "rule_cost": 2
+    },
+    {
+      "joint_cost": 2,
+      "k": 3,
+      "loss": 4,
+      "low_order_checks": 22,
+      "old_feasible": 23,
+      "rule_cost": 4
+    },
+    {
+      "joint_cost": 2,
+      "k": 4,
+      "loss": 8,
+      "low_order_checks": 93,
+      "old_feasible": 73,
+      "rule_cost": 8
+    },
+    {
+      "joint_cost": 2,
+      "k": 5,
+      "loss": 16,
+      "low_order_checks": 386,
+      "old_feasible": 227,
+      "rule_cost": 16
+    },
+    {
+      "joint_cost": 2,
+      "k": 6,
+      "loss": 32,
+      "low_order_checks": 1586,
+      "old_feasible": 697,
+      "rule_cost": 32
+    },
+    {
+      "joint_cost": 2,
+      "k": 7,
+      "loss": 64,
+      "low_order_checks": 6476,
+      "old_feasible": 2123,
+      "rule_cost": 64
+    },
+    {
+      "joint_cost": 2,
+      "k": 8,
+      "loss": 128,
+      "low_order_checks": 26333,
+      "old_feasible": 6433,
+      "rule_cost": 128
+    }
+  ]
+}

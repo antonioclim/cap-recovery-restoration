@@ -1,0 +1,12 @@
+{
+  "normal": {
+    "exit_code": 1,
+    "loss_PASS_printed": false,
+    "rejected": true
+  },
+  "optimized": {
+    "exit_code": 1,
+    "loss_PASS_printed": false,
+    "rejected": true
+  }
+}

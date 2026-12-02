@@ -1,0 +1,78 @@
+{
+  "active_positive_success": 12,
+  "active_positive_trials": 12,
+  "admissions": [
+    {
+      "accepted": true,
+      "error": "",
+      "families": 16,
+      "functional": true,
+      "individuals": 4,
+      "preservation": "PRESERVED",
+      "variant": "base"
+    },
+    {
+      "accepted": true,
+      "error": "",
+      "families": 16,
+      "functional": true,
+      "individuals": 4,
+      "preservation": "PRESERVED",
+      "variant": "equivalent"
+    },
+    {
+      "accepted": false,
+      "error": "boundary loss or unknown",
+      "families": 15,
+      "functional": true,
+      "individuals": 4,
+      "preservation": "LOSS",
+      "variant": "capacity3"
+    },
+    {
+      "accepted": false,
+      "error": "boundary loss or unknown",
+      "families": 12,
+      "functional": true,
+      "individuals": 4,
+      "preservation": "LOSS",
+      "variant": "coarsen"
+    },
+    {
+      "accepted": true,
+      "error": "",
+      "families": 16,
+      "functional": true,
+      "individuals": 4,
+      "preservation": "PRESERVED",
+      "variant": "compound"
+    },
+    {
+      "accepted": false,
+      "error": "boundary loss or unknown",
+      "families": 1,
+      "functional": true,
+      "individuals": 0,
+      "preservation": "LOSS",
+      "variant": "zero"
+    },
+    {
+      "accepted": false,
+      "error": "functional contract failed",
+      "families": 16,
+      "functional": false,
+      "individuals": 4,
+      "preservation": "PRESERVED",
+      "variant": "invalid_service"
+    }
+  ],
+  "family_checks": 112,
+  "functional_checks": 7,
+  "maximal_success": 30,
+  "maximal_trials": 30,
+  "negative_success": 6,
+  "negative_trials": 12,
+  "physical_total": 74,
+  "support_success": 6,
+  "support_trials": 20
+}

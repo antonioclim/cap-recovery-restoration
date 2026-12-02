@@ -1,0 +1,10 @@
+label,stage,batch_median_ns,executable_bytes,dsl_rule_bytes,rss_kib,families,individual_contexts,verification_median_ns,proof_bytes,synthetic_score,admissible,pareto_all,pareto_admissible
+joint,old,10935457,31984,1125,512,50,7,1988506,8664,8,True,False,False
+joint,new,10714385,32016,1442,512,44,7,1941034,8324,7,False,True,False
+joint,safe,10494895,31984,998,512,50,7,1961304,8664,8,True,True,True
+individual,old,11291627,31984,1192,512,128,7,845454,1554,10,True,False,False
+individual,new,11187832,31984,1277,512,21,5,900336,2899,9,False,True,False
+individual,safe,11225468,31984,1065,512,128,7,826465,1554,10,True,True,True
+order4,old,11423517,31984,1294,512,61,6,30405098,228628,14,True,False,False
+order4,new,11832813,31984,1379,512,48,6,29207575,232770,13,False,False,False
+order4,safe,11095071,31984,1167,512,61,6,29001693,228628,14,True,True,True

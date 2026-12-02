@@ -1,0 +1,4 @@
+command,native_opcode,changes,proxy,dsl_bytes,c_source_bytes,binary_bytes,functional_pass,preserves,maximal_masks,families,marginal,minimal_loss_mask
+0,1,['P'],10,379,1980,64296,True,True,[7],8,3,
+1,2,['P'],9,407,2050,64320,True,True,[7],8,3,
+2,3,"['P', 'R']",7,397,2039,64320,True,False,[1],2,1,4

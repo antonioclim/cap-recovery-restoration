@@ -1,0 +1,11 @@
+{
+  "cases": 210,
+  "concordant": 210,
+  "max_constraints": 228,
+  "max_variables": 115,
+  "numeric_infeasible": 62,
+  "numpy": "2.3.5",
+  "positive": 148,
+  "scipy": "1.17.0",
+  "scope": "diagnostic numerical solver; integer assignment checked, optimality and impossibility certified by the separate CAP proof; P supplied from verified boundary; no performance comparison"
+}

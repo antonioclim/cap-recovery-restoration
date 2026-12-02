@@ -1,0 +1,3778 @@
+[
+  {
+    "envelope": 2,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "b0013d2927d9b33bf5d1dc048da965013f8290670f6d74fa6f750e2054f930a3"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "0839f6de98bb57afd1887b1237170e0ba220bcf38d60130e1c783652a7552dec"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "action": "repair_g:1",
+        "event": "rejected"
+      }
+    ],
+    "failed": true,
+    "tag": "greedy_failure",
+    "terminal": null
+  },
+  {
+    "envelope": 1,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "b0013d2927d9b33bf5d1dc048da965013f8290670f6d74fa6f750e2054f930a3"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "ba4a179b7222f9c3d8d909d885f4460b5697679a6a6a82973c3e75adfcc64d5a"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "857b0549c1c00f340c0a8f7857afeaea69ecae400042744bc852c4fe3ec7134e",
+          "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "source_sha256": "4bdde346f91c333131dd9738f7076d485527573d59dd2882f583b305b765c7dd"
+        },
+        "component": "P",
+        "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "safe_recovery",
+    "terminal": [
+      1,
+      1,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 2,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "b0013d2927d9b33bf5d1dc048da965013f8290670f6d74fa6f750e2054f930a3"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "ba4a179b7222f9c3d8d909d885f4460b5697679a6a6a82973c3e75adfcc64d5a"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "857b0549c1c00f340c0a8f7857afeaea69ecae400042744bc852c4fe3ec7134e",
+          "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "source_sha256": "4bdde346f91c333131dd9738f7076d485527573d59dd2882f583b305b765c7dd"
+        },
+        "component": "P",
+        "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "safe_recovery",
+    "terminal": [
+      2,
+      1,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "b0013d2927d9b33bf5d1dc048da965013f8290670f6d74fa6f750e2054f930a3"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "ba4a179b7222f9c3d8d909d885f4460b5697679a6a6a82973c3e75adfcc64d5a"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "857b0549c1c00f340c0a8f7857afeaea69ecae400042744bc852c4fe3ec7134e",
+          "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "source_sha256": "4bdde346f91c333131dd9738f7076d485527573d59dd2882f583b305b765c7dd"
+        },
+        "component": "P",
+        "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "safe_recovery",
+    "terminal": [
+      3,
+      1,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "b0013d2927d9b33bf5d1dc048da965013f8290670f6d74fa6f750e2054f930a3"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "ba4a179b7222f9c3d8d909d885f4460b5697679a6a6a82973c3e75adfcc64d5a"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "857b0549c1c00f340c0a8f7857afeaea69ecae400042744bc852c4fe3ec7134e",
+          "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "source_sha256": "4bdde346f91c333131dd9738f7076d485527573d59dd2882f583b305b765c7dd"
+        },
+        "component": "P",
+        "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "safe_recovery",
+    "terminal": [
+      3,
+      1,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 1,
+    "events": [
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "612e5880f7ab395fe39f1e39716f670c02a9a003d82dd6d08240fe024b0a0e7f"
+        }
+      },
+      {
+        "event": "rule_rewritten",
+        "new": "0839f6de98bb57afd1887b1237170e0ba220bcf38d60130e1c783652a7552dec",
+        "old": "612e5880f7ab395fe39f1e39716f670c02a9a003d82dd6d08240fe024b0a0e7f",
+        "operation": "add",
+        "rule": 0
+      },
+      {
+        "event": "rule_rewritten",
+        "new": "eee1d9db5813e14e3942ee5606cf9e7f016f67b67815513614e0868590b96d64",
+        "old": "0839f6de98bb57afd1887b1237170e0ba220bcf38d60130e1c783652a7552dec",
+        "operation": "add",
+        "rule": 1
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "joint_before",
+    "terminal": [
+      1,
+      1,
+      0,
+      -1,
+      3,
+      1,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 2,
+    "events": [
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "612e5880f7ab395fe39f1e39716f670c02a9a003d82dd6d08240fe024b0a0e7f"
+        }
+      },
+      {
+        "event": "rule_rewritten",
+        "new": "0839f6de98bb57afd1887b1237170e0ba220bcf38d60130e1c783652a7552dec",
+        "old": "612e5880f7ab395fe39f1e39716f670c02a9a003d82dd6d08240fe024b0a0e7f",
+        "operation": "add",
+        "rule": 0
+      },
+      {
+        "event": "rule_rewritten",
+        "new": "eee1d9db5813e14e3942ee5606cf9e7f016f67b67815513614e0868590b96d64",
+        "old": "0839f6de98bb57afd1887b1237170e0ba220bcf38d60130e1c783652a7552dec",
+        "operation": "add",
+        "rule": 1
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "joint_before",
+    "terminal": [
+      2,
+      1,
+      0,
+      -1,
+      3,
+      2,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 1,
+    "events": [
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7"
+        }
+      },
+      {
+        "event": "rule_rewritten",
+        "new": "98f495a727ec0127aa46712912510422900d5646ed35742a220a440047881ddb",
+        "old": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7",
+        "operation": "add",
+        "rule": 0
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "joint_after_1",
+    "terminal": [
+      1,
+      1,
+      0,
+      -1,
+      1,
+      1,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 2,
+    "events": [
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7"
+        }
+      },
+      {
+        "event": "rule_rewritten",
+        "new": "6458496e8ae72631895f842fba57a526aa4678389cb2d285fb1378b93601665b",
+        "old": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7",
+        "operation": "add",
+        "rule": 1
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "joint_after_2",
+    "terminal": [
+      2,
+      1,
+      0,
+      -1,
+      2,
+      2,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 1,
+    "events": [
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7"
+        }
+      },
+      {
+        "event": "rule_rewritten",
+        "new": "98f495a727ec0127aa46712912510422900d5646ed35742a220a440047881ddb",
+        "old": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7",
+        "operation": "add",
+        "rule": 0
+      },
+      {
+        "action": "add:1",
+        "event": "rejected"
+      }
+    ],
+    "failed": true,
+    "tag": "joint_capacity_rejection",
+    "terminal": null
+  },
+  {
+    "envelope": 1,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "2b4897736495db6607e0c6816f68adcd8b390b9adbcf579b1e51b56e058e014a"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "c023b7f656c788e74cc5bbe573c260158057776e730c58f04c66481bcbca5342"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "M": "0f4d9dc0a99a1577d0cd015b5ab621be314e3a25ca11b54173d89aea237baabb",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "eee1d9db5813e14e3942ee5606cf9e7f016f67b67815513614e0868590b96d64"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "source_sha256": "b87a207a1cfecb7a6286fb298f9952c96bbcd8206f5eeced4434608026defb38"
+        },
+        "component": "G",
+        "dsl_sha256": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "857b0549c1c00f340c0a8f7857afeaea69ecae400042744bc852c4fe3ec7134e",
+          "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "source_sha256": "4bdde346f91c333131dd9738f7076d485527573d59dd2882f583b305b765c7dd"
+        },
+        "component": "P",
+        "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "ship_final",
+    "terminal": [
+      1,
+      1,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 2,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "2b4897736495db6607e0c6816f68adcd8b390b9adbcf579b1e51b56e058e014a"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "c023b7f656c788e74cc5bbe573c260158057776e730c58f04c66481bcbca5342"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "M": "0f4d9dc0a99a1577d0cd015b5ab621be314e3a25ca11b54173d89aea237baabb",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "eee1d9db5813e14e3942ee5606cf9e7f016f67b67815513614e0868590b96d64"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "source_sha256": "b87a207a1cfecb7a6286fb298f9952c96bbcd8206f5eeced4434608026defb38"
+        },
+        "component": "G",
+        "dsl_sha256": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "857b0549c1c00f340c0a8f7857afeaea69ecae400042744bc852c4fe3ec7134e",
+          "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "source_sha256": "4bdde346f91c333131dd9738f7076d485527573d59dd2882f583b305b765c7dd"
+        },
+        "component": "P",
+        "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "ship_final",
+    "terminal": [
+      2,
+      1,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "2b4897736495db6607e0c6816f68adcd8b390b9adbcf579b1e51b56e058e014a"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "c023b7f656c788e74cc5bbe573c260158057776e730c58f04c66481bcbca5342"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "M": "0f4d9dc0a99a1577d0cd015b5ab621be314e3a25ca11b54173d89aea237baabb",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "eee1d9db5813e14e3942ee5606cf9e7f016f67b67815513614e0868590b96d64"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "source_sha256": "b87a207a1cfecb7a6286fb298f9952c96bbcd8206f5eeced4434608026defb38"
+        },
+        "component": "G",
+        "dsl_sha256": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "857b0549c1c00f340c0a8f7857afeaea69ecae400042744bc852c4fe3ec7134e",
+          "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "source_sha256": "4bdde346f91c333131dd9738f7076d485527573d59dd2882f583b305b765c7dd"
+        },
+        "component": "P",
+        "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "ship_final",
+    "terminal": [
+      3,
+      1,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "2b4897736495db6607e0c6816f68adcd8b390b9adbcf579b1e51b56e058e014a"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "c023b7f656c788e74cc5bbe573c260158057776e730c58f04c66481bcbca5342"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "M": "0f4d9dc0a99a1577d0cd015b5ab621be314e3a25ca11b54173d89aea237baabb",
+          "P": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "R": "eee1d9db5813e14e3942ee5606cf9e7f016f67b67815513614e0868590b96d64"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+          "source_sha256": "b87a207a1cfecb7a6286fb298f9952c96bbcd8206f5eeced4434608026defb38"
+        },
+        "component": "G",
+        "dsl_sha256": "7d84172b66f35038bd035956d5990a72a27fd439b772803b626bdf1ec4fdc033",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "857b0549c1c00f340c0a8f7857afeaea69ecae400042744bc852c4fe3ec7134e",
+          "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+          "source_sha256": "4bdde346f91c333131dd9738f7076d485527573d59dd2882f583b305b765c7dd"
+        },
+        "component": "P",
+        "dsl_sha256": "ca286fd7ca720edeccd095811907445256ed26813355ec345c7b4cb2cd9134d1",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "ship_final",
+    "terminal": [
+      3,
+      1,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 1,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "action": "repair_g:0",
+        "event": "rejected"
+      }
+    ],
+    "failed": true,
+    "tag": "evidence_extinction",
+    "terminal": null
+  },
+  {
+    "envelope": 1,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      1,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "envelope": 1,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      1,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 1,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      1,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 2,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      2,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "envelope": 2,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      2,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 2,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      2,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      3,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      3,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      3,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      3,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      3,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      3,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      3,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      3,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      3,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      3,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      3,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": true
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "evidence_restored",
+    "terminal": [
+      3,
+      2,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 1,
+    "events": [
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "event": "rule_rewritten",
+        "new": "98f495a727ec0127aa46712912510422900d5646ed35742a220a440047881ddb",
+        "old": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7",
+        "operation": "add",
+        "rule": 0
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "minimum_insurance",
+    "terminal": [
+      1,
+      1,
+      0,
+      -1,
+      1,
+      1,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 2,
+    "events": [
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "event": "rule_rewritten",
+        "new": "6458496e8ae72631895f842fba57a526aa4678389cb2d285fb1378b93601665b",
+        "old": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7",
+        "operation": "add",
+        "rule": 1
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "minimum_insurance",
+    "terminal": [
+      2,
+      1,
+      0,
+      -1,
+      2,
+      2,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "event": "rule_rewritten",
+        "new": "98f495a727ec0127aa46712912510422900d5646ed35742a220a440047881ddb",
+        "old": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7",
+        "operation": "add",
+        "rule": 0
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "minimum_insurance",
+    "terminal": [
+      3,
+      1,
+      0,
+      -1,
+      1,
+      1,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "event": "rule_rewritten",
+        "new": "6458496e8ae72631895f842fba57a526aa4678389cb2d285fb1378b93601665b",
+        "old": "ea38dd6cca0ae66e9f2d8945f77a1cf3892fba1333e895fd93b52228f41ca2a7",
+        "operation": "add",
+        "rule": 1
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "minimum_insurance",
+    "terminal": [
+      3,
+      1,
+      0,
+      -1,
+      2,
+      2,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 1,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "event": "diagnosed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "hidden_diagnosis",
+    "terminal": [
+      1,
+      1,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 2,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "event": "diagnosed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "hidden_diagnosis",
+    "terminal": [
+      2,
+      1,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 0,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "event": "diagnosed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "hidden_diagnosis",
+    "terminal": [
+      3,
+      1,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "envelope": 3,
+    "events": [
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 0
+        },
+        "rule": 0,
+        "sha256": "cc8c66602ed0c84a835f17a9258ad2b453e1d74aa9cdfedc7096143d7be6ac75"
+      },
+      {
+        "event": "certificate_issued",
+        "payload": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "contract": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+          "predicate": "R(i)=1; support i permits G rebuild; G(6)=7 permits P rebuild",
+          "rule": 1
+        },
+        "rule": 1,
+        "sha256": "2586f2702cf6757ed173ffebc7e819f426599d73ecd0069eb62563dfd52fd169"
+      },
+      {
+        "event": "initial",
+        "versions": {
+          "G": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "M": "3c9f4c0ef75793bf6e00339310e14f82d96ae7a34eabab7b4ae658afb1d8000d",
+          "P": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "R": "565292dcdbc0910b790adf7c91cd680c94610c3950ce7225bbc16cc36ccb19a0"
+        }
+      },
+      {
+        "G_absent": true,
+        "P_absent": true,
+        "demand": 1,
+        "event": "physical_fault",
+        "revoked": false
+      },
+      {
+        "event": "diagnosed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ada322b77b8d4f2c7c51e363ce5246ee17dc6826e86b742322e18346c65bd512",
+          "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+          "source_sha256": "c2e70cb73dc791da4afde556ebd2c9b1310568799630810593877fc9cd551902"
+        },
+        "component": "G",
+        "dsl_sha256": "c7f392193d8e3c6a8742571edf9332ca851102a5ae3a1a1023f75c41f2585e7f",
+        "event": "reconstructed"
+      },
+      {
+        "binding": {
+          "binary_sha256": "ae00a0b92120bf1b346c24665477721939a35e14d35a30f3348f6de699edd883",
+          "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+          "source_sha256": "eefc135a490c26988c6ea865cdadb8896a5e017e10da2bee9a1fa113be577715"
+        },
+        "component": "P",
+        "dsl_sha256": "427a32b21e0c4d40f22ed5f5f3dac1b61cf89df881a7bddf47b6fc062819d41e",
+        "event": "reconstructed"
+      }
+    ],
+    "tag": "hidden_diagnosis",
+    "terminal": [
+      3,
+      1,
+      0,
+      -1,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

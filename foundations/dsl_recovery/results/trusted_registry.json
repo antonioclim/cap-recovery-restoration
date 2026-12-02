@@ -1,0 +1,72 @@
+{
+  "base": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "ac7d90e08a7baf1eef1545ac9877a9bef95cc5a6d98c8d557e4eee240d00f344",
+    "record_sha256": "fe180b8ddb8be9e400d494a8a6e656fcf5c3c4f2e825368395246c960ce701ea"
+  },
+  "candidate_0": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "ac7d90e08a7baf1eef1545ac9877a9bef95cc5a6d98c8d557e4eee240d00f344",
+    "record_sha256": "c5f62f89499bab6358e17033af435d4b8d47a8f332d0a687738a04046fff2369"
+  },
+  "candidate_1": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "ac7d90e08a7baf1eef1545ac9877a9bef95cc5a6d98c8d557e4eee240d00f344",
+    "record_sha256": "a546f996ceec2a61b716c03a225741111388bd1c46ff35e860fa3be706500ddd"
+  },
+  "candidate_2": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "dc2f08f22cd0b4c2e8dc97276524ee093cbb463756be4f163f9e84422a70553b",
+    "record_sha256": "b2a588ff6a8f7551e47d05b77f26cc4e5b7aeb4981eec908f47f204dc0f607b9"
+  },
+  "evidence_0": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "a91290268f53ad7395aa0f4d240ec71377ae59bfe7fd3ace2e8388db90e9f27c",
+    "record_sha256": "554dbfad83662ce3a254189a3a25be23e1fffac67c5c148d5a35111d69e23a68"
+  },
+  "evidence_1": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "e38eb17f851e4689b82fa244e4953bb554822bb3ab188e74c00fe6342a7336e0",
+    "record_sha256": "0f1a3cdb62dc4a32c2d66a54ca78e6e7fe6fadbacc3b28698df3b9200976b6f5"
+  },
+  "hidden_diagnosis": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "0395510a96aee2eec550f57349a780d7ea5690abc71c1a1998fa3aeef39c046b",
+    "record_sha256": "5a6b9143648ec533fec5b1611882f0614ee47ac14cf3a5a0d0d436deb2a19674"
+  },
+  "joint_after": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "d70fbdb6092dda37c1442f6bafcdcb529ff78ae3ef0214f1dad37c0e56c1a56d",
+    "record_sha256": "9b5b499437191b7d2bf359aaf6cf5d09b1384fbac8a2da91fed620baf790d853"
+  },
+  "joint_before": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "0b42206608eccb90b58a9ead368b38c68c7bceeb4d57384bb351d1cde25ebc80",
+    "record_sha256": "4c4a6461ffb55888688bde1998aa3ec8ed2da651ff3a16483cdca5930a408107"
+  },
+  "minimum_insurance": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "9bb4bd851272df12e8a03790d0f73a639de197d32ae62c1e9c8e4f814f79df9a",
+    "record_sha256": "aee9f495b30a25ac70149557b4cdc7dfe8695ed020b3eb1d2b83088034041c80"
+  },
+  "ship_1": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "ac7d90e08a7baf1eef1545ac9877a9bef95cc5a6d98c8d557e4eee240d00f344",
+    "record_sha256": "a546f996ceec2a61b716c03a225741111388bd1c46ff35e860fa3be706500ddd"
+  },
+  "ship_3": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "ac7d90e08a7baf1eef1545ac9877a9bef95cc5a6d98c8d557e4eee240d00f344",
+    "record_sha256": "78c33d885dc75dcf104d3459e7b3715c097af0c97852bde389cd3428808be561"
+  },
+  "ship_4": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "ac7d90e08a7baf1eef1545ac9877a9bef95cc5a6d98c8d557e4eee240d00f344",
+    "record_sha256": "20a597e9de1dc9954719cb7d12e2b0d9d63acc6f174010a8fe2f65d8a7a0376e"
+  },
+  "ship_5": {
+    "contract_sha256": "77d80c32ec961a933ea2db6fe37178fa07a078b9fdbd70f806e4df5a986e2ccf",
+    "model_sha256": "ac7d90e08a7baf1eef1545ac9877a9bef95cc5a6d98c8d557e4eee240d00f344",
+    "record_sha256": "7f70c1b9ebde69982fbc318f2c2c3132282ce87529c45ef62548081ec62c09c6"
+  }
+}

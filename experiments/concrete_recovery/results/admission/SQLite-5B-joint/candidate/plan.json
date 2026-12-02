@@ -1,0 +1,1 @@
+{"budgets":[4,4],"cap":3,"case":"SQLite-5B-joint","ids":["event_json","audit_csv","sqlite_snapshot","checkpoint_json","shared_checkpoint"],"obs":[[0],[0],[2],[3]],"policies":[{"guaranteed":true,"policy":[[[0],4],[[2],2],[[3],3]],"prepared":[2,3,4],"union":15}],"variant":"certified"}

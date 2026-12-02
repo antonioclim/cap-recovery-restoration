@@ -1,0 +1,131 @@
+{
+  "G2_categories": {
+    "equal": 20,
+    "gain": 7,
+    "loss": 8,
+    "mixed": 5
+  },
+  "G2_status_by_run": {
+    "canonical": {
+      "boundary_cold": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      },
+      "boundary_incremental": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      },
+      "budget_zero": {
+        "PRESERVED": 12,
+        "UNKNOWN": 108
+      },
+      "dp_cold": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      },
+      "dp_incremental": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      },
+      "greedy": {
+        "PRESERVED": 81,
+        "UNKNOWN": 39
+      },
+      "milp_certified": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      }
+    },
+    "clean_extraction_repeat": {
+      "boundary_cold": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      },
+      "boundary_incremental": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      },
+      "budget_zero": {
+        "PRESERVED": 12,
+        "UNKNOWN": 108
+      },
+      "dp_cold": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      },
+      "dp_incremental": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      },
+      "greedy": {
+        "PRESERVED": 81,
+        "UNKNOWN": 39
+      },
+      "milp_certified": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      }
+    },
+    "development_repeat": {
+      "boundary_cold": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      },
+      "boundary_incremental": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      },
+      "budget_zero": {
+        "PRESERVED": 12,
+        "UNKNOWN": 108
+      },
+      "dp_cold": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      },
+      "dp_incremental": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      },
+      "greedy": {
+        "PRESERVED": 81,
+        "UNKNOWN": 39
+      },
+      "milp_certified": {
+        "LOSS": 39,
+        "PRESERVED": 81
+      }
+    }
+  },
+  "G3_groups": {
+    "active_positive": {
+      "successes": 12,
+      "trials": 12
+    },
+    "maximal": {
+      "successes": 30,
+      "trials": 30
+    },
+    "negative_control": {
+      "successes": 6,
+      "trials": 12
+    }
+  },
+  "G3_support": {
+    "successes": 6,
+    "trials": 20
+  },
+  "counts": {
+    "4B_labelled_family_checks": 42688,
+    "4B_union_decisions": 14176,
+    "G2_attainable_classifications": 1368,
+    "G2_timing_rows_reaudited": 2520,
+    "G3_family_checks": 112,
+    "G3_physical_records": 74,
+    "distinct_models": 323,
+    "distinct_response_supports_per_preparation": 285631,
+    "feasible_preparations": 18565
+  },
+  "scope": "Projection oracle enumerates admissible preparations and complete response-support unions; not generic D4/CPOG benchmark. Timings reanalysed, not newly measured.",
+  "status": "PASS"
+}

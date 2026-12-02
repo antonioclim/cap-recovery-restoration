@@ -1,0 +1,270 @@
+{
+  "anchor_implications": 154,
+  "budget_exhaustion_checks": 209,
+  "cases": 209,
+  "certificate_bytes": 89759,
+  "cli": [
+    {
+      "returncode": 0,
+      "status": "VERIFIED_OPTIMAL",
+      "test": "valid proof"
+    },
+    {
+      "returncode": 3,
+      "status": "UNKNOWN",
+      "test": "work exhaustion"
+    },
+    {
+      "returncode": 3,
+      "status": "UNKNOWN",
+      "test": "byte exhaustion"
+    },
+    {
+      "returncode": 3,
+      "status": "UNKNOWN",
+      "test": "missing file"
+    },
+    {
+      "returncode": 2,
+      "status": "REJECTED",
+      "test": "duplicate key"
+    },
+    {
+      "returncode": 2,
+      "status": "REJECTED",
+      "test": "nonfinite"
+    },
+    {
+      "returncode": 2,
+      "status": "REJECTED",
+      "test": "float"
+    },
+    {
+      "returncode": 2,
+      "status": "REJECTED",
+      "test": "malformed"
+    },
+    {
+      "returncode": 2,
+      "status": "REJECTED",
+      "test": "deep nesting"
+    }
+  ],
+  "coherent_attacks": [
+    {
+      "reason": "unknown positive leaf",
+      "status": "REJECTED",
+      "test": "omit one attainable positive maximum"
+    },
+    {
+      "reason": "positive leaf fails interval containment",
+      "status": "REJECTED",
+      "test": "claim one positive covers entire catalogue"
+    },
+    {
+      "reason": "negative proof has a feasible terminal branch",
+      "status": "REJECTED",
+      "test": "false old negative at a feasible union"
+    },
+    {
+      "reason": "negative proof has a feasible terminal branch",
+      "status": "REJECTED",
+      "test": "fake full-patch impossibility"
+    },
+    {
+      "reason": "master pivot",
+      "status": "REJECTED",
+      "test": "DAG pivot does not branch on residual clause"
+    },
+    {
+      "reason": "dual packing overdraw",
+      "status": "REJECTED",
+      "test": "invalid integral packing overdraw"
+    },
+    {
+      "reason": "unreachable master proof node",
+      "status": "REJECTED",
+      "test": "unreachable master proof node"
+    },
+    {
+      "reason": "solution violates certified cut",
+      "status": "REJECTED",
+      "test": "cheaper patch lacking required slot"
+    }
+  ],
+  "counterexamples": [
+    "nonmonotone edit counterexample",
+    "balanced loss/gain",
+    "triple ambiguity and binary remedy"
+  ],
+  "coverage_nodes": 1723,
+  "cuts": 154,
+  "extremality_checks": 358,
+  "large_case": {
+    "checker_work_units": 66,
+    "cost": 1,
+    "cuts": 1,
+    "edit_masks": 16777216,
+    "master_search_states": 2,
+    "master_type": "packing",
+    "scope": "analytical optimum, not exhaustive enumeration or timed comparison"
+  },
+  "master_nodes": 8,
+  "master_types": {
+    "dag": 2,
+    "empty_cut": 62,
+    "packing": 145
+  },
+  "obstruction_implications": 167,
+  "obstruction_literals_removed": 226,
+  "oracle_calls": 1334,
+  "parity": [
+    {
+      "faults": 4,
+      "feasible_families_each": 7,
+      "independent_recovery_checks": 8,
+      "k": 2,
+      "lost_maxima": 2,
+      "mixed_optimum": 2,
+      "ratio": 1.0,
+      "rule_only_optimum": 2,
+      "rules_each": 2
+    },
+    {
+      "faults": 6,
+      "feasible_families_each": 23,
+      "independent_recovery_checks": 16,
+      "k": 3,
+      "lost_maxima": 4,
+      "mixed_optimum": 2,
+      "ratio": 2.0,
+      "rule_only_optimum": 4,
+      "rules_each": 4
+    },
+    {
+      "faults": 8,
+      "feasible_families_each": 73,
+      "independent_recovery_checks": 32,
+      "k": 4,
+      "lost_maxima": 8,
+      "mixed_optimum": 2,
+      "ratio": 4.0,
+      "rule_only_optimum": 8,
+      "rules_each": 8
+    },
+    {
+      "faults": 10,
+      "feasible_families_each": 227,
+      "independent_recovery_checks": 64,
+      "k": 5,
+      "lost_maxima": 16,
+      "mixed_optimum": 2,
+      "ratio": 8.0,
+      "rule_only_optimum": 16,
+      "rules_each": 16
+    },
+    {
+      "faults": 12,
+      "feasible_families_each": 697,
+      "independent_recovery_checks": 128,
+      "k": 6,
+      "lost_maxima": 32,
+      "mixed_optimum": 2,
+      "ratio": 16.0,
+      "rule_only_optimum": 32,
+      "rules_each": 32
+    },
+    {
+      "faults": 14,
+      "feasible_families_each": 2123,
+      "independent_recovery_checks": 256,
+      "k": 7,
+      "lost_maxima": 64,
+      "mixed_optimum": 2,
+      "ratio": 32.0,
+      "rule_only_optimum": 64,
+      "rules_each": 64
+    }
+  ],
+  "patch_negative_nodes": 201,
+  "positive_monotonicity_edges": 65487,
+  "reference_decisions": 46668,
+  "scope": "correctness and proof-object audit; not confirmatory or runtime benchmark",
+  "sensor": {
+    "fixtures": 192,
+    "higher_order_obstructions": 0,
+    "probe_subset_checks": 1536,
+    "singleton_obstructions": 139,
+    "targeted_higher_order": [
+      {
+        "initial_feasible": false,
+        "order": 3,
+        "proper_deletion_checks": 3,
+        "refined_feasible": true
+      },
+      {
+        "initial_feasible": false,
+        "order": 4,
+        "proper_deletion_checks": 4,
+        "refined_feasible": true
+      },
+      {
+        "initial_feasible": false,
+        "order": 5,
+        "proper_deletion_checks": 5,
+        "refined_feasible": true
+      },
+      {
+        "initial_feasible": false,
+        "order": 6,
+        "proper_deletion_checks": 6,
+        "refined_feasible": true
+      },
+      {
+        "initial_feasible": false,
+        "order": 7,
+        "proper_deletion_checks": 7,
+        "refined_feasible": true
+      }
+    ]
+  },
+  "shrink_comparison": {
+    "certificate_bytes": {
+      "equal": 119,
+      "less": 87,
+      "more": 3
+    },
+    "oracle_calls": {
+      "equal": 94,
+      "less": 0,
+      "more": 115
+    },
+    "patch_negative_nodes": {
+      "equal": 171,
+      "less": 35,
+      "more": 3
+    }
+  },
+  "status_by_group": {
+    "7A_recertification": {
+      "IMPOSSIBLE": 15,
+      "OPTIMAL": 54
+    },
+    "designed": {
+      "IMPOSSIBLE": 1,
+      "OPTIMAL": 11
+    },
+    "fresh_correctness": {
+      "IMPOSSIBLE": 46,
+      "OPTIMAL": 82
+    }
+  },
+  "tamper_attempts": 5615,
+  "tamper_status": {
+    "REJECTED": 5511,
+    "UNKNOWN": 104
+  },
+  "unshrunk_bytes": 91105,
+  "unshrunk_oracle_calls": 881,
+  "unshrunk_patch_negative_nodes": 264
+}

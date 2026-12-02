@@ -1,0 +1,272 @@
+[
+  {
+    "compile_ns": 72951966,
+    "label": "joint",
+    "stage": "old"
+  },
+  {
+    "compile_ns": 73839143,
+    "label": "joint",
+    "stage": "new"
+  },
+  {
+    "compile_ns": 66509574,
+    "label": "joint",
+    "stage": "safe"
+  },
+  {
+    "batch_ns": 11145736,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 0,
+    "stage": "old"
+  },
+  {
+    "batch_ns": 13339790,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 0,
+    "stage": "safe"
+  },
+  {
+    "batch_ns": 11568322,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 0,
+    "stage": "new"
+  },
+  {
+    "batch_ns": 13040980,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 1,
+    "stage": "new"
+  },
+  {
+    "batch_ns": 12762180,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 1,
+    "stage": "safe"
+  },
+  {
+    "batch_ns": 10945284,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 1,
+    "stage": "old"
+  },
+  {
+    "batch_ns": 10868217,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 2,
+    "stage": "old"
+  },
+  {
+    "batch_ns": 13693572,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 2,
+    "stage": "safe"
+  },
+  {
+    "batch_ns": 11716745,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 2,
+    "stage": "new"
+  },
+  {
+    "batch_ns": 11064934,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 3,
+    "stage": "new"
+  },
+  {
+    "batch_ns": 11909756,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 3,
+    "stage": "safe"
+  },
+  {
+    "batch_ns": 11120467,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 3,
+    "stage": "old"
+  },
+  {
+    "batch_ns": 10912324,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 4,
+    "stage": "old"
+  },
+  {
+    "batch_ns": 10383428,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 4,
+    "stage": "safe"
+  },
+  {
+    "batch_ns": 12635800,
+    "calls": 20000,
+    "label": "joint",
+    "rep": 4,
+    "stage": "new"
+  },
+  {
+    "label": "joint",
+    "peak_rss_kib": 512,
+    "stage": "old"
+  },
+  {
+    "label": "joint",
+    "peak_rss_kib": 512,
+    "stage": "safe"
+  },
+  {
+    "label": "joint",
+    "peak_rss_kib": 512,
+    "stage": "new"
+  },
+  {
+    "compile_ns": 66309403,
+    "label": "individual",
+    "stage": "old"
+  },
+  {
+    "compile_ns": 68830193,
+    "label": "individual",
+    "stage": "new"
+  },
+  {
+    "compile_ns": 64032373,
+    "label": "individual",
+    "stage": "safe"
+  },
+  {
+    "batch_ns": 16337565,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 0,
+    "stage": "old"
+  },
+  {
+    "batch_ns": 12352563,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 0,
+    "stage": "safe"
+  },
+  {
+    "batch_ns": 11925910,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 0,
+    "stage": "new"
+  },
+  {
+    "batch_ns": 14200636,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 1,
+    "stage": "new"
+  },
+  {
+    "batch_ns": 13715956,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 1,
+    "stage": "safe"
+  },
+  {
+    "batch_ns": 12062737,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 1,
+    "stage": "old"
+  },
+  {
+    "batch_ns": 12949151,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 2,
+    "stage": "old"
+  },
+  {
+    "batch_ns": 11304464,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 2,
+    "stage": "safe"
+  },
+  {
+    "batch_ns": 10901347,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 2,
+    "stage": "new"
+  },
+  {
+    "batch_ns": 12289007,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 3,
+    "stage": "new"
+  },
+  {
+    "batch_ns": 13509716,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 3,
+    "stage": "safe"
+  },
+  {
+    "batch_ns": 12616521,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 3,
+    "stage": "old"
+  },
+  {
+    "batch_ns": 13511719,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 4,
+    "stage": "old"
+  },
+  {
+    "batch_ns": 11626360,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 4,
+    "stage": "safe"
+  },
+  {
+    "batch_ns": 10838473,
+    "calls": 20000,
+    "label": "individual",
+    "rep": 4,
+    "stage": "new"
+  },
+  {
+    "label": "individual",
+    "peak_rss_kib": 512,
+    "stage": "old"
+  },
+  {
+    "label": "individual",
+    "peak_rss_kib": 512,
+    "stage": "safe"
+  },
+  {
+    "label": "individual",
+    "peak_rss_kib": 512,
+    "stage": "new"
+  }
+]
